@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flonita - signin verify email</title>
+    <meta name="description" content="Flonita is a theurgist for ultimate enthusiasm" />
+    <meta name="keywords" content="Saffron, Flonita" />
+    <link rel="canonical" href="http://flonita.com/" />
+    <meta name="robots" content="index" follow />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="TITLE OF YOUR POST OR PAGE" />
+    <meta property="og:description" content="Flonita is a theurgist for ultimate enthusiasm" />
+    <meta property="og:image" content="LINK TO THE IMAGE FILE" />
+    <meta property="og:url" content="PERMALINK" />
+    <meta property="og:site_name" content="SITE NAME" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@YourTwitterHandle" />
+    <meta name="twitter:title" content="عنوان صفحه شما" />
+    <meta name="twitter:description" content="Flonita is a theurgist for ultimate enthusiasm" />
+    <meta name="twitter:image" content="URL تصویر شما" />
+    <meta name="theme-color" content="#fef7f7" />
+    <style type="text/css">
+      @font-face {
+        font-family: "Open Sans" !important;
+        src: url("src/assets/fonts/OpenSansVar.woff2") format("woff2") !important;
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+      }
+    </style>
+    <link rel="stylesheet" type="text/css" href="./src/style/signin.scss" />
+    <link rel="manifest" href="/src/manifest.webmanifest" crossorigin="use-credentials" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" as="fetch" />
+  </head>
+  <body class="flex justify-center items-center py-2 px-5 min-h-[100vh]">
+    <div class="signin-container">
+      <div class="flex justify-center items-center text-green-500">
+        <a
+          href="/"
+          class="navbar__logo cursor-auto lg:w-[160px] h-14 max-h-14"
+          aria-label="logo of flonita"
+        >
+          <svg class="w-[110px] md:w-[150px] cursor-pointer" xmlns="http://www.w3.org/2000/svg">
+            <use xlink:href="/__spritemap#sprite-verify"></use>
+          </svg>
+        </a>
+      </div>
+      <div class="font-bold text-xl m-5 sm:px-3 text-center uppercase">
+        VERIFY YOUR E-MAIL ADDRESS
+      </div>
+      <div class="font-bold text-base m-2 sm:px-3 text-center">
+        Verification code sent to E-mail address:
+      </div>
+      <div class="font-medium text-sm m-4 sm:px-3 text-center text-primary">
+        Hamed.biglari@gmail.com
+      </div>
+      <div class="font-medium text-sm m-2 sm:px-3 text-center">
+        Not your email address? <a class="text-lightblue hover:text-primary" href="">Change</a>
+      </div>
+      <div class="font-medium text-sm m-2 sm:px-3 text-center">
+        Don't forget to check your spam/junk folder!
+      </div>
+
+      <div
+        class="flex flex-row justify-around items-center m-2 cursor-pointer px-5"
+        id="verifycode"
+      >
+        <input class="verifybox active" maxlength="1" />
+        <input class="verifybox" maxlength="1" />
+        <input class="verifybox" maxlength="1" />
+        <input class="verifybox" maxlength="1" />
+      </div>
+
+      <div class="w-full mb-2 mt-8 cursor-pointer" id="submitcode">
+        <span class="btn_primary" aria-label="Scroll to our latest products section"
+          >Verify Account</span
+        >
+      </div>
+      <div class="min-h-3 sm:min-h-6">
+        <div class="text-xs sm:text-sm md:text-base font-normal text-center">
+          remaning time to resend:
+          <span class="text-lightblue hover:text-primary select-none" href="" id="remaningtime"
+            >00:20</span
+          >
+        </div>
+        <div class="text-xs sm:text-sm md:text-base font-normal text-center hidden" id="resendCode">
+          didn't receive it?
+          <span class="text-lightblue hover:text-primary cursor-pointer" href="">Resend</span>
+        </div>
+        <div
+          class="text-xs sm:text-sm md:text-base font-normal text-center text-primary hidden"
+          id="warningEmpty"
+        >
+          4 digit should be enter
+        </div>
+        <div
+          class="text-xs sm:text-sm md:text-base font-normal text-center text-primary hidden"
+          id="CountCodeWarning"
+        >
+          something happen wrong, please try later or contact to admin
+        </div>
+      </div>
+
+      <div
+        class="mt-6 text-center text-primary hover:text-lightblue font-medium leading-3 cursor-pointer"
+      >
+        <a href="/">BACK TO SIGN IN</a>
+      </div>
+    </div>
+    <script type="module" src="/src/script/signin-verifyEmail.js"></script>
+  </body>
+</html>

@@ -1,0 +1,51 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+$secondary4: theme("colors.secondary4");
+$primary: theme("colors.primary");
+
+* {
+  background-repeat: no-repeat;
+  font-family: "Open Sans", sans-serif;
+  scrollbar-width: thin;
+  scrollbar-color: #{$secondary4} transparent;
+  ::-webkit-scrollbar {
+    width: 5px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-secondary4;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary;
+  }
+}
+body {
+  @apply text-secondary bg-cover min-h-[90vh] sm:min-h-screen;
+  background-color: #fce5e5;
+}
+img,
+picture {
+  max-width: 100%;
+  -webkit-user-drag: none;
+  -moz-user-drag: none;
+  -o-user-drag: none;
+  user-drag: none;
+}
+.navbar__logo {
+  @apply flex relative  lg:w-[160px]  flex-col justify-center items-center cursor-pointer;
+  img {
+    @apply w-20 sm:w-24 md:w-28 lg:w-32 h-auto;
+  }
+  svg {
+    @apply w-[80px] sm:w-[90px] md:w-[100px] h-5 sm:h-6 md:h-7 mt-1 mb-3 cursor-pointer;
+  }
+}
+.signin-container {
+  @apply px-2  sm:px-7 flex flex-col justify-around   w-full sm:w-[450px]  rounded-lg;
+}
+.btn_primary {
+  @apply h-12 text-sm sm:text-base flex items-center justify-center  bg-primary text-white leading-[1.3rem] font-medium border border-primary  px-[15px] w-full hover:bg-[#6595eb] hover:border-[#6595eb] hover:text-white transition-colors;
+}

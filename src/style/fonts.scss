@@ -1,0 +1,101 @@
+// /* BEGIN Regular */
+// @font-face {
+//     font-family: "Open Sans";
+//     src: url("../assets/fonts/Regular/OpenSans-Regular.woff2") format("woff2"),
+//         url("../assets/fonts/Regular/OpenSans-Regular.woff?v=1.1.0") format("woff");
+//     font-weight: normal;
+//     font-style: normal;
+//     font-display: optional;
+// }
+// /* END Regular */
+// /* BEGIN Semibold */
+// @font-face {
+//     font-family: "Open Sans";
+//     src: url("../assets/fonts/Semibold/OpenSans-Semibold.woff2") format("woff2"),
+//         url("../assets/fonts/Semibold/OpenSans-Semibold.woff?v=1.1.0") format("woff");
+//     font-weight: 600;
+//     font-style: normal;
+//     font-display: optional;
+// }
+// /* END Semibold */
+// /* BEGIN Bold */
+// @font-face {
+//     font-family: "Open Sans";
+//     src: url("../assets/fonts/Bold/OpenSans-Bold.woff2") format("woff2"),
+//         url("../assets/fonts/Bold/OpenSans-Bold.woff?v=1.1.0") format("woff");
+//     font-weight: bold;
+//     font-style: normal;
+//     font-display: optional;
+// }
+// // url("../assets/fonts/Bold/OpenSans-Bold.woff2?v=1.1.0") format("woff2"),
+// /* END Bold */
+// /* BEGIN Extrabold */
+// @font-face {
+//     font-family: "Open Sans";
+//     src: url("../assets/fonts/ExtraBold/OpenSans-ExtraBold.woff2") format("woff2"),
+//         url("../assets/fonts/ExtraBold/OpenSans-ExtraBold.woff?v=1.1.0") format("woff");
+//     font-weight: 800;
+//     font-style: normal;
+//     font-display: optional;
+// }
+// // src: url("../assets/fonts/ExtraBold/OpenSans-ExtraBold.woff2?v=1.1.0") format("woff2");
+// /* END Extrabold */
+
+// @font-face {
+//     font-family: "Open Sans";
+//     // src: url('"../assets/fonts/OpenSansVar.ttf') format("truetype-variations");
+//     // src: url("../assets/fonts/OpenSansVar.ttf");
+//     // src: url("../assets/fonts/OpenSansVarDelete.woff2");
+//     src: url("../assets/fonts/OpenSansVar.woff2");
+//     font-weight: 100 900; /* Range from lightest to boldest */
+//     font-display: optional;
+// }
+
+// @font-face {
+//     font-family: "Open Sans";
+//     // src: url('"../assets/fonts/OpenSansVar.ttf') format("truetype-variations");
+//     // src: url("../assets/fonts/OpenSansVar.ttf");
+//     // src: url("../assets/fonts/OpenSansVarDelete.woff2");
+//     src: url("../assets/fonts/OpenSansVarDelate.woff2");
+//     font-weight: 100 900; /* Range from lightest to boldest */
+//     font-display: optional;
+// }
+// @font-face {
+//     font-family: "Open Sans";
+//     // src: url('"../assets/fonts/OpenSansVar.ttf') format("truetype-variations");
+//     // src: url("../assets/fonts/OpenSansVar.ttf");
+//     // src: url("../assets/fonts/OpenSansVarDelete.woff2");
+//     src: url("../assets/fonts/OpenSansVarDelete.woff2");
+//     font-weight: 100 900; /* Range from lightest to boldest */
+//     font-display: optional;
+// }
+// @font-face {
+//     font-family: "Open Sans";
+//     src: url("../assets/fonts/OpenSansVar.woff2") format("woff2");
+//     // font-style: normal;
+//     font-weight: 100 900;
+//     // font-display: optional;
+//     font-display: swap;
+// }
+
+// @font-face {
+//     font-family: "Open Sans" !important;
+//     src: url("./../assets/fonts/OpenSansVar.woff2") format("woff2") !important;
+//     font-style: normal;
+//     font-weight: 100 900;
+//     font-display: optional;
+// }
+// @font-face {
+//     font-family: Open Sans !important;
+//     src: url(./../assets/fonts/OpenSansVar.woff2) format("woff2") !important;
+//     font-style: normal;
+//     font-weight: 100 900;
+//     font-display: optional;
+// }
+@font-face {
+    font-family: "Open Sans";
+    src: url(./../assets/fonts/OpenSansVar.woff2) format("woff2");
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: optional;
+}

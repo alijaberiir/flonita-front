@@ -1,0 +1,43 @@
+{
+  "name": "flonita",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node fix-order.js",
+    "buildpython": "vite build --config vite.config_django.js && node fix-order-python.js",
+    "build2": "vite build",
+    "preview": "vite preview",
+    "update:browsers": "npx update-browserslist-db@latest && npm install"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@babel/preset-env": "^7.26.0",
+    "@spiriit/vite-plugin-svg-spritemap": "^2.2.4",
+    "@tailwindcss/forms": "^0.5.10",
+    "animate.css": "^4.1.1",
+    "autoprefixer": "^10.4.19",
+    "babel-loader": "^9.2.1",
+    "postcss": "^8.4.39",
+    "postcss-import": "^16.1.0",
+    "sass": "^1.77.6",
+    "tailwindcss": "^3.4.4",
+    "terser": "^5.36.0",
+    "vite": "^5.4.11",
+    "vite-plugin-html": "^3.2.2",
+    "vite-plugin-static-copy": "^2.2.0"
+  },
+  "dependencies": {
+    "cross-spawn": "^7.0.6",
+    "ejs": "^3.1.10",
+    "flickity": "^3.0.0",
+    "install": "^0.13.0",
+    "micromatch": "^4.0.8",
+    "npm": "^10.8.1",
+    "penthouse": "^2.3.3",
+    "rollup": "^4.27.2",
+    "swiper": "^11.2.6",
+    "vite-plugin-tailwind-purgecss": "^0.3.5"
+  }
+}

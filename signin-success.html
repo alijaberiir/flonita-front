@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flonita - signin success</title>
+    <meta name="description" content="Flonita is a theurgist for ultimate enthusiasm" />
+    <meta name="keywords" content="Saffron, Flonita" />
+    <link rel="canonical" href="http://flonita.com/" />
+    <meta name="robots" content="index" follow />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="TITLE OF YOUR POST OR PAGE" />
+    <meta property="og:description" content="Flonita is a theurgist for ultimate enthusiasm" />
+    <meta property="og:image" content="LINK TO THE IMAGE FILE" />
+    <meta property="og:url" content="PERMALINK" />
+    <meta property="og:site_name" content="SITE NAME" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@YourTwitterHandle" />
+    <meta name="twitter:title" content="عنوان صفحه شما" />
+    <meta name="twitter:description" content="Flonita is a theurgist for ultimate enthusiasm" />
+    <meta name="twitter:image" content="URL تصویر شما" />
+    <meta name="theme-color" content="#fef7f7" />
+    <style type="text/css">
+      @font-face {
+        font-family: "Open Sans" !important;
+        src: url("src/assets/fonts/OpenSansVar.woff2") format("woff2") !important;
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+      }
+    </style>
+    <link rel="stylesheet" type="text/css" href="./src/style/signin-success.scss" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" as="fetch" />
+  </head>
+  <body class="flex justify-center items-center py-2 px-5 sm:min-h-[100vh]">
+    <div class="signin-container" role="main">
+      <div class="flex justify-center items-center text-primary mx-5">
+        <a href="/" class="navbar__logo" aria-label="logo of flonita">
+          <img
+            src="/src/assets/images/signin/signin.png"
+            alt="logo"
+            fetchpriority="high"
+            loading="eager"
+          />
+          <svg xmlns="http://www.w3.org/2000/svg">
+            <use xlink:href="/__spritemap#sprite-black"></use>
+          </svg>
+        </a>
+      </div>
+      <div class="text-base md:text-lg font-semibold sm:px-3 text-center text-[#0F0E0E]">
+        Congratulations!
+      </div>
+      <div class="text-base md:text-lg font-semibold sm:px-3 text-center text-[#0F0E0E]">
+        You have successfully accessed your account
+      </div>
+      <div class="text-sm md:text-base sm:px-3 text-center text-[#0F0E0E]">
+        Explore the full food safety journey from farm to fork now
+      </div>
+      <div class="text-sm md:text-base sm:px-3 text-center text-[#0F0E0E] my-5">
+        In the next 10 seconds, you'll be redirected to the homepage
+      </div>
+      <div class="text-xl md:text-2xl font-bold sm:px-3 text-center text-[#DC133B] my-5" id="timer">
+        10
+      </div>
+
+      <div class="w-full mb-4 mt-2 flex flex-col gap-2">
+        <a
+          href="/signin.html"
+          class="btn_primary text-lg sm:text-xl rounded-lg"
+          aria-label="Scroll to our latest products section"
+        >
+          Sign-in now
+        </a>
+      </div>
+    </div>
+    <script>
+      window.addEventListener("load", () => {
+        const timer = document.getElementById("timer");
+        if (!timer) {
+          return;
+        }
+        const setTimer = setInterval(() => {
+          timer.innerText = Number(timer.innerText) - 1;
+          if (Number(timer.innerText) === 0) {
+            clearInterval(setTimer);
+            window.location.href = "/";
+          }
+        }, 1000);
+      });
+    </script>
+  </body>
+</html>

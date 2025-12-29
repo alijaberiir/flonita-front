@@ -1,0 +1,1741 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>user payment information</title>
+    <meta name="description" content="Flonita is a theurgist for ultimate enthusiasm" />
+    <meta name="keywords" content="Saffron, Flonita" />
+    <link rel="canonical" href="http://flonita.com/" />
+    <!-- <link rel="canonical" href="http://www.flonita.com/" /> -->
+    <meta name="robots" content="index" follow />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="TITLE OF YOUR POST OR PAGE" />
+    <meta property="og:description" content="Flonita is a theurgist for ultimate enthusiasm" />
+    <meta property="og:image" content="LINK TO THE IMAGE FILE" />
+    <meta property="og:url" content="PERMALINK" />
+    <meta property="og:site_name" content="SITE NAME" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@YourTwitterHandle" />
+    <meta name="twitter:title" content="عنوان صفحه شما" />
+    <meta name="twitter:description" content="Flonita is a theurgist for ultimate enthusiasm" />
+    <meta name="twitter:image" content="URL تصویر شما" />
+    <meta name="theme-color" content="#fef7f7" />
+
+    <style type="text/css">
+      @font-face {
+        font-family: "Open Sans" !important;
+        src: url("src/assets/fonts/OpenSansVar.woff2") format("woff2") !important;
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+      }
+    </style>
+    <!-- <style>
+      /* Custom toggle switch styling */
+      input[type="checkbox"] {
+        appearance: none;
+        -webkit-appearance: none;
+        background-color: #d1d5db;
+        width: 42px;
+        height: 22px;
+        border-radius: 9999px;
+        position: relative;
+        outline: none;
+        cursor: pointer;
+        transition: background-color 0.3s;
+      }
+      input[type="checkbox"]:checked {
+        background-color: #3b82f6; /* Tailwind blue-500 */
+      }
+      input[type="checkbox"]::before {
+        content: "";
+        position: absolute;
+        top: 1px;
+        left: 1px;
+        width: 20px;
+        height: 20px;
+        background-color: white;
+        border-radius: 9999px;
+        transition: transform 0.3s;
+        box-shadow: 0 1px 3px rgb(0 0 0 / 0.3);
+      }
+      input[type="checkbox"]:checked::before {
+        transform: translateX(20px);
+      }
+      /* Radio style with focus and checked */
+      input[type="radio"] {
+        appearance: none;
+        -webkit-appearance: none;
+        width: 16px;
+        height: 16px;
+        border-radius: 9999px;
+        border: 2px solid #9ca3af; /* gray-400 */
+        position: relative;
+        cursor: pointer;
+        outline: none;
+        margin-right: 0.5rem;
+        transition: border-color 0.3s;
+        vertical-align: middle;
+        background-color: white;
+      }
+      input[type="radio"]:checked {
+        border-color: #2563eb; /* blue-600 */
+        background-color: #2563eb;
+      }
+      input[type="radio"]:checked::after {
+        content: "";
+        position: absolute;
+        top: 3px;
+        left: 3px;
+        width: 6px;
+        height: 6px;
+        border-radius: 9999px;
+        background: white;
+      }
+      input[type="radio"]:focus {
+        outline: 2px solid #2563eb;
+        outline-offset: 2px;
+      }
+    </style> -->
+    <link rel="stylesheet" type="text/css" href="./src/style/user-payment-inf.scss" />
+    <link rel="manifest" href="/src/manifest.webmanifest" crossorigin="use-credentials" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" as="fetch" />
+  </head>
+  <body class="overflow-hidden" id="body">
+    <header>
+      <div
+        id="preloader"
+        class="fixed inset-0 bg-[#fef7f7] w-full h-full z-[100] flex justify-center items-center gap-4 transition-opacity duration-300"
+      >
+        <!-- <div
+          id="preloader-spinner"
+          class="rounded-md w-10 h-10 border-[#fef7f7] border-4 border-t-4 animate-spin absolute"
+        ></div> -->
+      </div>
+
+      <section
+        class="hidden md:flex py-4 border-b border-gray-300 h-12 items-center justify-center text-sm"
+      >
+        <div class="container xl:max-w-full flex items-center hidden removeCLS">
+          <ul class="flex items-center gap-4 leading-[22.4px] text-secondary">
+            <li class="link_hover">
+              <a
+                href="tel:+989156717014"
+                class="flex items-center gap-2 transition-colors tooltip hover:text-[#6595eb]"
+                data-tooltip="emergency call"
+                aria-label="this is our emergency call"
+              >
+                <svg class="w-5 h-5 text-primary" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-tel"></use>
+                </svg>
+                <p class="w-[calc(100%-2.25rem)]">+989156717014</p>
+              </a>
+            </li>
+            <li class="link_hover">
+              <a
+                href="mailto:info@flonita.com"
+                class="flex items-center gap-2 transition-colors tooltip"
+                data-tooltip="flonita email"
+                aria-label="this is our email address"
+              >
+                <svg class="w-5 h-5 text-primary" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-email"></use>
+                </svg>
+                <p class="w-[calc(100%-2.25rem)]">info[at]flonita.com</p>
+              </a>
+            </li>
+            <li class="link_hover">
+              <a
+                href="/Contact"
+                class="flex items-center gap-2 transition-colors tooltip"
+                data-tooltip="Office location"
+                aria-label="this is our office location"
+              >
+                <svg class="w-5 h-5 text-primary" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-location"></use>
+                </svg>
+                <p>Khorasan, Iran</p>
+              </a>
+            </li>
+          </ul>
+
+          <ul class="flex items-center gap-7">
+            <li class="link_hover">
+              <!-- class="flex items-center transition-colors font-semibold tooltip" -->
+              <a
+                href="/facebook"
+                class="flex items-center transition-colors font-semibold"
+                data-tooltip="Facebook"
+                aria-label="Facebook"
+              >
+                <svg
+                  class="w-5 h-5 text-primary"
+                  width="20"
+                  height="20"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-facebookIcon"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="link_hover">
+              <!-- class="flex items-center transition-colors font-semibold tooltip"
+              data-tooltip="Twitter" -->
+              <a
+                href="/Twitter"
+                class="flex items-center transition-colors font-semibold"
+                data-tooltip="Twitter"
+                aria-label="Twitter"
+              >
+                <svg
+                  class="w-5 h-5 text-primary"
+                  width="20"
+                  height="20"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-twitterIcon"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="link_hover">
+              <a
+                href="/LinkedIn"
+                class="flex items-center transition-colors font-semibold"
+                data-tooltip="LinkedIn"
+                aria-label="LinkedIn"
+              >
+                <svg
+                  class="w-5 h-5 text-primary"
+                  width="20"
+                  height="20"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-LinkedInIcon"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="link_hover">
+              <a
+                href="/Instagram"
+                class="flex items-center transition-colors font-semibold"
+                data-tooltip="Instagram"
+                aria-label="Instagram"
+              >
+                <svg
+                  class="w-5 h-5 text-primary"
+                  width="20"
+                  height="20"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-instagram"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- mobile menu -->
+      <aside id="sideMenu" class="sidebar_menu">
+        <div class="sidebar_menu-overlay" id="sidebar_menu-overlay"></div>
+        <div class="sidebar_menu-container" id="sidebar_menu-container">
+          <div class="flex justify-end p-4">
+            <button
+              class="sidebar_menu-close"
+              id="sidebar_menu-close"
+              aria-label="this is button for close the sidebar menu"
+              type="button"
+            >
+              <svg class="size-7 text-secondary" xmlns="http://www.w3.org/2000/svg">
+                <use xlink:href="/__spritemap#sprite-close"></use>
+              </svg>
+            </button>
+          </div>
+          <ul class="divide-y divide-gray-200 overflow-auto h-full max-h-[calc(100%-50px)]">
+            <li class="navbar_item_mobile">
+              <a
+                href="/"
+                class="menu_items_mobile flex py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors"
+                aria-label="home"
+                >Home</a
+              >
+            </li>
+            <li class="navbar_item_mobile sidebar_dropdown">
+              <span
+                class="sidebar_dropdown-toggle flex items-center justify-between py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors cursor-pointer"
+                aria-label="Market"
+              >
+                Market
+
+                <svg
+                  class="icon w-4 h-4 ml-auto transition-transform text-inherit font-bold"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-chevron-up"></use>
+                </svg>
+              </span>
+              <!-- <ul class="sidebar_dropdown-menu">
+                <li>
+                  <a href="/tour" class="menu_items_mobile py-2 pl-6 block" aria-label="tour"
+                    >Buy in tour</a
+                  >
+                </li>
+                <li>
+                  <a href="/store" class="menu_items_mobile py-2 pl-6 block" aria-label="store"
+                    >Buy from store</a
+                  >
+                </li>
+                <li>
+                  <a href="/order" class="menu_items_mobile py-2 pl-6 block" aria-label="order"
+                    >Leave an order</a
+                  >
+                </li>
+                <li>
+                  <a href="/quality" class="menu_items_mobile py-2 pl-6 block" aria-label="quality"
+                    >Quality control</a
+                  >
+                </li>
+              </ul> -->
+              <ul class="sidebar_dropdown-menu">
+                <li>
+                  <a
+                    href="/Farm-Expeditions"
+                    class="menu_items_mobile py-2 pl-6 block"
+                    aria-label="Farm-Expeditions"
+                    >Farm Expeditions</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/Saffron-Exchange"
+                    class="menu_items_mobile py-2 pl-6 block"
+                    aria-label="Saffron-Exchange"
+                    >Saffron Exchange</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/Saffron-Collection"
+                    class="menu_items_mobile py-2 pl-6 block"
+                    aria-label="Saffron-Collection"
+                    >Saffron Collection</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/Quality-Assurance"
+                    class="menu_items_mobile py-2 pl-6 block"
+                    aria-label="Quality-Assurance"
+                    >Quality Assurance</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="navbar_item_mobile">
+              <a
+                href="/gallery.html"
+                class="menu_items_mobile flex py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors"
+                aria-label="Gallery"
+                >Gallery</a
+              >
+            </li>
+
+            <li class="navbar_item_mobile">
+              <a
+                href="/netprice"
+                class="menu_items_mobile flex py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors"
+                aria-label="netprice"
+                >Net Price</a
+              >
+            </li>
+
+            <li class="navbar_item_mobile">
+              <a
+                href="/science"
+                class="menu_items_mobile flex py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors"
+                aria-label="Science"
+                >Science</a
+              >
+            </li>
+            <li class="navbar_item_mobile">
+              <a
+                href="/blog"
+                class="menu_items_mobile flex py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors"
+                aria-label="Blog"
+                >Blog</a
+              >
+            </li>
+            <li class="navbar_item_mobile sidebar_dropdown">
+              <span
+                class="sidebar_dropdown-toggle flex items-center justify-between py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors cursor-pointer"
+                aria-label="Market"
+              >
+                About
+
+                <svg
+                  class="icon w-4 h-4 ml-auto transition-transform text-inherit font-bold"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-chevron-up"></use>
+                </svg>
+              </span>
+              <ul class="sidebar_dropdown-menu">
+                <li>
+                  <a href="/about" class="menu_items_mobile py-2 pl-6 block" aria-label="about us"
+                    >About Us</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/testimonial.html"
+                    class="menu_items_mobile py-2 pl-6 block"
+                    aria-label="Testimonial"
+                    >Testimonial</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li class="navbar_item_mobile sidebar_dropdown">
+              <span
+                class="sidebar_dropdown-toggle flex items-center justify-between py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors cursor-pointer"
+                aria-label="Contact"
+              >
+                Contact
+                <svg
+                  class="icon w-4 h-4 ml-auto transition-transform text-inherit font-bold"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-chevron-up"></use>
+                </svg>
+              </span>
+              <ul class="sidebar_dropdown-menu">
+                <li>
+                  <a
+                    href="/contactus.html"
+                    class="menu_items_mobile py-2 pl-6 block"
+                    aria-label="contactus"
+                    >Contact us</a
+                  >
+                </li>
+                <li>
+                  <a href="/work.html" class="menu_items_mobile py-2 pl-6 block" aria-label="work"
+                    >Work us</a
+                  >
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </header>
+
+    <nav id="navbar" class="navbar sticky top-0 z-20 flex items-center justify-center">
+      <div class="container xl:max-w-full flex items-center justify-between capitalize">
+        <a
+          href="/"
+          class="navbar__logo cursor-auto lg:w-[160px] h-14 max-h-14"
+          aria-label="logo of flonita"
+        >
+          <svg class="w-[110px] md:w-[130px] cursor-pointer" xmlns="http://www.w3.org/2000/svg">
+            <use xlink:href="/__spritemap#sprite-black"></use>
+          </svg>
+        </a>
+        <ul class="hidden lg:flex items-center gap-5 3xl:gap-6 text-[15px] removeCLS2 lg:hidden">
+          <li class="navbar_item">
+            <a href="/" aria-label="home" class="menu_items_a">Home</a>
+          </li>
+          <li class="navbar_item group">
+            <a href="#" aria-label="market" class=""> <span>Market</span></a>
+
+            <ul
+              class="hidden flex flex-col scale-y-0 origin-top-left group-hover:scale-y-100 transition-all ease-linear group-hover:transition-all duration-300 group-hover:duration-150 absolute left-0 group-hover:top-6 z-10 w-[200px] capitalize text-secondary border border-gray-100 shadow-md shadow-gray-200 bg-white divide-y divide-gray-100"
+            >
+              <li>
+                <a
+                  href="/Farm-Expeditions"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Farm-Expeditions"
+                  >Farm Expeditions</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/Saffron-Exchange"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Saffron-Exchange"
+                  >Saffron Exchange</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/Saffron-Collection"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Saffron-Collection"
+                  >Saffron Collection</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/Quality-Assurance"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Quality-Assurance"
+                  >Quality Assurance</a
+                >
+              </li>
+            </ul>
+          </li>
+          <li class="navbar_item">
+            <a href="/gallery.html" aria-label="Gallery" class="menu_items_a">Gallery</a>
+          </li>
+          <li class="navbar_item">
+            <a href="#" aria-label="Net price" class="menu_items_a">Net price</a>
+          </li>
+          <li class="navbar_item">
+            <a href="science.html" aria-label="Science" class="menu_items_a">Science</a>
+          </li>
+          <li class="navbar_item">
+            <a href="blog.html" aria-label="Blog" class="menu_items_a">Blog</a>
+          </li>
+          <li class="navbar_item group">
+            <a href="#" aria-label="About"><span>About</span></a>
+
+            <ul
+              class="hidden flex flex-col origin-top-left scale-y-0 group-hover:scale-y-100 transition-all ease-linear group-hover:transition-all duration-300 group-hover:duration-150 absolute left-0 group-hover:top-6 z-10 w-[200px] capitalize text-secondary border border-gray-100 shadow-md shadow-gray-200 bg-white divide-y divide-gray-100"
+            >
+              <li>
+                <a
+                  href="/aboutUs"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="AboutUs"
+                  >About us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/testimonial.html"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Testimonial"
+                  >Testimonial</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/Service"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Service"
+                  >Service</a
+                >
+              </li>
+            </ul>
+          </li>
+          <li class="navbar_item group">
+            <a href="#" aria-label="Contact"><span>Contact</span></a>
+            <ul
+              class="hidden flex flex-col origin-top-left scale-y-0 group-hover:scale-y-100 transition-all ease-linear group-hover:transition-all duration-300 group-hover:duration-150 absolute left-0 group-hover:top-6 z-10 w-[200px] capitalize text-secondary border border-gray-100 shadow-md shadow-gray-200 bg-white divide-y divide-gray-100"
+            >
+              <li>
+                <a
+                  href="/contactus.html"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="ContactUs"
+                  >Contact us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/work.html"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="work"
+                  >Work With Us</a
+                >
+              </li>
+              <li></li>
+            </ul>
+          </li>
+        </ul>
+
+        <div
+          class="flex items-center justify-center lg:justify-between h-10 w-8 lg:w-[160px] removeCLS2 lg:hidden"
+        >
+          <button
+            id="btnOpenMenu"
+            class="text-secondary block lg:hidden"
+            aria-label="this is an button for open sidebar menu"
+            type="button"
+          >
+            <svg class="w-8 h-8" xmlns="http://www.w3.org/2000/svg">
+              <use
+                class="w-8 h-8"
+                width="32px"
+                height="32px"
+                xlink:href="/__spritemap#sprite-menu"
+              ></use>
+            </svg>
+          </button>
+
+          <!-- sign in  -->
+          <div
+            class="signin_box_container removeCLS3 hidden grow"
+            aria-label="this is your profile"
+          >
+            <div
+              class="flex flex-row justify-start items-end w-full text-black gap-2 cursor-pointer"
+              id="signinLogo"
+            >
+              <div class="">Hi Hamed</div>
+              <div class="pb-[2px]">
+                <svg
+                  class="w-4 h-4 rotate-180 text-inherit mr-[2px] font-bold"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use
+                    class="w-[16px] h-[16px] font-bold"
+                    width="16px"
+                    height="16px"
+                    xlink:href="/__spritemap#sprite-chevron-up"
+                  ></use>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <a
+            href="/cart.html"
+            class="hidden lg:flex relative w-9 h-9 text-primary hover:text-lightblue items-center justify-center rounded-full transition-colors"
+            aria-label="this is shopping cart icon"
+          >
+            <svg
+              class="w-8 h-8 text-inherit flex items-center justify-center mx-auto"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <use
+                class="w-8 h-8"
+                width="32px"
+                height="32px"
+                xlink:href="/__spritemap#sprite-shoppingBagLine"
+              ></use>
+            </svg>
+            <div
+              class="absolute top-[1px] -left-2 text-white font-bold text-base leading-4 rounded-full bg-black w-[19px] h-4 flex justify-center items-center"
+            >
+              1
+            </div>
+          </a>
+        </div>
+      </div>
+    </nav>
+    <!-- flow menu test  -->
+    <!-- You must save the element structure -->
+    <div class="flow-menu3 container border-t border-b border-gray-200 py-1 h-9 cursor-text">
+      <div class="text-sm md:bg-transparent w-full overflow-hidden">
+        <div class="custom-linear-slider custom-linear-slider3">
+          <div class="custom-linear-slider-wrapper">
+            <div class="custom-linear-slider-slide flex items-center justify-center px-8" dir="ltr">
+              <svg class="w-5 h-5 text-inherit font-bold" xmlns="http://www.w3.org/2000/svg">
+                <use class="text-[#006800]" xlink:href="/__spritemap#sprite-up"></use>
+              </svg>
+              <span class="up">1.5%</span>
+              <p class="ml-3">Iranian saffron</p>
+            </div>
+            <div class="custom-linear-slider-slide flex items-center justify-center px-8" dir="ltr">
+              <svg class="w-5 h-5 text-inherit font-bold" xmlns="http://www.w3.org/2000/svg">
+                <use class="text-[#8d0000]" xlink:href="/__spritemap#sprite-down"></use>
+              </svg>
+              <span class="down">0.10%</span>
+              <p class="ml-3">Afghanistan saffron</p>
+            </div>
+            <div class="custom-linear-slider-slide flex items-center justify-center px-8" dir="ltr">
+              <svg class="w-5 h-5 text-inherit font-bold" xmlns="http://www.w3.org/2000/svg">
+                <use class="text-[#8d0000]" xlink:href="/__spritemap#sprite-down"></use>
+              </svg>
+              <span class="down">0.10%</span>
+              <p class="ml-3">Alll</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- <main class="my-8">
+      <form action="" class="container bg-white rounded-md">
+        <section class="flex flex-col md:flex-row gap-4 my-3">
+          <div class="grid grid-cols-2 bg-white w-full md:w-1/2 p-2">
+            <label for="id_name" class="flex flex-col text-sm font-medium gap-1">
+              <span>Your name</span>
+              <input
+                type="text"
+                name="name"
+                id="id_name"
+                required
+                autocomplete="off"
+                class="p-2 rounded-lg border border-gray-200 text-gray-700 placeholder:text-gray-500 focus:border-primary outline-none"
+                placeholder="Ex. Bonnie Green"
+              />
+            </label>
+          </div>
+          <div class="bg-white w-full md:w-1/2 p-3">
+            <div
+              class="flex flex-col justify-between items-center gap-3 w-full p-4 rounded-lg bg-gray-100 border-gray-400"
+            >
+              <div class="flex flex-row justify-between items-center w-full">
+                <label for="id_visa" class="flex flex-row items-center gap-2 cursor-pointer">
+                  <input type="radio" name="visa" id="id_visa" />
+
+                  <p class="flex flex-col">
+                    <span class="text-gray-500 fint-semibold">Visa ending in 7658</span
+                    ><span class="text-gray-500 text-sm">Expiry 10/2025</span>
+                  </p>
+                </label>
+                <svg
+                  width="88"
+                  height="48"
+                  viewBox="0 0 88 48"
+                  fill="#1434CB"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M56.992 10c-6.213 0-11.765 3.18-11.765 9.057 0 6.738 9.847 7.204 9.847 10.589 0 1.425-1.654 2.701-4.48 2.701-4.008 0-7.005-1.783-7.005-1.783l-1.282 5.93S45.76 38 50.342 38c6.793 0 12.138-3.337 12.138-9.313 0-7.12-9.888-7.572-9.888-10.714 0-1.117 1.357-2.34 4.174-2.34 3.178 0 5.772 1.296 5.772 1.296l1.254-5.727S60.971 10 56.992 10M.15 10.432l-.15.865s2.614.472 4.968 1.415c3.03 1.08 3.247 1.71 3.757 3.663l5.563 21.18h7.457l11.488-27.123h-7.44l-7.381 18.44-3.013-15.63c-.276-1.79-1.675-2.81-3.388-2.81zm36.075 0-5.837 27.122h7.095l5.816-27.122zm39.568 0c-1.71 0-2.617.905-3.282 2.486L62.117 37.554h7.44l1.44-4.106h9.063l.876 4.106H87.5l-5.727-27.122zm.968 7.328 2.205 10.177h-5.908z"
+                  />
+                </svg>
+              </div>
+
+              <div class="flex flex-row items-center gap-3 w-full">
+                <button type="button" class="text-sm text-gray-700 hover:underline font-semibold">
+                  Edit
+                </button>
+                <button type="button" class="text-sm text-gray-700 hover:underline font-semibold">
+                  Eelete
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <button type="submit" class="btn bg-primary hover:bg-lightblue py-2 px-4 text-white me-4">
+          SAVE ENTRIES
+        </button>
+        <button type="reset" class="btn bg-primary hover:bg-lightblue py-2 px-4 text-white">
+          CANCEL
+        </button>
+      </form>
+    </main> -->
+
+    <main class="container mx-auto py-10">
+      <form
+        id="billingPaymentForm"
+        class="bg-white grid grid-cols-1 md:grid-cols-2 gap-8 p-4 rounded-md"
+      >
+        <!-- Left Section - Address Form -->
+        <section class="space-y-6">
+          <div class="grid grid-cols-2 gap-x-6 gap-y-6">
+            <!-- <div>
+              <label for="id_country" class="block text-xs font-medium text-gray-700 mb-2"
+                >Country
+                <span class="text-red-600">*</span>
+              </label>
+              <input
+                type="text"
+                id="id_country"
+                name="country"
+                required
+                placeholder="United States"
+                class="focus:border-primary outline-none w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none"
+              />
+            </div> -->
+
+            <div id="custom-select-flonita" class="relative">
+              <label for="id_state" class="block text-xs font-medium text-gray-700 mb-2"
+                >Country<span class="text-red-600">*</span></label
+              >
+              <button
+                id="toggle-btn-flonita"
+                type="button"
+                class="focus:border-primary outline-none w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none text-left flex justify-between items-center"
+              >
+                <span id="selected-value-flonita">Choose a country</span>
+                <svg
+                  class="w-5 h-5 text-gray-600"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M19 9l-7 7-7-7"
+                  ></path>
+                </svg>
+              </button>
+
+              <div
+                id="options-container-flonita"
+                class="absolute z-10 mt-1 w-full bg-white border border-gray-300 rounded shadow-lg hidden"
+              >
+                <div
+                  class="flex flex-row items-center w-full border-b border-gray-200 focus:outline-none"
+                >
+                  <svg
+                    class="w-5 h-5 hover:text-primary bg-transparent mx-1"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <use xlink:href="/__spritemap#sprite-search"></use>
+                  </svg>
+                  <input
+                    type="text"
+                    id="search-input-flonita"
+                    placeholder="search..."
+                    class="search w-full px-3 py-2 bg-white border-none focus:outline-none"
+                  />
+                </div>
+
+                <ul id="options-list-flonita" class="max-h-40 overflow-auto">
+                  <li class="option-item-flonita px-3 py-2 hover:bg-gray-100 cursor-pointer">a</li>
+                  <li class="option-item-flonita px-3 py-2 hover:bg-gray-100 cursor-pointer">b</li>
+                  <li class="option-item-flonita px-3 py-2 hover:bg-gray-100 cursor-pointer">c</li>
+                </ul>
+              </div>
+            </div>
+
+            <div>
+              <label for="id_state" class="block text-xs font-medium text-gray-700 mb-2"
+                >State/County<span class="text-red-600">*</span></label
+              >
+              <input
+                type="text"
+                id="id_state"
+                name="state"
+                placeholder="Ex. California"
+                class="focus:border-primary outline-none w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none"
+              />
+              <!-- required -->
+              <!-- class="w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" -->
+            </div>
+            <!-- <div>
+              <label for="id_town" class="block text-xs font-medium text-gray-700 mb-2"
+                >Town/City<span class="text-red-600">*</span></label
+              >
+              <input
+                type="text"
+                id="id_town"
+                name="town"
+                required
+                placeholder="Ex. Sacramento"
+                class="focus:border-primary outline-none w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none"
+              /> -->
+            <!-- class="w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" -->
+            <!-- </div> -->
+
+            <div id="custom-city-select" class="relative">
+              <label for="id_town" class="block text-xs font-medium text-gray-700 mb-2"
+                >Town/City<span class="text-red-600">*</span></label
+              >
+              <button
+                id="toggle-btn-city"
+                type="button"
+                class="focus:border-primary outline-none w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none text-left flex justify-between items-center"
+                disabled
+              >
+                <span id="selected-city">Choose a city</span>
+                <svg
+                  class="w-5 h-5 text-gray-600"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M19 9l-7 7-7-7"
+                  />
+                </svg>
+              </button>
+
+              <div
+                id="city-options-container"
+                class="absolute z-10 mt-1 w-full bg-white border border-gray-300 rounded shadow-lg hidden"
+              >
+                <ul id="city-options-list" class="max-h-40 overflow-auto"></ul>
+              </div>
+            </div>
+
+            <div>
+              <label for="id_zip" class="block text-xs font-medium text-gray-700 mb-2"
+                >Zip/Postal code<span class="text-red-600">*</span></label
+              >
+              <input
+                type="text"
+                id="id_zip"
+                name="zip"
+                required
+                placeholder="Ex. 123456"
+                class="focus:border-primary outline-none w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none"
+              />
+              <!-- class="w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" -->
+            </div>
+            <div class="col-span-2">
+              <label for="id_address" class="block text-xs font-medium text-gray-700 mb-2"
+                >Address<span class="text-red-600">*</span></label
+              >
+              <input
+                type="text"
+                id="od_address"
+                name="address"
+                required
+                placeholder="Enter your address"
+                class="focus:border-primary outline-none w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none"
+              />
+              <!-- class="w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" -->
+            </div>
+            <div>
+              <label for="id_streetNumber" class="block text-xs font-medium text-gray-700 mb-2"
+                >Street number</label
+              >
+              <input
+                type="text"
+                id="id_streetNumber"
+                name="streetNumber"
+                placeholder="Enter your street number"
+                class="focus:border-primary outline-none w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none"
+              />
+              <!-- class="w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" -->
+            </div>
+            <div>
+              <label for="id_recipient" class="block text-xs font-medium text-gray-700 mb-2"
+                >Recipient</label
+              >
+              <input
+                type="text"
+                id="id_recipient"
+                name="recipient"
+                placeholder="Ex. Bonnie Green"
+                class="focus:border-primary outline-none w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none"
+              />
+              <!-- class="w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" -->
+            </div>
+            <div>
+              <label for="id_companyName" class="block text-xs font-medium text-gray-700 mb-2"
+                >Company name</label
+              >
+              <input
+                type="text"
+                id="id_companyName"
+                name="companyName"
+                placeholder="Flowbite LLC"
+                class="focus:border-primary outline-none w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none"
+              />
+              <!-- class="w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" -->
+            </div>
+            <div>
+              <label for="id_vatNumber" class="block text-xs font-medium text-gray-700 mb-2"
+                >VAT number<span class="text-red-600">*</span></label
+              >
+              <input
+                type="text"
+                id="id_vatNumber"
+                name="vatNumber"
+                required
+                placeholder="DE42313253"
+                class="focus:border-primary outline-none w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none"
+              />
+              <!-- class="w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" -->
+            </div>
+            <div class="col-span-2">
+              <label for="additionalInfo" class="block text-xs font-medium text-gray-700 mb-2"
+                >Additional info</label
+              >
+              <textarea
+                id="additionalInfo"
+                name="additionalInfo"
+                rows="4"
+                placeholder="Receipt Info (optional)"
+              ></textarea>
+              <!-- class="w-full rounded-md border border-gray-300 bg-gray-50 px-3 py-2 text-sm placeholder-gray-400 resize-y focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" -->
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <div class="flex items-center justify-between text-sm border-b border-gray-200">
+              <div>
+                <span class="font-semibold text-gray-900">Set billing address</span>
+                <p class="text-gray-500">
+                  You will be asked to verify your billing address for all Flonita purchases.
+                </p>
+              </div>
+              <label for="billingToggle" class="relative inline-flex items-center cursor-pointer">
+                <input type="checkbox" value="" id="billingToggle" class="sr-only" checked />
+                <!-- <div
+                  class="w-12 h-6 bg-gray-300 rounded-full peer-focus:ring-2 peer-focus:ring-blue-500"
+                ></div> -->
+              </label>
+            </div>
+            <div class="flex items-center justify-between text-sm">
+              <div>
+                <span class="font-semibold text-gray-900">Set shipping address</span>
+                <p class="text-gray-500">
+                  You will be asked to verify your shipping address for all Flonita purchases.
+                </p>
+              </div>
+              <label for="shippingToggle" class="relative inline-flex items-center cursor-pointer">
+                <input type="checkbox" value="" id="shippingToggle" class="sr-only" checked />
+                <!-- <div
+                  class="w-12 h-6 bg-gray-300 rounded-full peer-focus:ring-2 peer-focus:ring-blue-500"
+                ></div> -->
+              </label>
+            </div>
+          </div>
+        </section>
+
+        <!-- Right Section - Payment Methods -->
+        <section class="space-y-6">
+          <fieldset class="border border-gray-200 rounded-md p-4 space-y-4">
+            <legend class="font-semibold text-gray-900 mb-2">Payment methods</legend>
+            <!-- Payment method 1 -->
+            <label
+              class="flex items-center justify-between bg-gray-50 rounded-md p-3 cursor-pointer border border-transparent hover:border-blue-400 focus-within:border-blue-500 relative"
+            >
+              <div class="flex flex-col">
+                <div class="flex items-start space-x-3">
+                  <input type="radio" name="paymentMethod" value="visa" class="mt-1" checked />
+                  <div class="flex flex-col text-sm text-gray-900 font-semibold">
+                    <span>Visa ending in 7658</span>
+                    <span class="text-xs text-gray-500">Expiry 10/2025</span>
+                  </div>
+                </div>
+                <div class="flex space-x-3 mt-2 text-sm">
+                  <button
+                    type="button"
+                    class="underline hover:text-blue-900 focus:outline-none focus:underline"
+                  >
+                    Edit
+                  </button>
+                  <button
+                    type="button"
+                    class="underline hover:text-blue-900 focus:outline-none focus:underline"
+                  >
+                    Delete
+                  </button>
+                </div>
+              </div>
+
+              <!-- <img
+                src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e07f1b02-1471-41f9-a78c-b3733a3de4ec.png"
+                alt="VISA blue logo with bold letters on white background, rectangle shape"
+                class="ml-4 flex-shrink-0"
+                onerror="this.style.display='none'"
+              /> -->
+              <svg
+                width="88"
+                height="48"
+                viewBox="0 0 88 48"
+                fill="#1434CB"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M56.992 10c-6.213 0-11.765 3.18-11.765 9.057 0 6.738 9.847 7.204 9.847 10.589 0 1.425-1.654 2.701-4.48 2.701-4.008 0-7.005-1.783-7.005-1.783l-1.282 5.93S45.76 38 50.342 38c6.793 0 12.138-3.337 12.138-9.313 0-7.12-9.888-7.572-9.888-10.714 0-1.117 1.357-2.34 4.174-2.34 3.178 0 5.772 1.296 5.772 1.296l1.254-5.727S60.971 10 56.992 10M.15 10.432l-.15.865s2.614.472 4.968 1.415c3.03 1.08 3.247 1.71 3.757 3.663l5.563 21.18h7.457l11.488-27.123h-7.44l-7.381 18.44-3.013-15.63c-.276-1.79-1.675-2.81-3.388-2.81zm36.075 0-5.837 27.122h7.095l5.816-27.122zm39.568 0c-1.71 0-2.617.905-3.282 2.486L62.117 37.554h7.44l1.44-4.106h9.063l.876 4.106H87.5l-5.727-27.122zm.968 7.328 2.205 10.177h-5.908z"
+                />
+              </svg>
+            </label>
+            <!-- Payment method 2 -->
+            <label
+              class="flex items-center justify-between bg-gray-50 rounded-md p-3 cursor-pointer border border-transparent hover:border-blue-400 focus-within:border-blue-500 relative"
+            >
+              <div class="flex flex-col">
+                <div class="flex items-start space-x-3">
+                  <input type="radio" name="paymentMethod" value="mastercard" class="mt-1" />
+                  <div class="flex flex-col text-sm text-gray-900 font-semibold">
+                    <span>Mastercard ending in 8429</span>
+                    <span class="text-xs text-gray-500">Expiry 10/2025</span>
+                  </div>
+                </div>
+                <div class="flex space-x-3 mt-2 text-sm">
+                  <button
+                    type="button"
+                    class="underline hover:text-blue-900 focus:outline-none focus:underline"
+                  >
+                    Edit
+                  </button>
+                  <button
+                    type="button"
+                    class="underline hover:text-blue-900 focus:outline-none focus:underline"
+                  >
+                    Delete
+                  </button>
+                </div>
+              </div>
+
+              <!-- <img
+                src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/64477b1e-34ec-47f9-94e2-cc20da94974a.png"
+                alt="Mastercard red and orange circular logo on white background"
+                class="ml-4 flex-shrink-0"
+                onerror="this.style.display='none'"
+              /> -->
+              <svg
+                width="75"
+                height="46.154"
+                viewBox="0 0 75 46.154"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path d="M47.434 4.934H27.242V41.22h20.192z" fill="#FF5F00" />
+                <path
+                  d="M28.524 23.077a23.04 23.04 0 0 1 8.813-18.143 23.077 23.077 0 1 0 0 36.286 23.04 23.04 0 0 1-8.813-18.143"
+                  fill="#EB001B"
+                />
+                <path
+                  d="M74.675 23.077a23.08 23.08 0 0 1-12.99 20.756 23.08 23.08 0 0 1-24.346-2.613 23.08 23.08 0 0 0 0-36.286 23.076 23.076 0 0 1 37.336 18.143"
+                  fill="#F79E1B"
+                />
+              </svg>
+              <!-- <svg
+                width="156"
+                height="96"
+                viewBox="0 0 156 96"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path d="M98.663 10.263h-42v75.475h42z" fill="#FF5F00" />
+                <path
+                  d="M59.33 48a47.92 47.92 0 0 1 18.332-37.738 48 48 0 1 0 0 75.475A47.92 47.92 0 0 1 59.33 48"
+                  fill="#EB001B"
+                />
+                <path
+                  d="M155.323 48a48 48 0 0 1-27.02 43.173 48 48 0 0 1-50.64-5.436 48.006 48.006 0 0 0 0-75.475A47.998 47.998 0 0 1 155.323 48"
+                  fill="#F79E1B"
+                />
+              </svg> -->
+            </label>
+            <!-- Payment method 3 - Paypal -->
+            <label
+              class="flex items-center justify-between bg-gray-50 rounded-md p-3 cursor-pointer border border-transparent hover:border-blue-400 focus-within:border-blue-500 relative"
+            >
+              <div class="flex flex-col">
+                <div class="flex items-start space-x-3">
+                  <input type="radio" name="paymentMethod" value="paypal" class="mt-1" />
+                  <div class="flex flex-col text-sm text-gray-900 font-semibold">
+                    <span>Paypal account</span>
+                    <span class="text-xs text-gray-500">name@example.com</span>
+                  </div>
+                </div>
+                <div class="flex space-x-3 mt-2 text-sm">
+                  <button
+                    type="button"
+                    class="underline hover:text-blue-900 focus:outline-none focus:underline"
+                  >
+                    Edit
+                  </button>
+                  <button
+                    type="button"
+                    class="underline hover:text-blue-900 focus:outline-none focus:underline"
+                  >
+                    Delete
+                  </button>
+                </div>
+              </div>
+
+              <!-- <img
+                src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/0c45f29d-866d-472f-a2db-c4ae069c2bfc.png"
+                alt="PayPal blue logo with stylized P on white background"
+                class="ml-4 flex-shrink-0"
+                onerror="this.style.display='none'"
+              /> -->
+              <svg
+                width="96"
+                height="32"
+                viewBox="0 0 96 32"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M35.475 8.515h-5.25a.73.73 0 0 0-.72.615L27.38 22.593a.437.437 0 0 0 .433.505h2.506a.73.73 0 0 0 .721-.616l.573-3.631a.73.73 0 0 1 .72-.617h1.662c3.458 0 5.454-1.673 5.975-4.99.235-1.45.01-2.59-.67-3.39-.745-.876-2.069-1.34-3.826-1.34m.606 4.916c-.287 1.884-1.727 1.884-3.119 1.884h-.792l.556-3.518a.44.44 0 0 1 .432-.37h.363c.948 0 1.843 0 2.305.541.276.323.36.802.255 1.463m15.089-.06h-2.514a.44.44 0 0 0-.433.37l-.11.703-.177-.255c-.544-.79-1.758-1.054-2.969-1.054-2.778 0-5.151 2.105-5.613 5.056-.24 1.473.101 2.88.936 3.862.766.903 1.863 1.28 3.167 1.28 2.238 0 3.48-1.44 3.48-1.44l-.112.699a.437.437 0 0 0 .431.506h2.265a.73.73 0 0 0 .72-.616l1.36-8.605a.436.436 0 0 0-.431-.505m-3.505 4.894c-.242 1.436-1.382 2.4-2.836 2.4-.73 0-1.314-.234-1.688-.677-.372-.44-.513-1.068-.395-1.767.227-1.424 1.386-2.42 2.817-2.42.714 0 1.295.238 1.677.685.383.453.535 1.084.425 1.78m16.895-4.896h-2.527a.73.73 0 0 0-.604.321l-3.484 5.133-1.477-4.933a.73.73 0 0 0-.7-.52h-2.483a.438.438 0 0 0-.416.579l2.783 8.166-2.616 3.694a.437.437 0 0 0 .357.69h2.523c.24 0 .464-.116.6-.313l8.403-12.13a.437.437 0 0 0-.36-.686m8.365-4.856h-5.25a.73.73 0 0 0-.72.615l-2.124 13.463a.437.437 0 0 0 .431.505h2.695a.51.51 0 0 0 .503-.431l.603-3.816a.73.73 0 0 1 .72-.617h1.661c3.46 0 5.455-1.673 5.977-4.99.235-1.45.009-2.59-.67-3.39-.746-.876-2.069-1.34-3.826-1.34m.606 4.916c-.286 1.884-1.726 1.884-3.118 1.884h-.792l.557-3.518a.436.436 0 0 1 .431-.37h.363c.948 0 1.843 0 2.305.541.275.323.359.802.254 1.463m15.087-.06h-2.513a.44.44 0 0 0-.431.37l-.111.703-.177-.255c-.544-.79-1.757-1.054-2.969-1.054-2.778 0-5.15 2.105-5.612 5.056-.24 1.473.1 2.88.936 3.862.767.903 1.862 1.28 3.166 1.28 2.239 0 3.48-1.44 3.48-1.44l-.112.699a.438.438 0 0 0 .433.506h2.264a.73.73 0 0 0 .72-.616l1.36-8.605a.438.438 0 0 0-.434-.505m-3.504 4.894c-.241 1.436-1.383 2.4-2.837 2.4-.729 0-1.314-.234-1.688-.677-.372-.44-.511-1.068-.395-1.767.228-1.424 1.386-2.42 2.818-2.42.714 0 1.294.238 1.676.685.385.453.537 1.084.426 1.78m6.468-9.382-2.155 13.709a.437.437 0 0 0 .431.505h2.167c.36 0 .666-.26.72-.616L94.87 9.02a.437.437 0 0 0-.432-.506h-2.426a.44.44 0 0 0-.431.37M5.578 25.714l.401-2.55-.894-.02H.815l2.966-18.82a.24.24 0 0 1 .241-.206h7.201c2.39 0 4.04.498 4.902 1.48.404.46.66.942.785 1.472.13.555.133 1.22.005 2.03l-.009.058v.52l.404.228c.34.18.61.387.818.624.345.393.569.894.663 1.487.097.61.065 1.337-.095 2.159-.184.946-.482 1.77-.884 2.444a5 5 0 0 1-1.4 1.535c-.535.38-1.17.667-1.888.851-.695.181-1.488.273-2.358.273h-.56a1.7 1.7 0 0 0-1.096.403 1.7 1.7 0 0 0-.571 1.02l-.042.229-.71 4.495-.032.165c-.008.052-.023.078-.045.096a.12.12 0 0 1-.073.026z"
+                  fill="#253B80"
+                />
+                <path
+                  d="M17.693 9.22q-.032.205-.073.421c-.95 4.876-4.199 6.56-8.348 6.56H7.159c-.507 0-.935.369-1.014.87l-1.081 6.86-.307 1.944a.54.54 0 0 0 .534.625h3.747c.444 0 .82-.323.89-.76l.037-.19.706-4.478.045-.245a.9.9 0 0 1 .89-.762h.56c3.631 0 6.473-1.474 7.304-5.74.347-1.781.167-3.269-.751-4.315a3.6 3.6 0 0 0-1.026-.79"
+                  fill="#179BD7"
+                />
+                <path
+                  d="M16.7 8.823a8 8 0 0 0-.923-.205 12 12 0 0 0-1.863-.136H8.27a.896.896 0 0 0-.89.762l-1.2 7.605-.035.221c.08-.5.507-.869 1.014-.869h2.113c4.15 0 7.398-1.685 8.348-6.56q.042-.216.073-.422a5 5 0 0 0-.993-.396"
+                  fill="#222D65"
+                />
+                <path
+                  d="M7.38 9.244a.9.9 0 0 1 .89-.76h5.644c.669 0 1.293.043 1.863.135q.243.039.475.09a8 8 0 0 1 .661.18q.42.141.781.33c.283-1.801-.002-3.028-.976-4.139-1.074-1.223-3.013-1.747-5.493-1.747h-7.2a1.03 1.03 0 0 0-1.018.87l-3 19.012a.62.62 0 0 0 .611.715h4.446l1.116-7.08z"
+                  fill="#253B80"
+                />
+              </svg>
+            </label>
+            <!-- Payment method 4 - Pay Crypto -->
+            <label
+              class="flex items-center justify-between bg-gray-50 rounded-md p-3 cursor-pointer border border-transparent hover:border-blue-400 focus-within:border-blue-500 relative"
+            >
+              <div class="flex flex-col">
+                <div class="flex items-start space-x-3">
+                  <input type="radio" name="paymentMethod" value="crypto" class="mt-1" />
+                  <div class="flex flex-col text-sm text-gray-900 font-semibold">
+                    <span>Pay Crypto</span>
+                    <span class="text-xs text-gray-500">pay with Bitpay</span>
+                  </div>
+                </div>
+                <div class="flex space-x-3 mt-2 text-sm">
+                  <button
+                    type="button"
+                    class="underline hover:text-blue-900 focus:outline-none focus:underline"
+                  >
+                    Edit
+                  </button>
+                  <button
+                    type="button"
+                    class="underline hover:text-blue-900 focus:outline-none focus:underline"
+                  >
+                    Delete
+                  </button>
+                </div>
+              </div>
+
+              <!-- <img
+                src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/82fd83ae-f217-41cc-8eee-d711ba2fa935.png"
+                alt="PayPal blue logo with stylized P on white background"
+                class="ml-4 flex-shrink-0"
+                onerror="this.style.display='none'"
+              /> -->
+              <svg
+                width="96"
+                height="32"
+                viewBox="0 0 96 32"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M35.475 8.515h-5.25a.73.73 0 0 0-.72.615L27.38 22.593a.437.437 0 0 0 .433.505h2.506a.73.73 0 0 0 .721-.616l.573-3.631a.73.73 0 0 1 .72-.617h1.662c3.458 0 5.454-1.673 5.975-4.99.235-1.45.01-2.59-.67-3.39-.745-.876-2.069-1.34-3.826-1.34m.606 4.916c-.287 1.884-1.727 1.884-3.119 1.884h-.792l.556-3.518a.44.44 0 0 1 .432-.37h.363c.948 0 1.843 0 2.305.541.276.323.36.802.255 1.463m15.089-.06h-2.514a.44.44 0 0 0-.433.37l-.11.703-.177-.255c-.544-.79-1.758-1.054-2.969-1.054-2.778 0-5.151 2.105-5.613 5.056-.24 1.473.101 2.88.936 3.862.766.903 1.863 1.28 3.167 1.28 2.238 0 3.48-1.44 3.48-1.44l-.112.699a.437.437 0 0 0 .431.506h2.265a.73.73 0 0 0 .72-.616l1.36-8.605a.436.436 0 0 0-.431-.505m-3.505 4.894c-.242 1.436-1.382 2.4-2.836 2.4-.73 0-1.314-.234-1.688-.677-.372-.44-.513-1.068-.395-1.767.227-1.424 1.386-2.42 2.817-2.42.714 0 1.295.238 1.677.685.383.453.535 1.084.425 1.78m16.895-4.896h-2.527a.73.73 0 0 0-.604.321l-3.484 5.133-1.477-4.933a.73.73 0 0 0-.7-.52h-2.483a.438.438 0 0 0-.416.579l2.783 8.166-2.616 3.694a.437.437 0 0 0 .357.69h2.523c.24 0 .464-.116.6-.313l8.403-12.13a.437.437 0 0 0-.36-.686m8.365-4.856h-5.25a.73.73 0 0 0-.72.615l-2.124 13.463a.437.437 0 0 0 .431.505h2.695a.51.51 0 0 0 .503-.431l.603-3.816a.73.73 0 0 1 .72-.617h1.661c3.46 0 5.455-1.673 5.977-4.99.235-1.45.009-2.59-.67-3.39-.746-.876-2.069-1.34-3.826-1.34m.606 4.916c-.286 1.884-1.726 1.884-3.118 1.884h-.792l.557-3.518a.436.436 0 0 1 .431-.37h.363c.948 0 1.843 0 2.305.541.275.323.359.802.254 1.463m15.087-.06h-2.513a.44.44 0 0 0-.431.37l-.111.703-.177-.255c-.544-.79-1.757-1.054-2.969-1.054-2.778 0-5.15 2.105-5.612 5.056-.24 1.473.1 2.88.936 3.862.767.903 1.862 1.28 3.166 1.28 2.239 0 3.48-1.44 3.48-1.44l-.112.699a.438.438 0 0 0 .433.506h2.264a.73.73 0 0 0 .72-.616l1.36-8.605a.438.438 0 0 0-.434-.505m-3.504 4.894c-.241 1.436-1.383 2.4-2.837 2.4-.729 0-1.314-.234-1.688-.677-.372-.44-.511-1.068-.395-1.767.228-1.424 1.386-2.42 2.818-2.42.714 0 1.294.238 1.676.685.385.453.537 1.084.426 1.78m6.468-9.382-2.155 13.709a.437.437 0 0 0 .431.505h2.167c.36 0 .666-.26.72-.616L94.87 9.02a.437.437 0 0 0-.432-.506h-2.426a.44.44 0 0 0-.431.37M5.578 25.714l.401-2.55-.894-.02H.815l2.966-18.82a.24.24 0 0 1 .241-.206h7.201c2.39 0 4.04.498 4.902 1.48.404.46.66.942.785 1.472.13.555.133 1.22.005 2.03l-.009.058v.52l.404.228c.34.18.61.387.818.624.345.393.569.894.663 1.487.097.61.065 1.337-.095 2.159-.184.946-.482 1.77-.884 2.444a5 5 0 0 1-1.4 1.535c-.535.38-1.17.667-1.888.851-.695.181-1.488.273-2.358.273h-.56a1.7 1.7 0 0 0-1.096.403 1.7 1.7 0 0 0-.571 1.02l-.042.229-.71 4.495-.032.165c-.008.052-.023.078-.045.096a.12.12 0 0 1-.073.026z"
+                  fill="#253B80"
+                />
+                <path
+                  d="M17.693 9.22q-.032.205-.073.421c-.95 4.876-4.199 6.56-8.348 6.56H7.159c-.507 0-.935.369-1.014.87l-1.081 6.86-.307 1.944a.54.54 0 0 0 .534.625h3.747c.444 0 .82-.323.89-.76l.037-.19.706-4.478.045-.245a.9.9 0 0 1 .89-.762h.56c3.631 0 6.473-1.474 7.304-5.74.347-1.781.167-3.269-.751-4.315a3.6 3.6 0 0 0-1.026-.79"
+                  fill="#179BD7"
+                />
+                <path
+                  d="M16.7 8.823a8 8 0 0 0-.923-.205 12 12 0 0 0-1.863-.136H8.27a.896.896 0 0 0-.89.762l-1.2 7.605-.035.221c.08-.5.507-.869 1.014-.869h2.113c4.15 0 7.398-1.685 8.348-6.56q.042-.216.073-.422a5 5 0 0 0-.993-.396"
+                  fill="#222D65"
+                />
+                <path
+                  d="M7.38 9.244a.9.9 0 0 1 .89-.76h5.644c.669 0 1.293.043 1.863.135q.243.039.475.09a8 8 0 0 1 .661.18q.42.141.781.33c.283-1.801-.002-3.028-.976-4.139-1.074-1.223-3.013-1.747-5.493-1.747h-7.2a1.03 1.03 0 0 0-1.018.87l-3 19.012a.62.62 0 0 0 .611.715h4.446l1.116-7.08z"
+                  fill="#253B80"
+                />
+              </svg>
+            </label>
+
+            <button
+              type="button"
+              id="addPaymentMethodBtn"
+              class="w-full border border-gray-300 hover:border-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500 rounded-md py-3 text-sm font-semibold text-gray-900 flex items-center justify-center space-x-2"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5 text-gray-700"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="2"
+                aria-hidden="true"
+              >
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+              </svg>
+              <span>Add new payment method</span>
+            </button>
+          </fieldset>
+
+          <div class="space-y-4 pt-2">
+            <div class="flex items-center justify-between text-sm border-b border-gray-200">
+              <div>
+                <span class="font-semibold text-gray-900">Payment method</span>
+                <p class="text-gray-500">
+                  The selected payment method will be the default payment method for future product
+                  purchases.
+                </p>
+              </div>
+              <label for="paymentToggle" class="relative inline-flex items-center cursor-pointer">
+                <input type="checkbox" value="" id="paymentToggle" class="sr-only" />
+                <!-- <div
+                  class="w-12 h-6 bg-gray-300 rounded-full peer-focus:ring-2 peer-focus:ring-blue-500"
+                ></div> -->
+              </label>
+            </div>
+            <div class="flex items-center justify-between text-sm">
+              <div>
+                <span class="font-semibold text-gray-900">Purchase verification</span>
+                <p class="text-gray-500">
+                  You will be asked to verify any product purchase using a code sent to your contact
+                  information
+                </p>
+              </div>
+              <label for="purchaseToggle" class="relative inline-flex items-center cursor-pointer">
+                <input type="checkbox" value="" id="purchaseToggle" class="sr-only" checked />
+                <!-- <div
+                  class="w-12 h-6 bg-gray-300 rounded-full peer-focus:ring-2 peer-focus:ring-blue-500"
+                ></div> -->
+              </label>
+            </div>
+          </div>
+        </section>
+        <div class="mt-12 flex space-x-4">
+          <button
+            type="submit"
+            class="bg-primary text-white font-semibold px-8 py-3 rounded-sm hover:bg-lightblue outline-none border-none"
+          >
+            <!-- focus:ring-2 focus:ring-red-700 -->
+            SAVE ENTRIES
+          </button>
+          <button
+            type="button"
+            id="cancelBtn"
+            class="bg-primary text-white font-semibold px-8 py-3 rounded-sm hover:bg-lightblue outline-none border-none"
+          >
+            CANCEL
+          </button>
+        </div>
+      </form>
+    </main>
+
+    <footer class="relative z-10">
+      <!-- link menu section -->
+      <section class="bg-secondary2 py-20">
+        <div
+          class="container xl:max-w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-white 3xl:leading-8"
+        >
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center gap-3">
+              <div class="bg-primary w-1 h-6"></div>
+              <p class="w-[calc(100%-1rem)] text-[15px] font-bold uppercase">ABOUT FLONITA</p>
+            </div>
+            <p class="leading-6 text-justify text-[15px] text-gray-text">
+              Flon­ita is a private joint stock com­pany cre­ated by a few chem­istry and
+              en­vir­on­ment­al health en­gin­eer­ing col­lege pro­fess­ors to meet the heightened
+              world­wide qual­ity saf­fron de­mand. We en­sure the qual­ity of our Saf­fron products
+              through labor­at­ory ana­lys­is and proudly of­fer a valu­able spice based on
+              sci­entif­ic prin­ciples rather than ex­ag­ger­ated ad­vert­ising.
+            </p>
+          </div>
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center gap-3">
+              <div class="bg-primary w-1 h-6"></div>
+              <p class="w-[calc(100%-1rem)] text-[15px] font-bold uppercase">CERTIFIED</p>
+            </div>
+            <p class="leading-6 text-justify text-[15px] text-gray-text">
+              Our Saf­fron products are tested and cer­ti­fied in Ger­man labor­at­or­ies to; ISO
+              3632, ISO 9001, FSSC 22000, ISO 22000, HAC­CP...
+            </p>
+            <div>
+              <!-- <div class="CustomSlider swiper certified-slider-mini2 3xl:mt-5">
+                <div class="CustomSlider-wrapper swiper-wrapper">
+                  <div
+                    class="CustomSlider-slide swiper-slide flex items-center justify-center"
+                    alt="logo-1"
+                  >
+                    <img
+                      src="src/assets/images/logo/logo10.png"
+                      class="mx-auto"
+                      alt="logo-1"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div
+                    class="CustomSlider-slide swiper-slide flex items-center justify-center"
+                    alt="logo-2"
+                  >
+                    <img
+                      src="src/assets/images/reduce/logo11.webp"
+                      class="mx-auto"
+                      alt="logo-2"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div
+                    class="CustomSlider-slide swiper-slide flex items-center justify-center"
+                    alt="logo-3"
+                  >
+                    <img
+                      src="src/assets/images/logo/logo7.png"
+                      class="mx-auto"
+                      alt="logo-3"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div
+                    class="CustomSlider-slide swiper-slide flex items-center justify-center"
+                    alt="logo-4"
+                  >
+                    <img
+                      src="src/assets/images/logo/logo8.png"
+                      class="mx-auto"
+                      alt="logo-4"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div
+                    class="CustomSlider-slide swiper-slide flex items-center justify-center"
+                    alt="logo-5"
+                  >
+                    <img
+                      src="src/assets/images/logo/logo9.png"
+                      class="mx-auto"
+                      alt="logo-5"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div
+                    class="CustomSlider-slide swiper-slide flex items-center justify-center"
+                    alt="logo-4"
+                  >
+                    <img
+                      src="src/assets/images/logo/logo8.png"
+                      class="mx-auto"
+                      alt="logo-4"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                </div>
+              </div> -->
+
+              <div class="3xl:mt-5 flex flex-row justify-between items-center">
+                <img
+                  class="lg:w-1/2"
+                  src="src/assets/images/logo/logo10.png"
+                  alt="logo-1"
+                  loading="lazy"
+                  width="150px"
+                  height="95px"
+                />
+                <img
+                  class="lg:w-1/2"
+                  src="src/assets/images/reduce/logo11.webp"
+                  alt="logo-2"
+                  loading="lazy"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+
+              <!-- <div class="CustomSlider certified-slider-mini2 3xl:mt-5">
+                <div class="CustomSlider-wrapper">
+                  <div class="CustomSlider-slide flex items-center justify-center" alt="logo-1">
+                    <img
+                      src="src/assets/images/logo/logo10.png"
+                      alt="logo-1"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+
+                  <div class="CustomSlider-slide flex items-center justify-center" alt="logo-2">
+                    <img
+                      src="src/assets/images/reduce/logo11.webp"
+                      alt="logo-2"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div class="CustomSlider-slide flex items-center justify-center" alt="logo-3">
+                    <img
+                      src="src/assets/images/logo/logo7.png"
+                      alt="logo-3"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div class="CustomSlider-slide flex items-center justify-center" alt="logo-4">
+                    <img
+                      src="src/assets/images/logo/logo8.png"
+                      alt="logo-4"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div class="CustomSlider-slide flex items-center justify-center" alt="logo-5">
+                    <img
+                      src="src/assets/images/logo/logo9.png"
+                      alt="logo-5"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div class="CustomSlider-slide flex items-center justify-center" alt="logo-4">
+                    <img
+                      src="src/assets/images/logo/logo8.png"
+                      alt="logo-4"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                </div>
+              </div> -->
+            </div>
+          </div>
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center gap-3">
+              <div class="bg-primary w-1 h-6"></div>
+              <p class="w-[calc(100%-1rem)] text-[15px] font-bold uppercase">CONTACT INFORMATION</p>
+            </div>
+            <p class="leading-6 text-justify text-[15px] text-gray-text">
+              Science And Technology Park of Gonabad University of Medical Sciences, Professor
+              Mahdizadeh Blvd, Khorasan Razavi, Gonabad, Iran.
+            </p>
+            <ul class="space-y-3">
+              <li>
+                <span class="w-full">
+                  <a
+                    href="tel:+989156717014"
+                    class="flex w-fit items-center gap-2 text-white hover:text-[#6595eb] transition-colors tooltip"
+                    data-tooltip="emergency call"
+                    aria-label="this is our emergency call"
+                  >
+                    <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                      <use xlink:href="/__spritemap#sprite-tel"></use>
+                    </svg>
+                    <p class="">+98 915 671 7014</p>
+                  </a>
+                </span>
+              </li>
+
+              <li>
+                <a
+                  href="mailto:info@flonita.com"
+                  class="flex w-fit items-center gap-2 text-white hover:text-[#6595eb] transition-colors tooltip"
+                  data-tooltip="flonita email"
+                  aria-label="this is our email address"
+                >
+                  <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                    <use xlink:href="/__spritemap#sprite-email2"></use>
+                  </svg>
+                  <p class="">info[at]flonita.com</p>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.flonita.com/Contact/"
+                  class="flex w-max items-center gap-2 text-white hover:text-[#6595eb] transition-colors tooltip"
+                  data-tooltip="Office location"
+                  aria-label="this is our office location"
+                >
+                  <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                    <use xlink:href="/__spritemap#sprite-location2"></use>
+                  </svg>
+                  <p class="">Khorasan, Iran</p>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center gap-3">
+              <div class="bg-primary w-1 h-6"></div>
+              <p class="w-[calc(100%-1rem)] text-[15px] font-bold uppercase">SUBSCRIBE US</p>
+            </div>
+            <p class="leading-6 text-justify text-[15px] text-gray-text">
+              Find out what's happening at the Flonita Saffron market-the latest news or special
+              offers on our tours, and great Saffron discount deals!
+            </p>
+            <form action="" class="flex flex-col gap-4 3xl:gap-8">
+              <input
+                type="text"
+                class="input_text text-sm leading-4 rounded-none focus:outline-none outline-none"
+                id="txtEmail"
+                name="email"
+                placeholder="Email Address"
+                autocomplete="off"
+              />
+              <button
+                type="submit"
+                class="btn_primary h-[53.5px]"
+                aria-label="submit your email for Subscribe our newsletter"
+              >
+                Subscribe now
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+      <!-- copyright and social media link section -->
+      <section class="bg-secondary3 pb-20 md:pb-20 lg:pb-[30px] py-8" id="footer__copy_right">
+        <div
+          class="container xl:max-w-full flex flex-col lg:flex-row items-center justify-between gap-4 lg:gap-6 text-white"
+        >
+          <ul
+            class="flex flex-wrap justify-center lg:justify-start items-center gap-2 3xl:gap-6 text-[15px] lg:pl-12 order-2 lg:order-1"
+          >
+            <li>
+              <a
+                href="/OurPrivacyPolicy.html"
+                class="text-white hover:text-primary transition-colors"
+                aria-label="Our Privacy Policy"
+                >Our Privacy Policy</a
+              >
+            </li>
+            <li class="text-gray-300">|</li>
+            <li>
+              <a
+                href="/faq.html"
+                class="text-white hover:text-primary transition-colors"
+                aria-label="our faq"
+              >
+                FAQ
+              </a>
+            </li>
+            <li class="text-gray-300">|</li>
+            <li>
+              <a
+                href="/TermCondition.html"
+                class="text-white hover:text-primary transition-colors"
+                aria-label="Term & Condition"
+              >
+                Term & Condition
+              </a>
+            </li>
+          </ul>
+          <ul class="flex items-center gap-4 relative order-1 lg:order-2">
+            <li>
+              <a
+                href="#"
+                class="w-[40px] h-[40px] bg-secondary4 rounded-full flex items-center justify-center text-white hover:bg-white hover:text-primary transition-colors"
+                aria-label="our instagram page"
+              >
+                <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-instagram"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#"
+                class="w-[40px] h-[40px] bg-secondary4 rounded-full flex items-center justify-center text-white hover:bg-white hover:text-primary transition-colors"
+                aria-label="our telegram channel"
+              >
+                <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-telegram"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#"
+                class="w-[40px] h-[40px] bg-secondary4 rounded-full flex items-center justify-center text-white hover:bg-white hover:text-primary transition-colors"
+                aria-label="our whatsapp"
+              >
+                <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-whatsapp"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+          <p class="text-[13px] smd:text-[15px] lg:pr-12 order-3 lg:order-3" id="toastHandler">
+            Copyright © 2024 Flonita. All rights reserved
+          </p>
+        </div>
+      </section>
+    </footer>
+
+    <!-- float navbar bottom -->
+    <div class="footer__bottom-nav">
+      <ul class="w-full grid grid-cols-4">
+        <li class="w-full flex justify-center p-5">
+          <button
+            class="flex justify-center w-full cursor-pointer"
+            aria-label="this is profile icon"
+            id="signinlogo-mobile"
+            type="button"
+          >
+            <svg class="w-7 h-7 text-inherit" xmlns="http://www.w3.org/2000/svg">
+              <use xlink:href="/__spritemap#sprite-profile"></use>
+            </svg>
+          </button>
+        </li>
+        <li class="w-full flex justify-center p-5">
+          <a
+            href="/"
+            class="flex justify-center w-full sprite-HomeIcon"
+            aria-label="this is search icon"
+          >
+            <svg class="w-7 h-7 text-inherit" xmlns="http://www.w3.org/2000/svg">
+              <use xlink:href="/__spritemap#sprite-HomeIcon"></use>
+            </svg>
+          </a>
+        </li>
+        <li class="w-full flex justify-center p-5">
+          <a href="#" class="flex justify-center w-full" aria-label="this is article icon">
+            <svg class="w-7 h-7 text-inherit" xmlns="http://www.w3.org/2000/svg">
+              <use xlink:href="/__spritemap#sprite-post"></use>
+            </svg>
+          </a>
+        </li>
+        <li class="w-full flex justify-center p-5">
+          <a
+            href="/cart.html"
+            class="flex justify-center w-full relative sprite-cart"
+            aria-label="this is shopping cart icon"
+          >
+            <svg class="w-7 h-7" xmlns="http://www.w3.org/2000/svg">
+              <use xlink:href="/__spritemap#sprite-cart"></use>
+            </svg>
+            <div
+              class="absolute -top-3 left-1/2 text-white font-bold text-base leading-4 rounded-full bg-black w-[19px] h-4 flex justify-center items-center"
+            >
+              1
+            </div>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- toast  -->
+    <div class="toast_container" id="EmailToast" style="display: none">
+      <div class="toast-close-box">×</div>
+      <div class="toast_wrapper">
+        <div
+          class="flex items-center w-full h-full p-4 text-sm text-lightblue rounded-lg bg-blue-50 border-2 border-blue-400 shadow-2xl"
+          role="alert"
+        >
+          <div class="flex flex-col justify-center items-center w-full h-full">
+            <span class="font-bold text-2xl sm:text-3xl">You are signed out!</span>
+            <div class="my-2 text-secondary leading-6 pe-2">
+              <p class="lg:text-lg">sign in to unlock all features</p>
+            </div>
+            <div class="w-full sm:w-[250px] my-2">
+              <a href="#" class="btn_primary" aria-label="Scroll to our latest products section"
+                >Sign in / Register</a
+              >
+            </div>
+            <div
+              class="close-btn my-2 pt-3 text-secondary text-xl font-bold pe-2 uppercase cursor-pointer"
+            >
+              close
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/script/critical.js"></script>
+    <script type="module" src="/src/script/noncritical.js"></script>
+    <script type="module" src="/src/script/user-payment-inf.js"></script>
+    <script type="module" src="/src/script/login-box.js"></script>
+  </body>
+</html>

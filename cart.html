@@ -1,0 +1,2525 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flonita - cart</title>
+    <meta name="description" content="Flonita is a theurgist for ultimate enthusiasm" />
+    <meta name="keywords" content="Saffron, Flonita" />
+    <link rel="canonical" href="http://flonita.com/" />
+    <meta name="robots" content="index" follow />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="TITLE OF YOUR POST OR PAGE" />
+    <meta property="og:description" content="Flonita is a theurgist for ultimate enthusiasm" />
+    <meta property="og:image" content="LINK TO THE IMAGE FILE" />
+    <meta property="og:url" content="PERMALINK" />
+    <meta property="og:site_name" content="SITE NAME" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@YourTwitterHandle" />
+    <meta name="twitter:title" content="عنوان صفحه شما" />
+    <meta name="twitter:description" content="Flonita is a theurgist for ultimate enthusiasm" />
+    <meta name="twitter:image" content="URL تصویر شما" />
+    <meta name="theme-color" content="#fef7f7" />
+    <style type="text/css">
+      @font-face {
+        font-family: "Open Sans" !important;
+        src: url("src/assets/fonts/OpenSansVar.woff2") format("woff2") !important;
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+      }
+    </style>
+    <!-- <link rel="stylesheet" type="text/css" href="./src/style/critical.scss" /> -->
+    <!-- <link rel="stylesheet" type="text/css" href="./src/style/noncritical.scss" /> -->
+    <!-- <link rel="stylesheet" type="text/css" href="./src/style/indexold.scss" /> -->
+    <link rel="stylesheet" type="text/css" href="./src/style/cart.scss" />
+    <!-- <link rel="manifest" href="/src/manifest.webmanifest" crossorigin="use-credentials" /> -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" as="fetch" />
+  </head>
+  <body class="overflow-hidden" id="body">
+    <header>
+      <div
+        id="preloader"
+        class="fixed inset-0 bg-[#fef7f7] w-full h-full z-[100] flex justify-center items-center gap-4 transition-opacity duration-300"
+      >
+        <!-- <div
+          id="preloader-spinner"
+          class="rounded-md w-10 h-10 border-[#fef7f7] border-4 border-t-4 animate-spin absolute"
+        ></div> -->
+      </div>
+
+      <section
+        class="hidden md:flex py-4 border-b border-gray-300 h-12 items-center justify-center text-sm"
+      >
+        <div class="container xl:max-w-full flex items-center hidden removeCLS">
+          <ul class="flex items-center gap-4 leading-[22.4px] text-secondary">
+            <li class="link_hover">
+              <a
+                href="tel:+989156717014"
+                class="flex items-center gap-2 transition-colors tooltip hover:text-[#6595eb]"
+                data-tooltip="emergency call"
+                aria-label="this is our emergency call"
+              >
+                <svg class="w-5 h-5 text-primary" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-tel"></use>
+                </svg>
+                <p class="w-[calc(100%-2.25rem)]">+989156717014</p>
+              </a>
+            </li>
+            <li class="link_hover">
+              <a
+                href="mailto:info@flonita.com"
+                class="flex items-center gap-2 transition-colors tooltip"
+                data-tooltip="flonita email"
+                aria-label="this is our email address"
+              >
+                <svg class="w-5 h-5 text-primary" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-email"></use>
+                </svg>
+                <p class="w-[calc(100%-2.25rem)]">info[at]flonita.com</p>
+              </a>
+            </li>
+            <li class="link_hover">
+              <a
+                href="/Contact"
+                class="flex items-center gap-2 transition-colors tooltip"
+                data-tooltip="Office location"
+                aria-label="this is our office location"
+              >
+                <svg class="w-5 h-5 text-primary" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-location"></use>
+                </svg>
+                <p>Khorasan, Iran</p>
+              </a>
+            </li>
+          </ul>
+
+          <ul class="flex items-center gap-7">
+            <li class="link_hover">
+              <a
+                href="/facebook"
+                class="flex items-center transition-colors font-semibold"
+                aria-label="Facebook"
+              >
+                <svg
+                  class="w-5 h-5 text-primary"
+                  width="20"
+                  height="20"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-facebookIcon"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="link_hover">
+              <a
+                href="/Twitter"
+                class="flex items-center transition-colors font-semibold"
+                aria-label="Twitter"
+              >
+                <svg
+                  class="w-5 h-5 text-primary"
+                  width="20"
+                  height="20"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-twitterIcon"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="link_hover">
+              <a
+                href="/LinkedIn"
+                class="flex items-center transition-colors font-semibold"
+                aria-label="LinkedIn"
+              >
+                <svg
+                  class="w-5 h-5 text-primary"
+                  width="20"
+                  height="20"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-LinkedInIcon"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="link_hover">
+              <a
+                href="/Instagram"
+                class="flex items-center transition-colors font-semibold"
+                aria-label="Instagram"
+              >
+                <svg
+                  class="w-5 h-5 text-primary"
+                  width="20"
+                  height="20"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-instagram"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </header>
+    <nav id="navbar" class="navbar sticky top-0 z-20 flex items-center justify-center">
+      <div class="container xl:max-w-full flex items-center justify-between capitalize">
+        <a
+          href="/"
+          class="navbar__logo cursor-auto lg:w-[160px] h-14 max-h-14"
+          aria-label="logo of flonita"
+        >
+          <svg class="w-[110px] md:w-[130px] cursor-pointer" xmlns="http://www.w3.org/2000/svg">
+            <use xlink:href="/__spritemap#sprite-black"></use>
+          </svg>
+        </a>
+        <ul class="hidden lg:flex items-center gap-5 3xl:gap-6 text-[15px] removeCLS2 lg:hidden">
+          <li class="navbar_item">
+            <a href="/" aria-label="home" class="menu_items_a">Home</a>
+          </li>
+          <li class="navbar_item group">
+            <a href="#" aria-label="market" class=""> <span>Market</span></a>
+
+            <!-- <ul
+              class="hidden flex flex-col scale-y-0 origin-top-left group-hover:scale-y-100 transition-all ease-linear group-hover:transition-all duration-300 group-hover:duration-150 absolute left-0 group-hover:top-6 z-10 w-[200px] capitalize text-secondary border border-gray-100 shadow-md shadow-gray-200 bg-white divide-y divide-gray-100"
+            >
+              <li>
+                <a
+                  href="/tour"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="tour"
+                  >Buy in tour</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/store"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="store"
+                  >Buy from store</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/order"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="order"
+                  >leave an order</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/quality"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="quality"
+                  >quality control</a
+                >
+              </li>
+            </ul> -->
+
+            <ul
+              class="hidden flex flex-col scale-y-0 origin-top-left group-hover:scale-y-100 transition-all ease-linear group-hover:transition-all duration-300 group-hover:duration-150 absolute left-0 group-hover:top-6 z-10 w-[200px] capitalize text-secondary border border-gray-100 shadow-md shadow-gray-200 bg-white divide-y divide-gray-100"
+            >
+              <li>
+                <a
+                  href="/Farm-Expeditions"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Farm-Expeditions"
+                  >Farm Expeditions</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/Saffron-Exchange"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Saffron-Exchange"
+                  >Saffron Exchange</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/Saffron-Collection"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Saffron-Collection"
+                  >Saffron Collection</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/Quality-Assurance"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Quality-Assurance"
+                  >Quality Assurance</a
+                >
+              </li>
+            </ul>
+          </li>
+          <li class="navbar_item">
+            <a href="/gallery.html" aria-label="Gallery" class="menu_items_a">Gallery</a>
+          </li>
+          <li class="navbar_item">
+            <a href="#" aria-label="Net price" class="menu_items_a">Net price</a>
+          </li>
+          <li class="navbar_item">
+            <a href="science.html" aria-label="Science" class="menu_items_a">Science</a>
+          </li>
+          <li class="navbar_item">
+            <a href="blog.html" aria-label="Blog" class="menu_items_a">Blog</a>
+          </li>
+          <li class="navbar_item group">
+            <a href="#" aria-label="About"><span>About</span></a>
+
+            <ul
+              class="hidden flex flex-col origin-top-left scale-y-0 group-hover:scale-y-100 transition-all ease-linear group-hover:transition-all duration-300 group-hover:duration-150 absolute left-0 group-hover:top-6 z-10 w-[200px] capitalize text-secondary border border-gray-100 shadow-md shadow-gray-200 bg-white divide-y divide-gray-100"
+            >
+              <li>
+                <a
+                  href="/aboutUs"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="AboutUs"
+                  >About us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/testimonial.html"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Testimonial"
+                  >Testimonial</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/Service"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Service"
+                  >Service</a
+                >
+              </li>
+            </ul>
+          </li>
+          <li class="navbar_item group">
+            <a href="#" aria-label="Contact"><span>Contact</span></a>
+            <ul
+              class="hidden flex flex-col origin-top-left scale-y-0 group-hover:scale-y-100 transition-all ease-linear group-hover:transition-all duration-300 group-hover:duration-150 absolute left-0 group-hover:top-6 z-10 w-[200px] capitalize text-secondary border border-gray-100 shadow-md shadow-gray-200 bg-white divide-y divide-gray-100"
+            >
+              <li>
+                <a
+                  href="/contactus.html"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="ContactUs"
+                  >Contact us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/work.html"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="work"
+                  >Work With Us</a
+                >
+              </li>
+              <li></li>
+            </ul>
+          </li>
+        </ul>
+
+        <div
+          class="flex items-center justify-center lg:justify-between h-10 w-8 lg:w-[160px] removeCLS2 lg:hidden"
+        >
+          <button
+            id="btnOpenMenu"
+            class="text-secondary block lg:hidden"
+            aria-label="this is an button for open sidebar menu"
+            type="button"
+          >
+            <svg class="w-8 h-8" xmlns="http://www.w3.org/2000/svg">
+              <use
+                class="w-8 h-8"
+                width="32px"
+                height="32px"
+                xlink:href="/__spritemap#sprite-menu"
+              ></use>
+            </svg>
+          </button>
+
+          <!-- sign in  -->
+          <div
+            class="signin_box_container removeCLS3 hidden grow"
+            aria-label="this is your profile"
+          >
+            <div
+              class="flex flex-row justify-start items-end w-full text-black gap-2 cursor-pointer"
+              id="signinLogo"
+            >
+              <div class="">Hi Hamed</div>
+              <div class="pb-[2px]">
+                <svg
+                  class="w-4 h-4 rotate-180 text-inherit mr-[2px] font-bold"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use
+                    class="w-[16px] h-[16px] font-bold"
+                    width="16px"
+                    height="16px"
+                    xlink:href="/__spritemap#sprite-chevron-up"
+                  ></use>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <a
+            href="/cart.html"
+            class="hidden lg:flex relative w-9 h-9 text-primary hover:text-lightblue items-center justify-center rounded-full transition-colors"
+            aria-label="this is shopping cart icon"
+          >
+            <svg
+              class="w-8 h-8 text-inherit flex items-center justify-center mx-auto"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <use
+                class="w-8 h-8"
+                width="32px"
+                height="32px"
+                xlink:href="/__spritemap#sprite-shoppingBagLine"
+              ></use>
+            </svg>
+            <div
+              class="absolute top-[1px] -left-2 text-white font-bold text-base leading-4 rounded-full bg-black w-[19px] h-4 flex justify-center items-center"
+            >
+              1
+            </div>
+          </a>
+        </div>
+      </div>
+    </nav>
+    <!-- flow menu test  -->
+    <!-- You must save the element structure -->
+    <div class="flow-menu3 container border-t border-b border-gray-200 py-1 h-9 cursor-text">
+      <div class="text-sm md:bg-transparent w-full overflow-hidden">
+        <div class="custom-linear-slider custom-linear-slider3">
+          <div class="custom-linear-slider-wrapper">
+            <div class="custom-linear-slider-slide flex items-center justify-center px-8" dir="ltr">
+              <svg class="w-5 h-5 text-inherit font-bold" xmlns="http://www.w3.org/2000/svg">
+                <use class="text-[#006800]" xlink:href="/__spritemap#sprite-up"></use>
+              </svg>
+              <span class="up">1.5%</span>
+              <p class="ml-3">Iranian saffron</p>
+            </div>
+            <div class="custom-linear-slider-slide flex items-center justify-center px-8" dir="ltr">
+              <svg class="w-5 h-5 text-inherit font-bold" xmlns="http://www.w3.org/2000/svg">
+                <use class="text-[#8d0000]" xlink:href="/__spritemap#sprite-down"></use>
+              </svg>
+              <span class="down">0.10%</span>
+              <p class="ml-3">Afghanistan saffron</p>
+            </div>
+            <div class="custom-linear-slider-slide flex items-center justify-center px-8" dir="ltr">
+              <svg class="w-5 h-5 text-inherit font-bold" xmlns="http://www.w3.org/2000/svg">
+                <use class="text-[#8d0000]" xlink:href="/__spritemap#sprite-down"></use>
+              </svg>
+              <span class="down">0.10%</span>
+              <p class="ml-3">Alll</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- mobile menu -->
+    <aside id="sideMenu" class="sidebar_menu">
+      <div class="sidebar_menu-overlay" id="sidebar_menu-overlay"></div>
+      <div class="sidebar_menu-container" id="sidebar_menu-container">
+        <div class="flex justify-end p-4">
+          <button
+            class="sidebar_menu-close"
+            id="sidebar_menu-close"
+            aria-label="this is button for close the sidebar menu"
+            type="button"
+          >
+            <svg class="size-7 text-secondary" xmlns="http://www.w3.org/2000/svg">
+              <use xlink:href="/__spritemap#sprite-close"></use>
+            </svg>
+          </button>
+        </div>
+        <ul class="divide-y divide-gray-200 overflow-auto h-full max-h-[calc(100%-50px)]">
+          <li class="navbar_item_mobile">
+            <a
+              href="/"
+              class="menu_items_mobile flex py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors"
+              aria-label="home"
+              >Home</a
+            >
+          </li>
+          <li class="navbar_item_mobile sidebar_dropdown">
+            <span
+              class="sidebar_dropdown-toggle flex items-center justify-between py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors cursor-pointer"
+              aria-label="Market"
+            >
+              Market
+
+              <svg
+                class="icon w-4 h-4 ml-auto transition-transform text-inherit font-bold"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <use xlink:href="/__spritemap#sprite-chevron-up"></use>
+              </svg>
+            </span>
+            <!-- <ul class="sidebar_dropdown-menu">
+            <li>
+              <a href="/tour" class="menu_items_mobile py-2 pl-6 block" aria-label="tour"
+                >Buy in tour</a
+              >
+            </li>
+            <li>
+              <a href="/store" class="menu_items_mobile py-2 pl-6 block" aria-label="store"
+                >Buy from store</a
+              >
+            </li>
+            <li>
+              <a href="/order" class="menu_items_mobile py-2 pl-6 block" aria-label="order"
+                >Leave an order</a
+              >
+            </li>
+            <li>
+              <a href="/quality" class="menu_items_mobile py-2 pl-6 block" aria-label="quality"
+                >Quality control</a
+              >
+            </li>
+          </ul> -->
+            <ul class="sidebar_dropdown-menu">
+              <li>
+                <a
+                  href="/Farm-Expeditions"
+                  class="menu_items_mobile py-2 pl-6 block"
+                  aria-label="Farm-Expeditions"
+                  >Farm Expeditions</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/Saffron-Exchange"
+                  class="menu_items_mobile py-2 pl-6 block"
+                  aria-label="Saffron-Exchange"
+                  >Saffron Exchange</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/Saffron-Collection"
+                  class="menu_items_mobile py-2 pl-6 block"
+                  aria-label="Saffron-Collection"
+                  >Saffron Collection</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/Quality-Assurance"
+                  class="menu_items_mobile py-2 pl-6 block"
+                  aria-label="Quality-Assurance"
+                  >Quality Assurance</a
+                >
+              </li>
+            </ul>
+          </li>
+          <li class="navbar_item_mobile">
+            <a
+              href="/gallery.html"
+              class="menu_items_mobile flex py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors"
+              aria-label="Gallery"
+              >Gallery</a
+            >
+          </li>
+          <li class="navbar_item_mobile">
+            <a
+              href="/netprice"
+              class="menu_items_mobile flex py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors"
+              aria-label="netprice"
+              >Net Price</a
+            >
+          </li>
+          <li class="navbar_item_mobile">
+            <a
+              href="/science"
+              class="menu_items_mobile flex py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors"
+              aria-label="Science"
+              >Science</a
+            >
+          </li>
+          <li class="navbar_item_mobile">
+            <a
+              href="/blog"
+              class="menu_items_mobile flex py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors"
+              aria-label="Blog"
+              >Blog</a
+            >
+          </li>
+          <li class="navbar_item_mobile sidebar_dropdown">
+            <span
+              class="sidebar_dropdown-toggle flex items-center justify-between py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors cursor-pointer"
+              aria-label="Market"
+            >
+              About
+
+              <svg
+                class="icon w-4 h-4 ml-auto transition-transform text-inherit font-bold"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <use xlink:href="/__spritemap#sprite-chevron-up"></use>
+              </svg>
+            </span>
+            <ul class="sidebar_dropdown-menu">
+              <li>
+                <a href="/about" class="menu_items_mobile py-2 pl-6 block" aria-label="about us"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/testimonial.html"
+                  class="menu_items_mobile py-2 pl-6 block"
+                  aria-label="Testimonial"
+                  >Testimonial</a
+                >
+              </li>
+            </ul>
+          </li>
+
+          <li class="navbar_item_mobile sidebar_dropdown">
+            <span
+              class="sidebar_dropdown-toggle flex items-center justify-between py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors cursor-pointer"
+              aria-label="Contact"
+            >
+              Contact
+              <svg
+                class="icon w-4 h-4 ml-auto transition-transform text-inherit font-bold"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <use xlink:href="/__spritemap#sprite-chevron-up"></use>
+              </svg>
+            </span>
+            <ul class="sidebar_dropdown-menu">
+              <li>
+                <a
+                  href="/contactus.html"
+                  class="menu_items_mobile py-2 pl-6 block"
+                  aria-label="contactus"
+                  >Contact us</a
+                >
+              </li>
+              <li>
+                <a href="/work.html" class="menu_items_mobile py-2 pl-6 block" aria-label="work"
+                  >Work us</a
+                >
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </aside>
+    <!-- </header> -->
+
+    <main>
+      <section class="">
+        <div class="mx-auto pt-8">
+          <div class="relative isolate overflow-hidden px-6 py-24 text-center sm:px-16">
+            <div class="flex justify-center items-center mb-6">
+              <picture class="h-full overflow-hidden mx-auto">
+                <source
+                  loading="eager"
+                  type="image/webp"
+                  srcset="/assets/images/cart-bag.webp"
+                  media="(max-width: 576px)"
+                  width="179"
+                  height="100.5"
+                />
+
+                <source
+                  loading="eager"
+                  type="image/webp"
+                  srcset="/assets/images/cart-bag.webp"
+                  media="(min-width: 577px) and (max-width: 992px)"
+                  width="268.5"
+                  height="150.75"
+                />
+
+                <source
+                  loading="eager"
+                  type="image/webp"
+                  srcset="/assets/images/cart-bag.webp"
+                  media="(min-width: 993px)"
+                  width="358"
+                  height="201"
+                />
+
+                <img
+                  loading="eager"
+                  src="/assets/images/cart-bag.webp"
+                  alt="post-image"
+                  class="object-cover mx-auto"
+                  width="358"
+                  height="201"
+                />
+              </picture>
+            </div>
+
+            <h2
+              class="mx-auto max-w-[98%] sm:max-w-[530px] md:max-w-[630px] uppercase tracking-wide font-black text-2xl leading-5 md:text-5xl text-secondary mb-[15px]"
+            >
+              Your cart is empty
+            </h2>
+            <p class="mx-auto mt-6 max-w-xl text-[15px] leading-6 text-gray-600 mb-6">
+              Return to the store to add items for your delivery slot. Before proceed to checkout
+              you must add some products to your shopping cart. You will find a lot of interesting
+              products on our shop page.
+            </p>
+            <!-- <p class="mx-auto mt-2 max-w-xl text-lg leading-8 text-gray-600">
+              No obligations, just join and explore.
+            </p> -->
+            <!-- <div class="isolate mt-8 flex items-center justify-center -space-x-2 overflow-hidden">
+              <img
+                loading="lazy"
+                class="relative z-30 inline-block h-10 w-10 rounded-full ring-2 ring-white"
+                src="https://randomuser.me/api/portraits/men/34.jpg"
+                alt=""
+              />
+              <img
+                loading="lazy"
+                class="relative z-20 inline-block h-10 w-10 rounded-full ring-2 ring-white"
+                src="https://randomuser.me/api/portraits/women/2.jpg"
+                alt=""
+              />
+              <img
+                loading="lazy"
+                class="relative z-10 inline-block h-10 w-10 rounded-full ring-2 ring-white"
+                src="https://randomuser.me/api/portraits/women/3.jpg"
+                alt=""
+              />
+              <img
+                loading="lazy"
+                class="relative z-0 inline-block h-10 w-10 rounded-full ring-2 ring-white"
+                src="https://randomuser.me/api/portraits/men/4.jpg"
+                alt=""
+              />
+              <span class="!ml-2 font-bold italic">Join these awesome members</span>
+            </div> -->
+            <div class="mt-12 flex items-center justify-center gap-x-6">
+              <button
+                type="button"
+                class="text-md cursor-pointer relative inline-flex items-center gap-x-2 bg-primary text-white px-6 py-4 font-semibold shadow-sm hover:bg-[#6595eb] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+              >
+                <!-- <span class="absolute -top-5 left-0 w-full text-left text-xs italic text-black">No Obligations</span> -->
+                Explore More Products
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                  class="-mr-0.5 h-5 w-5"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M16.72 7.72a.75.75 0 011.06 0l3.75 3.75a.75.75 0 010 1.06l-3.75 3.75a.75.75 0 11-1.06-1.06l2.47-2.47H3a.75.75 0 010-1.5h16.19l-2.47-2.47a.75.75 0 010-1.06z"
+                    clip-rule="evenodd"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+            <svg
+              viewBox="0 0 1024 1024"
+              class="absolute left-1/2 top-1/2 -z-10 h-[72rem] w-[72rem] -translate-x-1/2 [mask-image:radial-gradient(closest-side,white,transparent)]"
+              aria-hidden="true"
+            >
+              <circle
+                cx="512"
+                cy="512"
+                r="512"
+                fill="url(#827591b1-ce8c-4110-b064-7cb85a0b1217)"
+                fill-opacity="0.9"
+              ></circle>
+              <defs>
+                <radialGradient id="827591b1-ce8c-4110-b064-7cb85a0b1217">
+                  <stop stop-color="#dc133b"></stop>
+                  <stop offset="1" stop-color="#dc133b"></stop>
+                </radialGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- footer -->
+
+    <footer class="relative z-10">
+      <!-- link menu section -->
+      <section class="bg-secondary2 py-20">
+        <div
+          class="container xl:max-w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-white 3xl:leading-8"
+        >
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center gap-3">
+              <div class="bg-primary w-1 h-6"></div>
+              <p class="w-[calc(100%-1rem)] text-[15px] font-bold uppercase">ABOUT FLONITA</p>
+            </div>
+            <p class="leading-6 text-justify text-[15px] text-gray-text">
+              Flon­ita is a private joint stock com­pany cre­ated by a few chem­istry and
+              en­vir­on­ment­al health en­gin­eer­ing col­lege pro­fess­ors to meet the heightened
+              world­wide qual­ity saf­fron de­mand. We en­sure the qual­ity of our Saf­fron products
+              through labor­at­ory ana­lys­is and proudly of­fer a valu­able spice based on
+              sci­entif­ic prin­ciples rather than ex­ag­ger­ated ad­vert­ising.
+            </p>
+          </div>
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center gap-3">
+              <div class="bg-primary w-1 h-6"></div>
+              <p class="w-[calc(100%-1rem)] text-[15px] font-bold uppercase">CERTIFIED</p>
+            </div>
+            <p class="leading-6 text-justify text-[15px] text-gray-text">
+              Our Saf­fron products are tested and cer­ti­fied in Ger­man labor­at­or­ies to; ISO
+              3632, ISO 9001, FSSC 22000, ISO 22000, HAC­CP...
+            </p>
+            <div>
+              <!-- <div class="CustomSlider certified-slider-mini2 3xl:mt-5">
+                <div class="CustomSlider-wrapper">
+                  <div class="CustomSlider-slide flex items-center justify-center" alt="logo-1">
+                    <img
+                      src="src/assets/images/logo/logo10.png"
+                      alt="logo-1"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div class="CustomSlider-slide flex items-center justify-center" alt="logo-2">
+                    <img
+                      src="src/assets/images/reduce/logo11.webp"
+                      alt="logo-2"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div class="CustomSlider-slide flex items-center justify-center" alt="logo-3">
+                    <img
+                      src="src/assets/images/logo/logo7.png"
+                      alt="logo-3"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div class="CustomSlider-slide flex items-center justify-center" alt="logo-4">
+                    <img
+                      src="src/assets/images/logo/logo8.png"
+                      alt="logo-4"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div class="CustomSlider-slide flex items-center justify-center" alt="logo-5">
+                    <img
+                      src="src/assets/images/logo/logo9.png"
+                      alt="logo-5"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div class="CustomSlider-slide flex items-center justify-center" alt="logo-4">
+                    <img
+                      src="src/assets/images/logo/logo8.png"
+                      alt="logo-4"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                </div>
+              </div> -->
+              <div class="3xl:mt-5 flex flex-row justify-between items-center">
+                <img
+                  class="lg:w-1/2"
+                  src="src/assets/images/logo/logo10.png"
+                  alt="logo-1"
+                  loading="lazy"
+                  width="150px"
+                  height="95px"
+                />
+                <img
+                  class="lg:w-1/2"
+                  src="src/assets/images/reduce/logo11.webp"
+                  alt="logo-2"
+                  loading="lazy"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+              <!-- <div class="swiper certified-slider-mini2 3xl:mt-5">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide flex items-center justify-center" alt="logo-1">
+                    <img
+                      src="src/assets/images/logo/logo10.png"
+                      class="mx-auto"
+                      alt="logo-1"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div class="swiper-slide flex items-center justify-center" alt="logo-2">
+                    <img
+                      src="src/assets/images/reduce/logo11.webp"
+                      class="mx-auto"
+                      alt="logo-2"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div class="swiper-slide flex items-center justify-center" alt="logo-3">
+                    <img
+                      src="src/assets/images/logo/logo7.png"
+                      class="mx-auto"
+                      alt="logo-3"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div class="swiper-slide flex items-center justify-center" alt="logo-4">
+                    <img
+                      src="src/assets/images/logo/logo8.png"
+                      class="mx-auto"
+                      alt="logo-4"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div class="swiper-slide flex items-center justify-center" alt="logo-5">
+                    <img
+                      src="src/assets/images/logo/logo9.png"
+                      class="mx-auto"
+                      alt="logo-5"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                  <div class="swiper-slide flex items-center justify-center" alt="logo-4">
+                    <img
+                      src="src/assets/images/logo/logo8.png"
+                      class="mx-auto"
+                      alt="logo-4"
+                      loading="lazy"
+                      width="150px"
+                      height="95px"
+                    />
+                  </div>
+                </div>
+              </div> -->
+            </div>
+          </div>
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center gap-3">
+              <div class="bg-primary w-1 h-6"></div>
+              <p class="w-[calc(100%-1rem)] text-[15px] font-bold uppercase">CONTACT INFORMATION</p>
+            </div>
+            <p class="leading-6 text-justify text-[15px] text-gray-text">
+              Science And Technology Park of Gonabad University of Medical Sciences, Professor
+              Mahdizadeh Blvd, Khorasan Razavi, Gonabad, Iran.
+            </p>
+            <ul class="space-y-3">
+              <li>
+                <span class="w-full">
+                  <a
+                    href="tel:+989156717014"
+                    class="flex w-fit items-center gap-2 text-white hover:text-[#6595eb] transition-colors tooltip"
+                    data-tooltip="emergency call"
+                    aria-label="this is our emergency call"
+                  >
+                    <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                      <use xlink:href="/__spritemap#sprite-tel"></use>
+                    </svg>
+                    <p class="">+98 915 671 7014</p>
+                  </a>
+                </span>
+              </li>
+
+              <li>
+                <a
+                  href="mailto:info@flonita.com"
+                  class="flex w-fit items-center gap-2 text-white hover:text-[#6595eb] transition-colors tooltip"
+                  data-tooltip="flonita email"
+                  aria-label="this is our email address"
+                >
+                  <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                    <use xlink:href="/__spritemap#sprite-email2"></use>
+                  </svg>
+                  <p class="">info[at]flonita.com</p>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.flonita.com/Contact/"
+                  class="flex w-max items-center gap-2 text-white hover:text-[#6595eb] transition-colors tooltip"
+                  data-tooltip="Office location"
+                  aria-label="this is our office location"
+                >
+                  <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                    <use xlink:href="/__spritemap#sprite-location2"></use>
+                  </svg>
+                  <p class="">Khorasan, Iran</p>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center gap-3">
+              <div class="bg-primary w-1 h-6"></div>
+              <p class="w-[calc(100%-1rem)] text-[15px] font-bold uppercase">SUBSCRIBE US</p>
+            </div>
+            <p class="leading-6 text-justify text-[15px] text-gray-text">
+              Find out what's happening at the Flonita Saffron market-the latest news or special
+              offers on our tours, and great Saffron discount deals!
+            </p>
+            <form action="" class="flex flex-col gap-4 3xl:gap-8">
+              <input
+                type="text"
+                class="input_text text-sm leading-4 rounded-none"
+                id="txtEmail"
+                name="email"
+                placeholder="Email Address"
+                autocomplete="off"
+              />
+              <button
+                type="submit"
+                class="btn_primary h-[53.5px]"
+                aria-label="submit your email for Subscribe our newsletter"
+              >
+                Subscribe now
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+      <!-- copyright and social media link section -->
+      <section class="bg-secondary3 pb-20 md:pb-20 lg:pb-[30px] py-8" id="footer__copy_right">
+        <div
+          class="container xl:max-w-full flex flex-col lg:flex-row items-center justify-between gap-4 lg:gap-6 text-white"
+        >
+          <ul
+            class="flex flex-wrap justify-center lg:justify-start items-center gap-2 3xl:gap-6 text-[15px] lg:pl-12 order-2 lg:order-1"
+          >
+            <li>
+              <a
+                href="/OurPrivacyPolicy.html"
+                class="text-white hover:text-primary transition-colors"
+                aria-label="Our Privacy Policy"
+                >Our Privacy Policy</a
+              >
+            </li>
+            <li class="text-gray-300">|</li>
+            <li>
+              <a
+                href="/faq.html"
+                class="text-white hover:text-primary transition-colors"
+                aria-label="our faq"
+              >
+                FAQ
+              </a>
+            </li>
+            <li class="text-gray-300">|</li>
+            <li>
+              <a
+                href="/TermCondition.html"
+                class="text-white hover:text-primary transition-colors"
+                aria-label="Term & Condition"
+              >
+                Term & Condition
+              </a>
+            </li>
+          </ul>
+          <ul class="flex items-center gap-4 relative order-1 lg:order-2">
+            <li>
+              <a
+                href="#"
+                class="w-[40px] h-[40px] bg-secondary4 rounded-full flex items-center justify-center text-white hover:bg-white hover:text-primary transition-colors"
+                aria-label="our instagram page"
+              >
+                <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-instagram"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#"
+                class="w-[40px] h-[40px] bg-secondary4 rounded-full flex items-center justify-center text-white hover:bg-white hover:text-primary transition-colors"
+                aria-label="our telegram channel"
+              >
+                <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-telegram"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#"
+                class="w-[40px] h-[40px] bg-secondary4 rounded-full flex items-center justify-center text-white hover:bg-white hover:text-primary transition-colors"
+                aria-label="our whatsapp"
+              >
+                <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-whatsapp"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+          <p class="text-[13px] smd:text-[15px] lg:pr-12 order-3 lg:order-3" id="toastHandler">
+            Copyright © 2024 Flonita. All rights reserved
+          </p>
+        </div>
+      </section>
+    </footer>
+
+    <!-- float navbar bottom -->
+    <div class="footer__bottom-nav">
+      <ul class="w-full grid grid-cols-4">
+        <li class="w-full flex justify-center p-5">
+          <button
+            class="flex justify-center w-full cursor-pointer"
+            aria-label="this is profile icon"
+            id="signinlogo-mobile"
+            type="button"
+          >
+            <svg class="w-7 h-7 text-inherit" xmlns="http://www.w3.org/2000/svg">
+              <use xlink:href="/__spritemap#sprite-profile"></use>
+            </svg>
+          </button>
+        </li>
+        <li class="w-full flex justify-center p-5">
+          <a
+            href="/"
+            class="flex justify-center w-full sprite-HomeIcon"
+            aria-label="this is search icon"
+          >
+            <svg class="w-7 h-7 text-inherit" xmlns="http://www.w3.org/2000/svg">
+              <use xlink:href="/__spritemap#sprite-HomeIcon"></use>
+            </svg>
+          </a>
+        </li>
+        <li class="w-full flex justify-center p-5">
+          <a href="#" class="flex justify-center w-full" aria-label="this is article icon">
+            <svg class="w-7 h-7 text-inherit" xmlns="http://www.w3.org/2000/svg">
+              <use xlink:href="/__spritemap#sprite-post"></use>
+            </svg>
+          </a>
+        </li>
+        <li class="w-full flex justify-center p-5">
+          <a
+            href="/cart.html"
+            class="flex justify-center w-full relative sprite-cart"
+            aria-label="this is shopping cart icon"
+          >
+            <svg class="w-7 h-7" xmlns="http://www.w3.org/2000/svg">
+              <use xlink:href="/__spritemap#sprite-cart"></use>
+            </svg>
+            <div
+              class="absolute -top-3 left-1/2 text-white font-bold text-base leading-4 rounded-full bg-black w-[19px] h-4 flex justify-center items-center"
+            >
+              1
+            </div>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- toast  -->
+    <div class="toast_container hidden" id="EmailToast">
+      <div class="toast-close-box">×</div>
+      <div class="toast_wrapper">
+        <div
+          class="flex items-center w-full h-full p-4 text-sm text-lightblue rounded-lg bg-blue-50 border-2 border-blue-400 shadow-2xl"
+          role="alert"
+        >
+          <div class="flex flex-col justify-center items-center w-full h-full">
+            <span class="font-bold text-2xl sm:text-3xl">You are signed out!</span>
+            <div class="my-2 text-secondary leading-6 pe-2">
+              <p class="lg:text-lg">sign in to unlock all features</p>
+            </div>
+            <div class="w-full sm:w-[250px] my-2">
+              <a href="#" class="btn_primary" aria-label="Scroll to our latest products section"
+                >Sign in / Register</a
+              >
+            </div>
+            <div
+              class="close-btn my-2 pt-3 text-secondary text-xl font-bold pe-2 uppercase cursor-pointer"
+            >
+              close
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- <div class="signin-overlay-container" id="signin-overlay-container">
+      <div class="singin-overlay-box overflow-y-hidden">
+        <div class="singin-overlay-child-close-btn">×</div>
+        <div class="singin-overlay-child flex flex-col scale-y-100 mb-3">
+          <div class="singin-overlay-child-element rounded-lg overflow-hidden">
+            <div
+              class="w-5 h-5 min-h-5 min-w-5 rounded-full border-2 border-primary flex justify-center items-center"
+            >
+              <div class="w-3 h-3 rounded-full border-0 bg-primary"></div>
+            </div>
+            <div class="grow py-2 ps-3 pe-4 flex justify-between" id="selectLanguageShow">
+              <div class="capitalize">english</div>
+              <div class="uppercase">en</div>
+            </div>
+            <div class="plus bg-gray-200">+</div>
+          </div>
+          <div class="singin-overlay-child-accordion max-h-0">
+            <div class="singin-overlay-child-fixed_first flex justify-center">
+              <a href="#" class="" aria-label="Scroll to our latest products section">Save</a>
+            </div>
+            <div class="border-t-2 my-2 border-gray-300 w-full"></div>
+            <div class="searchInput">
+              <input
+                id="searchLanguageInput"
+                type="text"
+                class="grow my-1 ms-1 rounded-s-md p-2"
+                placeholder="Search..."
+                autocomplete="off"
+              />
+              <div class="bg-secondary4 text-white h-12 flex justify-center items-center w-10">
+                <svg
+                  class="w-4 h-4 rotate-90 text-inherit mr-[2px] font-bold"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use
+                    class="w-[16px] h-[16px] font-bold"
+                    width="16px"
+                    height="16px"
+                    xlink:href="/__spritemap#sprite-search"
+                  ></use>
+                </svg>
+              </div>
+            </div>
+            <div class="flex flex-col w-full overflow-y-auto mt-4" id="languagesList">
+        
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">afrikaans</div>
+                <div class="mr-2 showCode">af</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">albanian</div>
+                <div class="mr-2 showCode">sq</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">amharic</div>
+                <div class="mr-2 showCode">am</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">arabic</div>
+                <div class="mr-2 showCode">ar</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">armenian</div>
+                <div class="mr-2 showCode">hy</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">azerbaijani</div>
+                <div class="mr-2 showCode">az</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">basque</div>
+                <div class="mr-2 showCode">eu</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">belarusian</div>
+                <div class="mr-2 showCode">be</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">bengali</div>
+                <div class="mr-2 showCode">bn</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">bosnian</div>
+                <div class="mr-2 showCode">bs</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">bulgarian</div>
+                <div class="mr-2 showCode">bg</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">catalan</div>
+                <div class="mr-2 showCode">ca</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">cebuano</div>
+                <div class="mr-2 showCode">ceb</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">chichewa</div>
+                <div class="mr-2 showCode">ny</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">chinese (simplified)</div>
+                <div class="mr-2 showCode">zh-cn</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">chinese (traditional)</div>
+                <div class="mr-2 showCode">zh-tw</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">corsican</div>
+                <div class="mr-2 showCode">co</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">croatian</div>
+                <div class="mr-2 showCode">hr</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">czech</div>
+                <div class="mr-2 showCode">cs</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">danish</div>
+                <div class="mr-2 showCode">da</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">dutch</div>
+                <div class="mr-2 showCode">nl</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">english</div>
+                <div class="mr-2 showCode">en</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">esperanto</div>
+                <div class="mr-2 showCode">eo</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">estonian</div>
+                <div class="mr-2 showCode">et</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">filipino</div>
+                <div class="mr-2 showCode">tl</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">finnish</div>
+                <div class="mr-2 showCode">fi</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">french</div>
+                <div class="mr-2 showCode">fr</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">frisian</div>
+                <div class="mr-2 showCode">fy</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">galician</div>
+                <div class="mr-2 showCode">gl</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">georgian</div>
+                <div class="mr-2 showCode">ka</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">german</div>
+                <div class="mr-2 showCode">de</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">greek</div>
+                <div class="mr-2 showCode">el</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">gujarati</div>
+                <div class="mr-2 showCode">gu</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">haitian creole</div>
+                <div class="mr-2 showCode">ht</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">hausa</div>
+                <div class="mr-2 showCode">ha</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">hawaiian</div>
+                <div class="mr-2 showCode">haw</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">hebrew</div>
+                <div class="mr-2 showCode">iw</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">hindi</div>
+                <div class="mr-2 showCode">hi</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">hmong</div>
+                <div class="mr-2 showCode">hmn</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">hungarian</div>
+                <div class="mr-2 showCode">hu</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">icelandic</div>
+                <div class="mr-2 showCode">is</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">igbo</div>
+                <div class="mr-2 showCode">ig</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">indonesian</div>
+                <div class="mr-2 showCode">id</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">irish</div>
+                <div class="mr-2 showCode">ga</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">italian</div>
+                <div class="mr-2 showCode">it</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">japanese</div>
+                <div class="mr-2 showCode">ja</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">javanese</div>
+                <div class="mr-2 showCode">jw</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">kannada</div>
+                <div class="mr-2 showCode">kn</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">kazakh</div>
+                <div class="mr-2 showCode">kk</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">khmer</div>
+                <div class="mr-2 showCode">km</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">korean</div>
+                <div class="mr-2 showCode">ko</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">kurdish (kurmanji)</div>
+                <div class="mr-2 showCode">ku</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">kyrgyz</div>
+                <div class="mr-2 showCode">ky</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">lao</div>
+                <div class="mr-2 showCode">lo</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">latin</div>
+                <div class="mr-2 showCode">la</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">latvian</div>
+                <div class="mr-2 showCode">lv</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">lithuanian</div>
+                <div class="mr-2 showCode">lt</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">luxembourgish</div>
+                <div class="mr-2 showCode">lb</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">macedonian</div>
+                <div class="mr-2 showCode">mk</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">malagasy</div>
+                <div class="mr-2 showCode">mg</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">malay</div>
+                <div class="mr-2 showCode">ms</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">malayalam</div>
+                <div class="mr-2 showCode">ml</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">maltese</div>
+                <div class="mr-2 showCode">mt</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">maori</div>
+                <div class="mr-2 showCode">mi</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">marathi</div>
+                <div class="mr-2 showCode">mr</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">mongolian</div>
+                <div class="mr-2 showCode">mn</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">myanmar (burmese)</div>
+                <div class="mr-2 showCode">my</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">nepali</div>
+                <div class="mr-2 showCode">ne</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">norwegian</div>
+                <div class="mr-2 showCode">no</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">pashto</div>
+                <div class="mr-2 showCode">ps</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">persian</div>
+                <div class="mr-2 showCode">fa</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">polish</div>
+                <div class="mr-2 showCode">pl</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">portuguese</div>
+                <div class="mr-2 showCode">pt</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">punjabi</div>
+                <div class="mr-2 showCode">pa</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">romanian</div>
+                <div class="mr-2 showCode">ro</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">russian</div>
+                <div class="mr-2 showCode">ru</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">samoan</div>
+                <div class="mr-2 showCode">sm</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">scots gaelic</div>
+                <div class="mr-2 showCode">gd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">serbian</div>
+                <div class="mr-2 showCode">sr</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">sesotho</div>
+                <div class="mr-2 showCode">st</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">shona</div>
+                <div class="mr-2 showCode">sn</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">sindhi</div>
+                <div class="mr-2 showCode">sd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">sinhala</div>
+                <div class="mr-2 showCode">si</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">slovak</div>
+                <div class="mr-2 showCode">sk</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">slovenian</div>
+                <div class="mr-2 showCode">sl</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">somali</div>
+                <div class="mr-2 showCode">so</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">spanish</div>
+                <div class="mr-2 showCode">es</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">sundanese</div>
+                <div class="mr-2 showCode">su</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">swahili</div>
+                <div class="mr-2 showCode">sw</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">swedish</div>
+                <div class="mr-2 showCode">sv</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">tajik</div>
+                <div class="mr-2 showCode">tg</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">tamil</div>
+                <div class="mr-2 showCode">ta</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">telugu</div>
+                <div class="mr-2 showCode">te</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">thai</div>
+                <div class="mr-2 showCode">th</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">turkish</div>
+                <div class="mr-2 showCode">tr</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">ukrainian</div>
+                <div class="mr-2 showCode">uk</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">urdu</div>
+                <div class="mr-2 showCode">ur</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">uzbek</div>
+                <div class="mr-2 showCode">uz</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">vietnamese</div>
+                <div class="mr-2 showCode">vi</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">welsh</div>
+                <div class="mr-2 showCode">cy</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">xhosa</div>
+                <div class="mr-2 showCode">xh</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">yiddish</div>
+                <div class="mr-2 showCode">yi</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">yoruba</div>
+                <div class="mr-2 showCode">yo</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">zulu</div>
+                <div class="mr-2 showCode">zu</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">Filipino</div>
+                <div class="mr-2 showCode">fil</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">Hebrew</div>
+                <div class="mr-2 showCode">he</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="singin-overlay-child flex flex-col scale-y-100 mb-3">
+          <div class="singin-overlay-child-element rounded-lg overflow-hidden">
+            <div
+              class="w-5 h-5 min-h-5 min-w-5 rounded-full border-2 border-primary flex justify-center items-center"
+            >
+              <div class="w-3 h-3 rounded-full border-0 bg-primary"></div>
+            </div>
+            <div class="grow py-2 ps-3 pe-4 flex justify-between" id="selectCurrencyShow">
+              <div>US Dollar</div>
+              <div class="uppercase">usd</div>
+            </div>
+            <div class="plus bg-gray-200">+</div>
+          </div>
+          <div class="singin-overlay-child-accordion max-h-0">
+            <div class="singin-overlay-child-fixed_first flex justify-center">
+              <a href="#" class="" aria-label="Scroll to our latest products section">Save</a>
+            </div>
+            <div class="border-t-2 my-2 border-gray-300 w-full"></div>
+            <div class="searchInput">
+              <input
+                type="text"
+                class="grow my-1 ms-1 rounded-s-lg p-2"
+                placeholder="Search..."
+                id="searchCurrencyInput"
+              />
+              <div
+                class="bg-secondary4 text-white h-12 flex justify-center items-center w-10 min-w-10"
+              >
+                <svg
+                  class="w-4 h-4 rotate-90 text-inherit mr-[2px] font-bold"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use
+                    class="w-[16px] h-[16px] font-bold"
+                    width="16px"
+                    height="16px"
+                    xlink:href="/__spritemap#sprite-search"
+                  ></use>
+                </svg>
+              </div>
+            </div>
+            <div class="flex flex-col w-full overflow-y-auto mt-4" id="CurrencyList">
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">afghan afghani</div>
+                <div class="mr-2 showCode">afn</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">albanian lek</div>
+                <div class="mr-2 showCode">all</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">algerian dinar</div>
+                <div class="mr-2 showCode">dzd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">angolan kwanza</div>
+                <div class="mr-2 showCode">aoa</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">argentine peso</div>
+                <div class="mr-2 showCode">ars</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">armenian dram</div>
+                <div class="mr-2 showCode">amd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">aruban florin</div>
+                <div class="mr-2 showCode">awg</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">australian dollar</div>
+                <div class="mr-2 showCode">aud</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">azerbaijani manat</div>
+                <div class="mr-2 showCode">azn</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">bahraini dinar</div>
+                <div class="mr-2 showCode">bhd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">bahamian dollar</div>
+                <div class="mr-2 showCode">bsd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">bangladeshi taka</div>
+                <div class="mr-2 showCode">bdt</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">barbadian dollar</div>
+                <div class="mr-2 showCode">bbd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">belarusian ruble</div>
+                <div class="mr-2 showCode">byn</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">belize dollar</div>
+                <div class="mr-2 showCode">bzd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">bermudian dollar</div>
+                <div class="mr-2 showCode">bmd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">bhutanese ngultrum</div>
+                <div class="mr-2 showCode">btn</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">bolivian boliviano</div>
+                <div class="mr-2 showCode">bob</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">bosnian convertible mark</div>
+                <div class="mr-2 showCode">bam</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">botswana pula</div>
+                <div class="mr-2 showCode">bwp</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">brazilian real</div>
+                <div class="mr-2 showCode">brl</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">british pound sterling</div>
+                <div class="mr-2 showCode">gbp</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">brunei dollar</div>
+                <div class="mr-2 showCode">bnd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">myanmar kyat</div>
+                <div class="mr-2 showCode">mmk</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">burundian franc</div>
+                <div class="mr-2 showCode">bif</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">cambodian riel</div>
+                <div class="mr-2 showCode">khr</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">canadian dollar</div>
+                <div class="mr-2 showCode">cad</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">cape verdean escudo</div>
+                <div class="mr-2 showCode">cve</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">central african cfa franc</div>
+                <div class="mr-2 showCode">xaf</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">cfp franc</div>
+                <div class="mr-2 showCode">xpf</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">chilean peso</div>
+                <div class="mr-2 showCode">clp</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">chinese yuan</div>
+                <div class="mr-2 showCode">cny</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">colombian peso</div>
+                <div class="mr-2 showCode">cop</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">comorian franc</div>
+                <div class="mr-2 showCode">kmf</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">congolese franc</div>
+                <div class="mr-2 showCode">cdf</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">guatemalan quetzal</div>
+                <div class="mr-2 showCode">gtq</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">guernsey pound</div>
+                <div class="mr-2 showCode">ggp</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">guinean franc</div>
+                <div class="mr-2 showCode">gnf</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">guyanese dollar</div>
+                <div class="mr-2 showCode">gyd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">haitian gourde</div>
+                <div class="mr-2 showCode">htg</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">honduran lempira</div>
+                <div class="mr-2 showCode">hnl</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">hong kong dollar</div>
+                <div class="mr-2 showCode">hkd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">hungarian forint</div>
+                <div class="mr-2 showCode">huf</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">icelandic króna</div>
+                <div class="mr-2 showCode">isk</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">indian rupee</div>
+                <div class="mr-2 showCode">inr</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">indonesian rupiah</div>
+                <div class="mr-2 showCode">idr</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">iranian rial</div>
+                <div class="mr-2 showCode">irr</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">iraqi dinar</div>
+                <div class="mr-2 showCode">iqd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">israeli new shekel</div>
+                <div class="mr-2 showCode">ils</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">jamaican dollar</div>
+                <div class="mr-2 showCode">jmd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">japanese yen</div>
+                <div class="mr-2 showCode">jpy</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">jersey pound</div>
+                <div class="mr-2 showCode">jep</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">kazakhstani tenge</div>
+                <div class="mr-2 showCode">kzt</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">kenyan shilling</div>
+                <div class="mr-2 showCode">kes</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">kiribati dollar</div>
+                <div class="mr-2 showCode">kid</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">kyrgyzstani som</div>
+                <div class="mr-2 showCode">kgs</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">kuwaiti dinar</div>
+                <div class="mr-2 showCode">kwd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">lao kip</div>
+                <div class="mr-2 showCode">lak</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">lebanese pound</div>
+                <div class="mr-2 showCode">lbp</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">lesotho loti</div>
+                <div class="mr-2 showCode">lsl</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">liberian dollar</div>
+                <div class="mr-2 showCode">lrd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">libyan dinar</div>
+                <div class="mr-2 showCode">lyd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">macanese pataca</div>
+                <div class="mr-2 showCode">mop</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">macedonian denar</div>
+                <div class="mr-2 showCode">mkd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">malagasy ariary</div>
+                <div class="mr-2 showCode">mga</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">malawian kwacha</div>
+                <div class="mr-2 showCode">mwk</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">malaysian ringgit</div>
+                <div class="mr-2 showCode">myr</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">maldivian rufiyaa</div>
+                <div class="mr-2 showCode">mvr</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">manx pound</div>
+                <div class="mr-2 showCode">imp</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">mauritian rupee</div>
+                <div class="mr-2 showCode">mur</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">mexican peso</div>
+                <div class="mr-2 showCode">mxn</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">moldovan leu</div>
+                <div class="mr-2 showCode">mdl</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">mongolian tögrög</div>
+                <div class="mr-2 showCode">mnt</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">moroccan dirham</div>
+                <div class="mr-2 showCode">mad</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">mozambican metical</div>
+                <div class="mr-2 showCode">mzn</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">namibian dollar</div>
+                <div class="mr-2 showCode">nad</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">nepalese rupee</div>
+                <div class="mr-2 showCode">npr</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">netherlands antillean guilder</div>
+                <div class="mr-2 showCode">ang</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">new taiwan dollar</div>
+                <div class="mr-2 showCode">twd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">new zealand dollar</div>
+                <div class="mr-2 showCode">nzd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">nicaraguan córdoba</div>
+                <div class="mr-2 showCode">nio</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">nigerian naira</div>
+                <div class="mr-2 showCode">ngn</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">north korean won</div>
+                <div class="mr-2 showCode">kpw</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">norwegian krone</div>
+                <div class="mr-2 showCode">nok</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">omani rial</div>
+                <div class="mr-2 showCode">omr</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">pakistani rupee</div>
+                <div class="mr-2 showCode">pkr</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">panamanian balboa</div>
+                <div class="mr-2 showCode">pab</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">papua new guinean kina</div>
+                <div class="mr-2 showCode">pgk</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">paraguayan guaraní</div>
+                <div class="mr-2 showCode">pyg</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">peruvian sol</div>
+                <div class="mr-2 showCode">pen</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">philippine peso</div>
+                <div class="mr-2 showCode">php</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">polish złoty</div>
+                <div class="mr-2 showCode">pln</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">qatari rial</div>
+                <div class="mr-2 showCode">qar</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">romanian leu</div>
+                <div class="mr-2 showCode">ron</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">russian ruble</div>
+                <div class="mr-2 showCode">rub</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">rwandan franc</div>
+                <div class="mr-2 showCode">rwf</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">saint helena pound</div>
+                <div class="mr-2 showCode">shp</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">samoan tala</div>
+                <div class="mr-2 showCode">wst</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">são tomé and príncipe dobra</div>
+                <div class="mr-2 showCode">stn</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">saudi riyal</div>
+                <div class="mr-2 showCode">sar</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">serbian dinar</div>
+                <div class="mr-2 showCode">rsd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">sierra leonean leone</div>
+                <div class="mr-2 showCode">sll</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">singapore dollar</div>
+                <div class="mr-2 showCode">sgd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">somali shilling</div>
+                <div class="mr-2 showCode">sos</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">somaliland shilling</div>
+                <div class="mr-2 showCode">sls</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">south african rand</div>
+                <div class="mr-2 showCode">zar</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">south korean won</div>
+                <div class="mr-2 showCode">krw</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">south sudanese pound</div>
+                <div class="mr-2 showCode">ssp</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">surinamese dollar</div>
+                <div class="mr-2 showCode">srd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">swedish krona</div>
+                <div class="mr-2 showCode">sek</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">bitcoin</div>
+                <div class="mr-2 showCode">btc</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">tether</div>
+                <div class="mr-2 showCode">usdt</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">euro</div>
+                <div class="mr-2 showCode">eur</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">cayman islands dollar</div>
+                <div class="mr-2 showCode">kyd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">costa rican colón</div>
+                <div class="mr-2 showCode">crc</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">croatian kuna</div>
+                <div class="mr-2 showCode">hrk</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">cuban convertible peso</div>
+                <div class="mr-2 showCode">cuc</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">cuban peso</div>
+                <div class="mr-2 showCode">cup</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">czech koruna</div>
+                <div class="mr-2 showCode">czk</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">danish krone</div>
+                <div class="mr-2 showCode">dkk</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">dominican peso</div>
+                <div class="mr-2 showCode">dop</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">djiboutian franc</div>
+                <div class="mr-2 showCode">djf</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">east caribbean dollar</div>
+                <div class="mr-2 showCode">xcd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">egyptian pound</div>
+                <div class="mr-2 showCode">egp</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">eritrean nakfa</div>
+                <div class="mr-2 showCode">ern</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">ethiopian birr</div>
+                <div class="mr-2 showCode">etb</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">falkland islands pound</div>
+                <div class="mr-2 showCode">fkp</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">fijian dollar</div>
+                <div class="mr-2 showCode">fjd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">gambian dalasi</div>
+                <div class="mr-2 showCode">gmd</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">georgian lari</div>
+                <div class="mr-2 showCode">gel</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">ghanaian cedi</div>
+                <div class="mr-2 showCode">ghs</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">gibraltar pound</div>
+                <div class="mr-2 showCode">gip</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="singin-overlay-child-fixed text-lg font-semibold">
+          <div class="border-t-2 mx-6 my-4"></div>
+          <div class="singin-overlay-child-fixed_first flex justify-center">
+            <a href="#" class="" aria-label="My profile">My profile</a>
+          </div>
+          <div class="singin-overlay-child-fixed_second">
+            <img
+              loading="lazy"
+              class="rounded-full mx-auto"
+              width="100px"
+              height="100px"
+              data-src="/assets/images/comment-profile-desktop.webp"
+            />
+            <div class="iconItemLink-login mt-1">
+              <div class="uppercase">hello hamed</div>
+              <div>We're delighted to have you</div>
+            </div>
+            <div class="iconItemLink-login text-primary mt-5">
+              <div class="uppercase text-primary">contact us</div>
+              <div class="text-primary">We're always happy to connect</div>
+            </div>
+            <div class="iconItemLink-login text-primary">
+              <div class="w-3/4 flex flex-row justify-around items-center">
+                <svg class="iconItemSvg" xmlns="http://www.w3.org/2000/svg">
+                  <use
+                    class="w-[20px] h-[20px]"
+                    width="20px"
+                    height="20px"
+                    xlink:href="/__spritemap#sprite-facebookIcon"
+                  ></use>
+                </svg>
+                <svg class="iconItemSvg" xmlns="http://www.w3.org/2000/svg">
+                  <use
+                    class="w-[20px] h-[20px]"
+                    width="20px"
+                    height="20px"
+                    xlink:href="/__spritemap#sprite-twitterIcon"
+                  ></use>
+                </svg>
+                <svg class="iconItemSvg" xmlns="http://www.w3.org/2000/svg">
+                  <use
+                    class="w-[20px] h-[20px]"
+                    width="20px"
+                    height="20px"
+                    xlink:href="/__spritemap#sprite-LinkedInIcon"
+                  ></use>
+                </svg>
+                <svg class="iconItemSvg" xmlns="http://www.w3.org/2000/svg">
+                  <use
+                    class="w-[20px] h-[20px]"
+                    width="20px"
+                    height="20px"
+                    xlink:href="/__spritemap#sprite-instagram"
+                  ></use>
+                </svg>
+              </div>
+              <div class="iconItemLink-login mt-5">
+                <div class="text-primary text-2xl font-base hover:text-lightblue cursor-pointer">
+                  Sign out
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div> -->
+
+    <script type="module" src="/src/script/critical.js"></script>
+    <script type="module" src="/src/script/noncritical.js"></script>
+    <!-- <script type="module" src="/src/script/customSlider.js"></script> -->
+    <!-- <script type="module" src="/src/script/cart.js"></script> -->
+    <script type="module" src="/src/script/login-box.js"></script>
+  </body>
+</html>

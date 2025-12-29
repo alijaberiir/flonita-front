@@ -1,0 +1,3130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flonita - homepage</title>
+    <meta name="description" content="Flonita is a theurgist for ultimate enthusiasm" />
+    <meta name="keywords" content="Saffron, Flonita" />
+    <link rel="canonical" href="http://flonita.com/" />
+    <meta name="robots" content="index" follow />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="TITLE OF YOUR POST OR PAGE" />
+    <meta property="og:description" content="Flonita is a theurgist for ultimate enthusiasm" />
+    <meta property="og:image" content="LINK TO THE IMAGE FILE" />
+    <meta property="og:url" content="PERMALINK" />
+    <meta property="og:site_name" content="SITE NAME" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@YourTwitterHandle" />
+    <meta name="twitter:title" content="عنوان صفحه شما" />
+    <meta name="twitter:description" content="Flonita is a theurgist for ultimate enthusiasm" />
+    <meta name="twitter:image" content="URL تصویر شما" />
+    <meta name="theme-color" content="#fef7f7" />
+    <style type="text/css">
+      @font-face {
+        font-family: "Open Sans" !important;
+        src: url("src/assets/fonts/OpenSansVar.woff2") format("woff2") !important;
+        font-style: normal;
+        font-weight: 100 900;
+        font-display: optional;
+      }
+      body {
+        background-color: #e2e2e2 !important;
+      }
+      .navbar {
+        background-color: #e2e2e2 !important;
+      }
+      .navbar.scrolled {
+        background-color: #cfcfcf !important;
+      }
+    </style>
+    <link rel="stylesheet" type="text/css" href="./src/style/critical.scss" />
+    <link rel="stylesheet" type="text/css" href="./src/style/noncritical.scss" />
+    <link rel="manifest" href="/src/manifest.webmanifest" crossorigin="use-credentials" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" as="fetch" />
+  </head>
+  <body class="overflow-hidden" id="body">
+    <header>
+      <div
+        id="preloader"
+        class="fixed inset-0 bg-[#fef7f7] w-full h-full z-[100] flex justify-center items-center gap-4 transition-opacity duration-300"
+      >
+        <!-- <div
+          id="preloader-spinner"
+          class="rounded-md w-10 h-10 border-[#fef7f7] border-4 border-t-4 animate-spin absolute"
+        ></div> -->
+      </div>
+
+      <section
+        class="hidden md:flex py-4 border-b border-gray-300 h-12 items-center justify-center text-sm"
+      >
+        <div class="container xl:max-w-full flex items-center hidden removeCLS">
+          <ul class="flex items-center gap-4 leading-[22.4px] text-secondary">
+            <li class="link_hover">
+              <a
+                href="tel:+989156717014"
+                class="flex items-center gap-2 transition-colors tooltip hover:text-[#6595eb]"
+                data-tooltip="emergency call"
+                aria-label="this is our emergency call"
+              >
+                <svg class="w-5 h-5 text-primary" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-tel"></use>
+                </svg>
+                <p class="w-[calc(100%-2.25rem)]">+989156717014</p>
+              </a>
+            </li>
+            <li class="link_hover">
+              <a
+                href="mailto:info@flonita.com"
+                class="flex items-center gap-2 transition-colors tooltip"
+                data-tooltip="flonita email"
+                aria-label="this is our email address"
+              >
+                <svg class="w-5 h-5 text-primary" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-email"></use>
+                </svg>
+                <p class="w-[calc(100%-2.25rem)]">info[at]flonita.com</p>
+              </a>
+            </li>
+            <li class="link_hover">
+              <a
+                href="/Contact"
+                class="flex items-center gap-2 transition-colors tooltip"
+                data-tooltip="Office location"
+                aria-label="this is our office location"
+              >
+                <svg class="w-5 h-5 text-primary" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-location"></use>
+                </svg>
+                <p>Khorasan, Iran</p>
+              </a>
+            </li>
+          </ul>
+
+          <ul class="flex items-center gap-7">
+            <li class="link_hover">
+              <!-- class="flex items-center transition-colors font-semibold tooltip" -->
+              <a
+                href="/facebook"
+                class="flex items-center transition-colors font-semibold"
+                data-tooltip="Facebook"
+                aria-label="Facebook"
+              >
+                <svg
+                  class="w-5 h-5 text-primary"
+                  width="20"
+                  height="20"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-facebookIcon"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="link_hover">
+              <!-- class="flex items-center transition-colors font-semibold tooltip"
+              data-tooltip="Twitter" -->
+              <a
+                href="/Twitter"
+                class="flex items-center transition-colors font-semibold"
+                data-tooltip="Twitter"
+                aria-label="Twitter"
+              >
+                <svg
+                  class="w-5 h-5 text-primary"
+                  width="20"
+                  height="20"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-twitterIcon"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="link_hover">
+              <a
+                href="/LinkedIn"
+                class="flex items-center transition-colors font-semibold"
+                data-tooltip="LinkedIn"
+                aria-label="LinkedIn"
+              >
+                <svg
+                  class="w-5 h-5 text-primary"
+                  width="20"
+                  height="20"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-LinkedInIcon"></use>
+                </svg>
+              </a>
+            </li>
+            <li class="link_hover">
+              <a
+                href="/Instagram"
+                class="flex items-center transition-colors font-semibold"
+                data-tooltip="Instagram"
+                aria-label="Instagram"
+              >
+                <svg
+                  class="w-5 h-5 text-primary"
+                  width="20"
+                  height="20"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-instagram"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- mobile menu -->
+      <aside id="sideMenu" class="sidebar_menu">
+        <div class="sidebar_menu-overlay" id="sidebar_menu-overlay"></div>
+        <div class="sidebar_menu-container" id="sidebar_menu-container">
+          <div class="flex justify-end p-4">
+            <button
+              class="sidebar_menu-close"
+              id="sidebar_menu-close"
+              aria-label="this is button for close the sidebar menu"
+              type="button"
+            >
+              <svg class="size-7 text-secondary" xmlns="http://www.w3.org/2000/svg">
+                <use xlink:href="/__spritemap#sprite-close"></use>
+              </svg>
+            </button>
+          </div>
+          <ul class="divide-y divide-gray-200 overflow-auto h-full max-h-[calc(100%-50px)]">
+            <li class="navbar_item_mobile">
+              <a
+                href="/"
+                class="menu_items_mobile flex py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors"
+                aria-label="home"
+                >Home</a
+              >
+            </li>
+            <li class="navbar_item_mobile sidebar_dropdown">
+              <span
+                class="sidebar_dropdown-toggle flex items-center justify-between py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors cursor-pointer"
+                aria-label="Market"
+              >
+                Market
+
+                <svg
+                  class="icon w-4 h-4 ml-auto transition-transform text-inherit font-bold"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-chevron-up"></use>
+                </svg>
+              </span>
+
+              <ul class="sidebar_dropdown-menu">
+                <li>
+                  <a
+                    href="/Farm-Expeditions"
+                    class="menu_items_mobile py-2 pl-6 block"
+                    aria-label="Farm-Expeditions"
+                    >Farm Expeditions</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/Saffron-Exchange"
+                    class="menu_items_mobile py-2 pl-6 block"
+                    aria-label="Saffron-Exchange"
+                    >Saffron Exchange</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/Saffron-Collection"
+                    class="menu_items_mobile py-2 pl-6 block"
+                    aria-label="Saffron-Collection"
+                    >Saffron Collection</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/Quality-Assurance"
+                    class="menu_items_mobile py-2 pl-6 block"
+                    aria-label="Quality-Assurance"
+                    >Quality Assurance</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="navbar_item_mobile">
+              <a
+                href="/gallery.html"
+                class="menu_items_mobile flex py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors"
+                aria-label="Gallery"
+                >Gallery</a
+              >
+            </li>
+
+            <li class="navbar_item_mobile">
+              <a
+                href="/netprice"
+                class="menu_items_mobile flex py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors"
+                aria-label="netprice"
+                >Net Price</a
+              >
+            </li>
+
+            <li class="navbar_item_mobile">
+              <a
+                href="/science"
+                class="menu_items_mobile flex py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors"
+                aria-label="Science"
+                >Science</a
+              >
+            </li>
+            <li class="navbar_item_mobile">
+              <a
+                href="/blog"
+                class="menu_items_mobile flex py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors"
+                aria-label="Blog"
+                >Blog</a
+              >
+            </li>
+            <li class="navbar_item_mobile sidebar_dropdown">
+              <span
+                class="sidebar_dropdown-toggle flex items-center justify-between py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors cursor-pointer"
+                aria-label="Market"
+              >
+                About
+
+                <svg
+                  class="icon w-4 h-4 ml-auto transition-transform text-inherit font-bold"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-chevron-up"></use>
+                </svg>
+              </span>
+              <ul class="sidebar_dropdown-menu">
+                <li>
+                  <a href="/about" class="menu_items_mobile py-2 pl-6 block" aria-label="about us"
+                    >About Us</a
+                  >
+                </li>
+                <li>
+                  <a
+                    href="/testimonial.html"
+                    class="menu_items_mobile py-2 pl-6 block"
+                    aria-label="Testimonial"
+                    >Testimonial</a
+                  >
+                </li>
+              </ul>
+            </li>
+
+            <li class="navbar_item_mobile sidebar_dropdown">
+              <span
+                class="sidebar_dropdown-toggle flex items-center justify-between py-3 px-5 hover:bg-gray-100 hover:text-primary transition-colors cursor-pointer"
+                aria-label="Contact"
+              >
+                Contact
+                <svg
+                  class="icon w-4 h-4 ml-auto transition-transform text-inherit font-bold"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use xlink:href="/__spritemap#sprite-chevron-up"></use>
+                </svg>
+              </span>
+              <ul class="sidebar_dropdown-menu">
+                <li>
+                  <a
+                    href="/contactus.html"
+                    class="menu_items_mobile py-2 pl-6 block"
+                    aria-label="contactus"
+                    >Contact us</a
+                  >
+                </li>
+                <li>
+                  <a href="/work.html" class="menu_items_mobile py-2 pl-6 block" aria-label="work"
+                    >Work us</a
+                  >
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </aside>
+    </header>
+
+    <nav id="navbar" class="navbar sticky top-0 z-20 flex items-center justify-center">
+      <div class="container xl:max-w-full flex items-center justify-between capitalize">
+        <a
+          href="/"
+          class="navbar__logo cursor-auto lg:w-[160px] h-14 max-h-14"
+          aria-label="logo of flonita"
+        >
+          <svg class="w-[110px] md:w-[130px] cursor-pointer" xmlns="http://www.w3.org/2000/svg">
+            <use xlink:href="/__spritemap#sprite-black"></use>
+          </svg>
+        </a>
+        <ul class="hidden lg:flex items-center gap-5 3xl:gap-6 text-[15px] removeCLS2 lg:hidden">
+          <li class="navbar_item">
+            <a href="/" aria-label="home" class="menu_items_a">Home</a>
+          </li>
+          <li class="navbar_item group">
+            <a href="#" aria-label="market" class=""> <span>Market</span></a>
+
+            <ul
+              class="hidden flex flex-col scale-y-0 origin-top-left group-hover:scale-y-100 transition-all ease-linear group-hover:transition-all duration-300 group-hover:duration-150 absolute left-0 group-hover:top-6 z-10 w-[200px] capitalize text-secondary border border-gray-100 shadow-md shadow-gray-200 bg-white divide-y divide-gray-100"
+            >
+              <li>
+                <a
+                  href="/Farm-Expeditions"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Farm-Expeditions"
+                  >Farm Expeditions</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/Saffron-Exchange"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Saffron-Exchange"
+                  >Saffron Exchange</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/Saffron-Collection"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Saffron-Collection"
+                  >Saffron Collection</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/Quality-Assurance"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Quality-Assurance"
+                  >Quality Assurance</a
+                >
+              </li>
+            </ul>
+          </li>
+          <li class="navbar_item">
+            <a href="/gallery.html" aria-label="Gallery" class="menu_items_a">Gallery</a>
+          </li>
+          <li class="navbar_item">
+            <a href="#" aria-label="Net price" class="menu_items_a">Net price</a>
+          </li>
+          <li class="navbar_item">
+            <a href="science.html" aria-label="Science" class="menu_items_a">Science</a>
+          </li>
+          <li class="navbar_item">
+            <a href="blog.html" aria-label="Blog" class="menu_items_a">Blog</a>
+          </li>
+          <li class="navbar_item group">
+            <a href="#" aria-label="About"><span>About</span></a>
+
+            <ul
+              class="hidden flex flex-col origin-top-left scale-y-0 group-hover:scale-y-100 transition-all ease-linear group-hover:transition-all duration-300 group-hover:duration-150 absolute left-0 group-hover:top-6 z-10 w-[200px] capitalize text-secondary border border-gray-100 shadow-md shadow-gray-200 bg-white divide-y divide-gray-100"
+            >
+              <li>
+                <a
+                  href="/aboutUs"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="AboutUs"
+                  >About us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/testimonial.html"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Testimonial"
+                  >Testimonial</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/Service"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="Service"
+                  >Service</a
+                >
+              </li>
+            </ul>
+          </li>
+          <li class="navbar_item group">
+            <a href="#" aria-label="Contact"><span>Contact</span></a>
+            <ul
+              class="hidden flex flex-col origin-top-left scale-y-0 group-hover:scale-y-100 transition-all ease-linear group-hover:transition-all duration-300 group-hover:duration-150 absolute left-0 group-hover:top-6 z-10 w-[200px] capitalize text-secondary border border-gray-100 shadow-md shadow-gray-200 bg-white divide-y divide-gray-100"
+            >
+              <li>
+                <a
+                  href="/contactus.html"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="ContactUs"
+                  >Contact us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="/work.html"
+                  class="block py-3 px-4 hover:text-primary hover:bg-gray-100 transition-colors menu_items_a"
+                  aria-label="work"
+                  >Work With Us</a
+                >
+              </li>
+              <li></li>
+            </ul>
+          </li>
+        </ul>
+
+        <div
+          class="flex items-center justify-center lg:justify-between h-10 w-8 lg:w-[160px] removeCLS2 lg:hidden"
+        >
+          <button
+            id="btnOpenMenu"
+            class="text-secondary block lg:hidden"
+            aria-label="this is an button for open sidebar menu"
+            type="button"
+          >
+            <svg class="w-8 h-8" xmlns="http://www.w3.org/2000/svg">
+              <use
+                class="w-8 h-8"
+                width="32px"
+                height="32px"
+                xlink:href="/__spritemap#sprite-menu"
+              ></use>
+            </svg>
+          </button>
+
+          <!-- sign in  -->
+          <div
+            class="signin_box_container removeCLS3 hidden grow"
+            aria-label="this is your profile"
+          >
+            <div
+              class="flex flex-row justify-start items-end w-full text-black gap-2 cursor-pointer"
+              id="signinLogo"
+            >
+              <div class="">Hi Hamed</div>
+              <div class="pb-[2px]">
+                <svg
+                  class="w-4 h-4 rotate-180 text-inherit mr-[2px] font-bold"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use
+                    class="w-[16px] h-[16px] font-bold"
+                    width="16px"
+                    height="16px"
+                    xlink:href="/__spritemap#sprite-chevron-up"
+                  ></use>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <a
+            href="/cart.html"
+            class="hidden lg:flex relative w-9 h-9 text-primary hover:text-lightblue items-center justify-center rounded-full transition-colors"
+            aria-label="this is shopping cart icon"
+          >
+            <svg
+              class="w-8 h-8 text-inherit flex items-center justify-center mx-auto"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <use
+                class="w-8 h-8"
+                width="32px"
+                height="32px"
+                xlink:href="/__spritemap#sprite-shoppingBagLine"
+              ></use>
+            </svg>
+            <div
+              class="absolute top-[1px] -left-2 text-white font-bold text-base leading-4 rounded-full bg-black w-[19px] h-4 flex justify-center items-center"
+            >
+              1
+            </div>
+          </a>
+        </div>
+      </div>
+    </nav>
+    <!-- flow menu test  -->
+    <!-- You must save the element structure -->
+    <div class="flow-menu3 container border-t border-b border-gray-200 py-1 h-9 cursor-text">
+      <div class="text-sm md:bg-transparent w-full overflow-hidden">
+        <div class="custom-linear-slider custom-linear-slider3">
+          <div class="custom-linear-slider-wrapper">
+            <div class="custom-linear-slider-slide flex items-center justify-center px-8" dir="ltr">
+              <svg class="w-5 h-5 text-inherit font-bold" xmlns="http://www.w3.org/2000/svg">
+                <use class="text-[#006800]" xlink:href="/__spritemap#sprite-up"></use>
+              </svg>
+              <span class="up">1.5%</span>
+              <p class="ml-3">Iranian saffron</p>
+            </div>
+            <div class="custom-linear-slider-slide flex items-center justify-center px-8" dir="ltr">
+              <svg class="w-5 h-5 text-inherit font-bold" xmlns="http://www.w3.org/2000/svg">
+                <use class="text-[#8d0000]" xlink:href="/__spritemap#sprite-down"></use>
+              </svg>
+              <span class="down">0.10%</span>
+              <p class="ml-3">Afghanistan saffron</p>
+            </div>
+            <div class="custom-linear-slider-slide flex items-center justify-center px-8" dir="ltr">
+              <svg class="w-5 h-5 text-inherit font-bold" xmlns="http://www.w3.org/2000/svg">
+                <use class="text-[#8d0000]" xlink:href="/__spritemap#sprite-down"></use>
+              </svg>
+              <span class="down">0.10%</span>
+              <p class="ml-3">Alll</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <!-- header -->
+      <!-- You must save the element structure for swiper -->
+      <section class="w-full z-[6] bg-transparent relative">
+        <div class="container pt-10 space-y-10">
+          <section
+            class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 xl:gap-[100px] min-h-[845px] lg:min-h-[466px]"
+          >
+            <div class="md:py-10 flex items-center justify-center order-2 lg:order-1 h-fit">
+              <div class="w-full h-fit removeCLS3 hidden">
+                <div class="swiper CustomSlider-header">
+                  <div class="swiper-wrapper">
+                    <!-- You must save the element structure for swiper -->
+                    <!-- each slide must have unique alt property -->
+                    <div class="swiper-slide flex flex-col justify-center gap-6" alt="alt1">
+                      <div
+                        class="flex items-center justify-center md:justify-start gap-2"
+                        alt="alt1"
+                      >
+                        <svg
+                          class="size-7 text-secondary"
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="28px"
+                          height="28px"
+                        >
+                          <use
+                            xlink:href="/__spritemap#sprite-comment"
+                            width="28px"
+                            height="28px"
+                          ></use>
+                        </svg>
+                        <p>
+                          New update released
+                          <a href="#" class="text-primary capitalize font-semibold">What's News?</a>
+                        </p>
+                      </div>
+                      <div class="text-center md:text-left space-y-6">
+                        <h1 class="text-4xl leading-[3rem] font-black text-secondary">
+                          A THEURGIST FOR ULTIMATE ENTHUSIASM
+                        </h1>
+                        <!-- <p class="animate_left leading-7"> -->
+                        <p class="leading-7 removeCLS3 hidden">
+                          Saffron has been a part of human culture for centuries. Its origins can be
+                          traced back to the ancient Achaemenid Empire around 500 BC. Here is the
+                          home of Saffron, where its significance has been felt across the
+                          centuries, and its value remains widely recognized today
+                        </p>
+
+                        <div class="flex flex-col sm:flex-row gap-5 3xl:gap-8 removeCLS3 hidden">
+                          <div class="w-full sm:w-[250px]">
+                            <a
+                              href="#"
+                              class="btn_primary"
+                              aria-label="Scroll to our latest products section"
+                              >Latest Products</a
+                            >
+                          </div>
+                          <div class="w-full sm:w-[250px]">
+                            <a
+                              href="#"
+                              class="btn_secondary"
+                              aria-label="Scroll to our services section"
+                              >Explore Services</a
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide flex flex-col justify-center gap-6" alt="alt2">
+                      <div
+                        class="flex items-center justify-center md:justify-start gap-2"
+                        alt="alt2"
+                      >
+                        <svg class="size-7 text-secondary" xmlns="http://www.w3.org/2000/svg">
+                          <use xlink:href="/__spritemap#sprite-comment"></use>
+                        </svg>
+                        <p>
+                          New update released
+                          <a href="#" class="text-primary capitalize font-semibold">What's News?</a>
+                        </p>
+                      </div>
+                      <div class="text-center md:text-left space-y-6">
+                        <h1 class="text-4xl leading-[3rem] font-black text-secondary">
+                          A THEURGIST FOR ULTIMATE ENTHUSIASM
+                        </h1>
+                        <!-- <p class="animate_left leading-7"> -->
+                        <p class="leading-7 removeCLS3 hidden">
+                          Saffron has been a part of human culture for centuries. Its origins can be
+                          traced back to the ancient Achaemenid Empire around 500 BC. Here is the
+                          home of Saffron, where its significance has been felt across the
+                          centuries, and its value remains widely recognized today
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-5 3xl:gap-8 removeCLS3 hidden">
+                          <div class="w-full sm:w-[250px]">
+                            <a
+                              href="#"
+                              class="btn_primary"
+                              aria-label="Scroll to our latest products section"
+                              >Latest Products</a
+                            >
+                          </div>
+                          <div class="w-full sm:w-[250px]">
+                            <a
+                              href="#"
+                              class="btn_secondary"
+                              aria-label="Scroll to our services section"
+                              >Explore Services</a
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="swiper-slide flex flex-col justify-center gap-6" alt="alt3">
+                      <div
+                        class="flex items-center justify-center md:justify-start gap-2"
+                        alt="alt3"
+                      >
+                        <svg class="size-7 text-secondary" xmlns="http://www.w3.org/2000/svg">
+                          <use xlink:href="/__spritemap#sprite-comment"></use>
+                        </svg>
+                        <p>
+                          New update released
+                          <a href="#" class="text-primary capitalize font-semibold">What's News?</a>
+                        </p>
+                      </div>
+                      <div class="text-center md:text-left space-y-6">
+                        <h1 class="text-4xl leading-[3rem] font-black text-secondary">
+                          A THEURGIST FOR ULTIMATE ENTHUSIASM
+                        </h1>
+                        <p class="leading-7 removeCLS3 hidden">
+                          Saffron has been a part of human culture for centuries. Its origins can be
+                          traced back to the ancient Achaemenid Empire around 500 BC. Here is the
+                          home of Saffron, where its significance has been felt across the
+                          centuries, and its value remains widely recognized today
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-5 3xl:gap-8 removeCLS3 hidden">
+                          <div class="w-full sm:w-[250px]">
+                            <a
+                              href="#"
+                              class="btn_primary"
+                              aria-label="Scroll to our latest products section"
+                              >Latest Products</a
+                            >
+                          </div>
+                          <div class="w-full sm:w-[250px]">
+                            <a
+                              href="#"
+                              class="btn_secondary"
+                              aria-label="Scroll to our services section"
+                              >Explore Services</a
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="flex items-center justify-center order-1">
+              <picture class="w-full h-full">
+                <source
+                  loading="eager"
+                  fetchpriority="high"
+                  type="image/webp"
+                  srcset="src/assets/images/header-mobile.webp"
+                  media="(max-width: 576px)"
+                  width="300"
+                  height="237.5"
+                />
+
+                <source
+                  loading="eager"
+                  fetchpriority="high"
+                  type="image/webp"
+                  srcset="src/assets/images/header-tablet.webp"
+                  media="(min-width: 576px) and (max-width: 992px)"
+                  width="600"
+                  height="475"
+                />
+
+                <source
+                  loading="eager"
+                  fetchpriority="high"
+                  type="image/webp"
+                  srcset="src/assets/images/header-desktop.webp"
+                  media="(min-width: 992px)"
+                  width="1200"
+                  height="950"
+                />
+
+                <img
+                  fetchpriority="high"
+                  loading="eager"
+                  src="src/assets/images/header-desktop.webp"
+                  alt="header-image"
+                  class="w-full"
+                  id="headerImg"
+                  width="1200"
+                  height="950"
+                />
+              </picture>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- text section -->
+      <section class="container pt-16 md:pt-24 min-h-40 our-servies">
+        <div class="w-full mx-auto flex flex-col items-center gap-1 removeCLS3 hidden">
+          <div class="flex items-center gap-3">
+            <div class="w-20 h-[2px] bg-primary"></div>
+            <p class="text-lg text-primary font-bold uppercase">OUR SERVICES</p>
+          </div>
+          <h2 class="text-center text-4xl font-black uppercase">SERVICES THAT WE SERVED</h2>
+        </div>
+      </section>
+
+      <section class="container pt-16 md:pt-24">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <div class="flex flex-col space-y-4 order-2 lg:order-1 h-full show_animate">
+            <h2 class="text-3xl font-black">Discover all we present at the Flonita online shop</h2>
+            <p class="leading-7 text-justify flex-grow">
+              Flonita is an online shop that has been set up by experienced professors of
+              Chemistries, Food Sciences, and Environmental Health Engineers to fulfill the
+              heightened worldwide demand for all types of quality saffron (Mancha, Pushali, Sargol,
+              Negin, and Super Negin, etc.). Our products are picked up thoughtfully from monitored
+              farms and a trusted network of farmers. We present many quality Saffron products in
+              retail and bulk types of packages.
+              <br />
+              Flonita collaborates with several reputable, internationally equipped chemical and
+              microbiological laboratories and researchers to perform serious quality analyses to
+              monitor the planting stage up to the consumption level to meet strict standards. We
+              believe all products should be backed up by reliable quality analysis documentation in
+              this modern age. Another mission of our team is to honestly serve the Saffron buyers
+              step by step in our way. In our shopping platform, you can order custom packaging and
+              labeling for your store.
+            </p>
+          </div>
+          <div class="flex items-center lg:h-full justify-center order-1 min-h-72">
+            <figure
+              class="w-full overflow-hidden flex items-center justify-center lg:justify-end min-h-72"
+            >
+              <picture class="w-fit min-h-72 max-w-full lg:h-full">
+                <source
+                  type="image/jpeg"
+                  data-srcset="/assets/images/services-mobile.jpg"
+                  media="(max-width: 576px)"
+                  width="365"
+                  height="305"
+                />
+
+                <source
+                  type="image/jpeg"
+                  data-srcset="/assets/images/services-tablet.jpg"
+                  media="(min-width: 577px) and (max-width: 992px)"
+                  width="365"
+                  height="305"
+                />
+
+                <source
+                  type="image/jpeg"
+                  data-srcset="/assets/images/services-desktop.jpg"
+                  media="(min-width: 993px)"
+                  width="365"
+                  height="305"
+                />
+
+                <img
+                  data-src="/assets/images/services-desktop.jpg"
+                  class="image_load active special rounded-sm lazy-image w-full"
+                  alt="discover-flonita-image"
+                  id="text-section-img-2"
+                  width="365"
+                  height="305"
+                />
+              </picture>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="container py-16 md:pt-24">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+          <div class="flex items-center lg:h-full justify-center min-h-72">
+            <figure
+              class="w-full overflow-hidden flex items-center justify-center lg:justify-start min-h-72"
+            >
+              <picture class="min-h-72 lg:w-fit max-w-full lg:h-full">
+                <source
+                  type="image/jpeg"
+                  data-srcset="/assets/images/services2-mobile.jpg"
+                  media="(max-width: 576px)"
+                  width="365"
+                  height="305"
+                />
+
+                <source
+                  type="image/jpeg"
+                  data-srcset="/assets/images/services2-tablet.jpg"
+                  media="(min-width: 577px) and (max-width: 992px)"
+                  width="365"
+                  height="305"
+                />
+                <source
+                  type="image/jpeg"
+                  data-srcset="/assets/images/services2-desktop.jpg"
+                  media="(min-width: 993px)"
+                  width="365"
+                  height="305"
+                />
+
+                <img
+                  data-src="/assets/images/services2-desktop.jpg"
+                  class="image_load active special rounded-sm lazy-image"
+                  alt="services-flonita-image "
+                  id="text-section-img-1"
+                  width="365"
+                  height="305"
+                />
+              </picture>
+            </figure>
+          </div>
+          <div class="space-y-6 flex flex-col justify-center h-max" id="text-section-text-1">
+            <ul class="list-disc pl-5 space-y-3">
+              <li>Be a researcher or investor corporator in the Saffron domain.</li>
+              <li>Find valuable and premium Organic Saffron products.</li>
+              <li>Customize your favorite packaging and shipping way.</li>
+              <li>
+                Find special discounts and free shipping for some quality Saffron selling packages.
+              </li>
+              <li>Ask for a quality control analysis to buy saffron from another way or shop.</li>
+              <li>
+                Define and execute specific eco-friendly planting methods and harvesting processing
+                protocols in Saffron farmland.
+              </li>
+            </ul>
+            <div class="flex justify-start">
+              <div>
+                <a href="#" class="btn_primary" aria-label="click to more about us"
+                  >More about us</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- search section -->
+      <section
+        class="container space-y-8 pb-16 pt-16 md:pt-24 md:pb-24"
+        id="searchSectionContainer"
+      >
+        <div class="w-full mx-auto flex flex-col items-center gap-1">
+          <div class="flex items-center gap-3">
+            <div class="w-20 h-[2px] bg-primary"></div>
+            <p class="text-lg text-primary font-bold uppercase">search section</p>
+          </div>
+          <h2 class="text-center text-4xl font-black uppercase">search what you want</h2>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 md:grid-cols-2 md:gap-5 gap-10 lg:gap-16">
+          <div
+            class="flex flex-col justify-center space-y-6 md:order-1 order-2 lg:order-1 sm:h-[305px] md:h-[457.5px] lg:h-[610px]"
+            id="searchSectionText"
+          >
+            <div class="text-center lg:text-left">
+              <h1
+                class="capitalize h-[270px] md:h-[180px] lg:h-[220px] xl:h-[180px] 2xl:h-[140px] text-4xl leading-[3.5rem] font-semibold text-secondary"
+              >
+                find everything
+                <span class="text-[rgb(58,129,248)]">about saffron</span> here easy and fast
+              </h1>
+
+              <p class="leading-8">
+                "Feel free to ask a question. and we`ll diligently search through over thousants of
+                sci­entif­ic documents to find the best answer for you"
+              </p>
+            </div>
+
+            <div class="relative grid grid-flow-row grid-cols-12 md:bg-gray-100"></div>
+          </div>
+          <div class="flex items-center justify-center order-1 md:order-2 lg:order-2">
+            <picture class="w-fit h-full max-w-full min-h-[457px]">
+              <source
+                type="image/webp"
+                data-srcset="/assets/images/flower-homepage-mobile.jpg"
+                media="(max-width: 576px)"
+                width="457.5"
+                height="457.5"
+              />
+
+              <source
+                type="image/webp"
+                data-srcset="/assets/images/flower-homepage-tablet.webp"
+                media="(min-width: 577px) and (max-width: 992px)"
+                width="457.5"
+                height="457.5"
+              />
+              <source
+                type="image/webp"
+                data-srcset="/assets/images/flower-homepage-desktop.webp"
+                media="(min-width: 993px)"
+                width="610"
+                height="610"
+              />
+              <img
+                data-src="/assets/images/flower-homepage-desktop.webp"
+                alt="header-iamge"
+                class="image_load active lazy-image"
+                id="searchSectionImage"
+                width="610"
+                height="610"
+              />
+            </picture>
+          </div>
+        </div>
+      </section>
+
+      <!-- new section input search  -->
+      <section class="">
+        <div class="mx-auto pt-8">
+          <div class="relative isolate overflow-hidden px-6 py-24 text-center sm:px-16">
+            <h2
+              class="mx-auto max-w-[98%] min-h-10 sm:max-w-[530px] md:max-w-[630px] uppercase tracking-wide font-bold text-3xl sm:text-4xl sm:leading-[3.5rem] text-secondary"
+            >
+              FIND EVERYTHING ABOUT SAFFRON WITH FLONITA POWER
+            </h2>
+            <div
+              class="flex flex-col smd:flex-row gap-3 bg-white border border-secondary4 shadow-lg shadow-black lg:max-w-[700px] mx-auto p-1"
+            >
+              <!-- <div class="flex flex-col smd:flex-row gap-3 smd:border p-1"> -->
+              <div class="flex flex-row items-center smd:flex-grow">
+                <div class="w-10 h-10">
+                  <svg class="w-10 h-10" xmlns="http://www.w3.org/2000/svg">
+                    <use xlink:href="/__spritemap#sprite-searchstar"></use>
+                  </svg>
+                </div>
+                <input
+                  id="txtSearch"
+                  type="text"
+                  required
+                  class="w-full bg-whithe text-base font-medium border smd:border-none h-[50px] px-4 py-3 outline-none focus:outline-none placeholder:text-black placeholder:font-thin border-white/60 rounded-none"
+                  placeholder="Ask a question"
+                  autocomplete="off"
+                />
+                <div
+                  class="w-12 h-12 flex justify-center items-center rounded-md bg-secondary4 hover:text-white cursor-pointer"
+                >
+                  <svg class="w-8 h-8" xmlns="http://www.w3.org/2000/svg">
+                    <use xlink:href="/__spritemap#sprite-peykansearch"></use>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <p class="mx-auto mt-6 max-w-xl text-lg leading-8 text-gray-600">
+              "feel free to ask a question or unlocking the power of data.
+            </p>
+            <p class="mx-auto max-w-xl text-lg leading-8 text-gray-600">
+              we'll diligently search throw over thousands scintific documents to find the best
+              answer for you"
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- blog section slider swiper package-->
+      <section class="container space-y-8 py-16 lazy-image-group">
+        <div class="w-full mx-auto flex flex-col items-center gap-1">
+          <div class="flex items-center gap-3">
+            <div class="w-20 h-[2px] bg-primary"></div>
+            <p class="text-lg text-primary font-bold uppercase">FROM OUR BLOGS 6 swiper</p>
+          </div>
+          <p class="text-center text-4xl font-black uppercase">OUR RECENT POSTS</p>
+        </div>
+
+        <div class="swiper swiperSlider-blogs6">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div
+                class="border bg-white rounded-sm border-gray-200 hover:shadow-lg hover:shadow-gray-300 transition-all overflow-hidden"
+                alt="alt1"
+              >
+                <div
+                  class="w-full flex items-center justify-center overflow-hidden hover:text-primary"
+                >
+                  <picture class="w-full h-full">
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-mobile-lazy.webp"
+                      media="(max-width: 576px)"
+                      width="179"
+                      height="100.5"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-tablet-lazy.webp"
+                      media="(min-width: 577px) and (max-width: 992px)"
+                      width="268.5"
+                      height="150.75"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      media="(min-width: 993px)"
+                      width="358"
+                      height="201"
+                    />
+
+                    <img
+                      loading="lazy"
+                      src="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      alt="post-image"
+                      class="image_load group-hover:scale-105 transition-transform w-full h-full object-cover"
+                      width="358"
+                      height="201"
+                    />
+                  </picture>
+                </div>
+
+                <div class="p-5 flex flex-col gap-4">
+                  <p class="font-bold text-[18px] leading-6 text-menu-text">
+                    <a
+                      href="#"
+                      class="hover:text-primary transition-colors"
+                      aria-label="The blog about Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage"
+                    >
+                      Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage 1
+                    </a>
+                  </p>
+                  <p class="line-clamp-3 leading-6 text-[15px] text-gray-700">
+                    Saf­fron adds a lovely col­or to your food. It could add a sig­ni­fic­ant boost
+                    to your health as well. Saf­fron has wide­spre…
+                  </p>
+                  <div class="flex items-center justify-between text-[12px] text-gray-700">
+                    <p>by <a href="#" class="text-primary">Hamed Biglari</a></p>
+                    <p>Dec 27, 2023</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="border bg-white rounded-sm border-gray-200 hover:shadow-lg hover:shadow-gray-300 transition-all overflow-hidden"
+                alt="alt2"
+              >
+                <div
+                  class="w-full flex items-center justify-center overflow-hidden hover:text-primary"
+                >
+                  <picture class="w-full h-full">
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-mobile-lazy.webp"
+                      media="(max-width: 576px)"
+                      width="179"
+                      height="100.5"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-tablet-lazy.webp"
+                      media="(min-width: 577px) and (max-width: 992px)"
+                      width="268.5"
+                      height="150.75"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      media="(min-width: 993px)"
+                      width="358"
+                      height="201"
+                    />
+
+                    <img
+                      loading="lazy"
+                      src="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      alt="post-image"
+                      class="image_load group-hover:scale-105 transition-transform w-full h-full object-cover"
+                      width="358"
+                      height="201"
+                    />
+                  </picture>
+                </div>
+                <div class="p-5 flex flex-col gap-4">
+                  <p class="font-bold text-[18px] leading-6 text-menu-text">
+                    <a
+                      href="#"
+                      class="hover:text-primary transition-colors"
+                      aria-label="The blog about Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage"
+                    >
+                      Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage 2
+                    </a>
+                  </p>
+                  <p class="line-clamp-3 leading-6 text-[15px] text-gray-700">
+                    Saf­fron adds a lovely col­or to your food. It could add a sig­ni­fic­ant boost
+                    to your health as well. Saf­fron has wide­spre…
+                  </p>
+                  <div class="flex items-center justify-between text-[12px] text-gray-700">
+                    <p>by <a href="#" class="text-primary">Hamed Biglari</a></p>
+                    <p>Dec 27, 2023</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="border bg-white rounded-sm border-gray-200 hover:shadow-lg hover:shadow-gray-300 transition-all overflow-hidden"
+                alt="alt3"
+              >
+                <div
+                  class="w-full flex items-center justify-center overflow-hidden hover:text-primary"
+                >
+                  <picture class="w-full h-full">
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-mobile-lazy.webp"
+                      media="(max-width: 576px)"
+                      width="179"
+                      height="100.5"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-tablet-lazy.webp"
+                      media="(min-width: 577px) and (max-width: 992px)"
+                      width="268.5"
+                      height="150.75"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      media="(min-width: 993px)"
+                      width="358"
+                      height="201"
+                    />
+
+                    <img
+                      loading="lazy"
+                      src="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      alt="post-image"
+                      class="image_load group-hover:scale-105 transition-transform w-full h-full object-cover"
+                      width="358"
+                      height="201"
+                    />
+                  </picture>
+                </div>
+                <div class="p-5 flex flex-col gap-4">
+                  <p class="font-bold text-[18px] leading-6 text-menu-text">
+                    <a
+                      href="#"
+                      class="hover:text-primary transition-colors"
+                      aria-label="The blog about Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage"
+                    >
+                      Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage 3
+                    </a>
+                  </p>
+                  <p class="line-clamp-3 leading-6 text-[15px] text-gray-700">
+                    Saf­fron adds a lovely col­or to your food. It could add a sig­ni­fic­ant boost
+                    to your health as well. Saf­fron has wide­spre…
+                  </p>
+                  <div class="flex items-center justify-between text-[12px] text-gray-700">
+                    <p>by <a href="#" class="text-primary">Hamed Biglari</a></p>
+                    <p>Dec 27, 2023</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="border bg-white rounded-sm border-gray-200 hover:shadow-lg hover:shadow-gray-300 transition-all overflow-hidden"
+                alt="alt4"
+              >
+                <div
+                  class="w-full flex items-center justify-center overflow-hidden hover:text-primary"
+                >
+                  <picture class="w-full h-full">
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-mobile-lazy.webp"
+                      media="(max-width: 576px)"
+                      width="179"
+                      height="100.5"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-tablet-lazy.webp"
+                      media="(min-width: 577px) and (max-width: 992px)"
+                      width="268.5"
+                      height="150.75"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      media="(min-width: 993px)"
+                      width="358"
+                      height="201"
+                    />
+
+                    <img
+                      loading="lazy"
+                      src="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      alt="post-image"
+                      class="image_load group-hover:scale-105 transition-transform w-full h-full object-cover"
+                      width="358"
+                      height="201"
+                    />
+                  </picture>
+                </div>
+
+                <div class="p-5 flex flex-col gap-4">
+                  <p class="font-bold text-[18px] leading-6 text-menu-text">
+                    <a
+                      href="#"
+                      class="hover:text-primary transition-colors"
+                      aria-label="The blog about Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage"
+                    >
+                      Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage 4
+                    </a>
+                  </p>
+                  <p class="line-clamp-3 leading-6 text-[15px] text-gray-700">
+                    Saf­fron adds a lovely col­or to your food. It could add a sig­ni­fic­ant boost
+                    to your health as well. Saf­fron has wide­spre…
+                  </p>
+                  <div class="flex items-center justify-between text-[12px] text-gray-700">
+                    <p>by <a href="#" class="text-primary">Hamed Biglari</a></p>
+                    <p>Dec 27, 2023</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="border bg-white rounded-sm border-gray-200 hover:shadow-lg hover:shadow-gray-300 transition-all overflow-hidden"
+                alt="alt5"
+              >
+                <div
+                  class="w-full flex items-center justify-center overflow-hidden hover:text-primary"
+                >
+                  <picture class="w-full h-full">
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-mobile-lazy.webp"
+                      media="(max-width: 576px)"
+                      width="179"
+                      height="100.5"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-tablet-lazy.webp"
+                      media="(min-width: 577px) and (max-width: 992px)"
+                      width="268.5"
+                      height="150.75"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      media="(min-width: 993px)"
+                      width="358"
+                      height="201"
+                    />
+
+                    <img
+                      loading="lazy"
+                      src="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      alt="post-image"
+                      class="image_load group-hover:scale-105 transition-transform w-full h-full object-cover"
+                      width="358"
+                      height="201"
+                    />
+                  </picture>
+                </div>
+                <div class="p-5 flex flex-col gap-4">
+                  <p class="font-bold text-[18px] leading-6 text-menu-text">
+                    <a
+                      href="#"
+                      class="hover:text-primary transition-colors"
+                      aria-label="The blog about Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage"
+                    >
+                      Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage 5
+                    </a>
+                  </p>
+                  <p class="line-clamp-3 leading-6 text-[15px] text-gray-700">
+                    Saf­fron adds a lovely col­or to your food. It could add a sig­ni­fic­ant boost
+                    to your health as well. Saf­fron has wide­spre…
+                  </p>
+                  <div class="flex items-center justify-between text-[12px] text-gray-700">
+                    <p>by <a href="#" class="text-primary">Hamed Biglari</a></p>
+                    <p>Dec 27, 2023</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="border bg-white rounded-sm border-gray-200 hover:shadow-lg hover:shadow-gray-300 transition-all overflow-hidden"
+                alt="alt6"
+              >
+                <div
+                  class="w-full flex items-center justify-center overflow-hidden hover:text-primary"
+                >
+                  <picture class="w-full h-full">
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-mobile-lazy.webp"
+                      media="(max-width: 576px)"
+                      width="179"
+                      height="100.5"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-tablet-lazy.webp"
+                      media="(min-width: 577px) and (max-width: 992px)"
+                      width="268.5"
+                      height="150.75"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      media="(min-width: 993px)"
+                      width="358"
+                      height="201"
+                    />
+
+                    <img
+                      loading="lazy"
+                      src="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      alt="post-image"
+                      class="image_load group-hover:scale-105 transition-transform w-full h-full object-cover"
+                      width="358"
+                      height="201"
+                    />
+                  </picture>
+                </div>
+                <div class="p-5 flex flex-col gap-4">
+                  <p class="font-bold text-[18px] leading-6 text-menu-text">
+                    <a
+                      href="#"
+                      class="hover:text-primary transition-colors"
+                      aria-label="The blog about Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage"
+                    >
+                      Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage 6
+                    </a>
+                  </p>
+                  <p class="line-clamp-3 leading-6 text-[15px] text-gray-700">
+                    Saf­fron adds a lovely col­or to your food. It could add a sig­ni­fic­ant boost
+                    to your health as well. Saf­fron has wide­spre…
+                  </p>
+                  <div class="flex items-center justify-between text-[12px] text-gray-700">
+                    <p>by <a href="#" class="text-primary">Hamed Biglari</a></p>
+                    <p>Dec 27, 2023</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination seperate"></div>
+        </div>
+      </section>
+
+      <!-- blog section slider swiper package-->
+      <section class="container space-y-8 py-16 lazy-image-group">
+        <div class="w-full mx-auto flex flex-col items-center gap-1">
+          <div class="flex items-center gap-3">
+            <div class="w-20 h-[2px] bg-primary"></div>
+            <p class="text-lg text-primary font-bold uppercase">FROM OUR BLOGS 7 swiper</p>
+          </div>
+          <p class="text-center text-4xl font-black uppercase">OUR RECENT POSTS</p>
+        </div>
+
+        <div class="swiper swiperSlider-blogs7">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div
+                class="border bg-white rounded-sm border-gray-200 hover:shadow-lg hover:shadow-gray-300 transition-all overflow-hidden"
+                alt="alt1"
+              >
+                <div
+                  class="w-full flex items-center justify-center overflow-hidden hover:text-primary"
+                >
+                  <picture class="w-full h-full">
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-mobile-lazy.webp"
+                      media="(max-width: 576px)"
+                      width="179"
+                      height="100.5"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-tablet-lazy.webp"
+                      media="(min-width: 577px) and (max-width: 992px)"
+                      width="268.5"
+                      height="150.75"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      media="(min-width: 993px)"
+                      width="358"
+                      height="201"
+                    />
+
+                    <img
+                      loading="lazy"
+                      src="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      alt="post-image"
+                      class="image_load group-hover:scale-105 transition-transform w-full h-full object-cover"
+                      width="358"
+                      height="201"
+                    />
+                  </picture>
+                </div>
+
+                <div class="p-5 flex flex-col gap-4">
+                  <p class="font-bold text-[18px] leading-6 text-menu-text">
+                    <a
+                      href="#"
+                      class="hover:text-primary transition-colors"
+                      aria-label="The blog about Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage"
+                    >
+                      Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage 1
+                    </a>
+                  </p>
+                  <p class="line-clamp-3 leading-6 text-[15px] text-gray-700">
+                    Saf­fron adds a lovely col­or to your food. It could add a sig­ni­fic­ant boost
+                    to your health as well. Saf­fron has wide­spre…
+                  </p>
+                  <div class="flex items-center justify-between text-[12px] text-gray-700">
+                    <p>by <a href="#" class="text-primary">Hamed Biglari</a></p>
+                    <p>Dec 27, 2023</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="border bg-white rounded-sm border-gray-200 hover:shadow-lg hover:shadow-gray-300 transition-all overflow-hidden"
+                alt="alt2"
+              >
+                <div
+                  class="w-full flex items-center justify-center overflow-hidden hover:text-primary"
+                >
+                  <picture class="w-full h-full">
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-mobile-lazy.webp"
+                      media="(max-width: 576px)"
+                      width="179"
+                      height="100.5"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-tablet-lazy.webp"
+                      media="(min-width: 577px) and (max-width: 992px)"
+                      width="268.5"
+                      height="150.75"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      media="(min-width: 993px)"
+                      width="358"
+                      height="201"
+                    />
+
+                    <img
+                      loading="lazy"
+                      src="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      alt="post-image"
+                      class="image_load group-hover:scale-105 transition-transform w-full h-full object-cover"
+                      width="358"
+                      height="201"
+                    />
+                  </picture>
+                </div>
+                <div class="p-5 flex flex-col gap-4">
+                  <p class="font-bold text-[18px] leading-6 text-menu-text">
+                    <a
+                      href="#"
+                      class="hover:text-primary transition-colors"
+                      aria-label="The blog about Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage"
+                    >
+                      Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage 2
+                    </a>
+                  </p>
+                  <p class="line-clamp-3 leading-6 text-[15px] text-gray-700">
+                    Saf­fron adds a lovely col­or to your food. It could add a sig­ni­fic­ant boost
+                    to your health as well. Saf­fron has wide­spre…
+                  </p>
+                  <div class="flex items-center justify-between text-[12px] text-gray-700">
+                    <p>by <a href="#" class="text-primary">Hamed Biglari</a></p>
+                    <p>Dec 27, 2023</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="border bg-white rounded-sm border-gray-200 hover:shadow-lg hover:shadow-gray-300 transition-all overflow-hidden"
+                alt="alt3"
+              >
+                <div
+                  class="w-full flex items-center justify-center overflow-hidden hover:text-primary"
+                >
+                  <picture class="w-full h-full">
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-mobile-lazy.webp"
+                      media="(max-width: 576px)"
+                      width="179"
+                      height="100.5"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-tablet-lazy.webp"
+                      media="(min-width: 577px) and (max-width: 992px)"
+                      width="268.5"
+                      height="150.75"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      media="(min-width: 993px)"
+                      width="358"
+                      height="201"
+                    />
+
+                    <img
+                      loading="lazy"
+                      src="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      alt="post-image"
+                      class="image_load group-hover:scale-105 transition-transform w-full h-full object-cover"
+                      width="358"
+                      height="201"
+                    />
+                  </picture>
+                </div>
+                <div class="p-5 flex flex-col gap-4">
+                  <p class="font-bold text-[18px] leading-6 text-menu-text">
+                    <a
+                      href="#"
+                      class="hover:text-primary transition-colors"
+                      aria-label="The blog about Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage"
+                    >
+                      Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage 3
+                    </a>
+                  </p>
+                  <p class="line-clamp-3 leading-6 text-[15px] text-gray-700">
+                    Saf­fron adds a lovely col­or to your food. It could add a sig­ni­fic­ant boost
+                    to your health as well. Saf­fron has wide­spre…
+                  </p>
+                  <div class="flex items-center justify-between text-[12px] text-gray-700">
+                    <p>by <a href="#" class="text-primary">Hamed Biglari</a></p>
+                    <p>Dec 27, 2023</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="border bg-white rounded-sm border-gray-200 hover:shadow-lg hover:shadow-gray-300 transition-all overflow-hidden"
+                alt="alt4"
+              >
+                <div
+                  class="w-full flex items-center justify-center overflow-hidden hover:text-primary"
+                >
+                  <picture class="w-full h-full">
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-mobile-lazy.webp"
+                      media="(max-width: 576px)"
+                      width="179"
+                      height="100.5"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-tablet-lazy.webp"
+                      media="(min-width: 577px) and (max-width: 992px)"
+                      width="268.5"
+                      height="150.75"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      media="(min-width: 993px)"
+                      width="358"
+                      height="201"
+                    />
+
+                    <img
+                      loading="lazy"
+                      src="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      alt="post-image"
+                      class="image_load group-hover:scale-105 transition-transform w-full h-full object-cover"
+                      width="358"
+                      height="201"
+                    />
+                  </picture>
+                </div>
+
+                <div class="p-5 flex flex-col gap-4">
+                  <p class="font-bold text-[18px] leading-6 text-menu-text">
+                    <a
+                      href="#"
+                      class="hover:text-primary transition-colors"
+                      aria-label="The blog about Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage"
+                    >
+                      Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage 4
+                    </a>
+                  </p>
+                  <p class="line-clamp-3 leading-6 text-[15px] text-gray-700">
+                    Saf­fron adds a lovely col­or to your food. It could add a sig­ni­fic­ant boost
+                    to your health as well. Saf­fron has wide­spre…
+                  </p>
+                  <div class="flex items-center justify-between text-[12px] text-gray-700">
+                    <p>by <a href="#" class="text-primary">Hamed Biglari</a></p>
+                    <p>Dec 27, 2023</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="border bg-white rounded-sm border-gray-200 hover:shadow-lg hover:shadow-gray-300 transition-all overflow-hidden"
+                alt="alt5"
+              >
+                <div
+                  class="w-full flex items-center justify-center overflow-hidden hover:text-primary"
+                >
+                  <picture class="w-full h-full">
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-mobile-lazy.webp"
+                      media="(max-width: 576px)"
+                      width="179"
+                      height="100.5"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-tablet-lazy.webp"
+                      media="(min-width: 577px) and (max-width: 992px)"
+                      width="268.5"
+                      height="150.75"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      media="(min-width: 993px)"
+                      width="358"
+                      height="201"
+                    />
+
+                    <img
+                      loading="lazy"
+                      src="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      alt="post-image"
+                      class="image_load group-hover:scale-105 transition-transform w-full h-full object-cover"
+                      width="358"
+                      height="201"
+                    />
+                  </picture>
+                </div>
+                <div class="p-5 flex flex-col gap-4">
+                  <p class="font-bold text-[18px] leading-6 text-menu-text">
+                    <a
+                      href="#"
+                      class="hover:text-primary transition-colors"
+                      aria-label="The blog about Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage"
+                    >
+                      Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage 5
+                    </a>
+                  </p>
+                  <p class="line-clamp-3 leading-6 text-[15px] text-gray-700">
+                    Saf­fron adds a lovely col­or to your food. It could add a sig­ni­fic­ant boost
+                    to your health as well. Saf­fron has wide­spre…
+                  </p>
+                  <div class="flex items-center justify-between text-[12px] text-gray-700">
+                    <p>by <a href="#" class="text-primary">Hamed Biglari</a></p>
+                    <p>Dec 27, 2023</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="border bg-white rounded-sm border-gray-200 hover:shadow-lg hover:shadow-gray-300 transition-all overflow-hidden"
+                alt="alt6"
+              >
+                <div
+                  class="w-full flex items-center justify-center overflow-hidden hover:text-primary"
+                >
+                  <picture class="w-full h-full">
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-mobile-lazy.webp"
+                      media="(max-width: 576px)"
+                      width="179"
+                      height="100.5"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-tablet-lazy.webp"
+                      media="(min-width: 577px) and (max-width: 992px)"
+                      width="268.5"
+                      height="150.75"
+                    />
+
+                    <source
+                      loading="lazy"
+                      type="image/webp"
+                      srcset="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      media="(min-width: 993px)"
+                      width="358"
+                      height="201"
+                    />
+
+                    <img
+                      loading="lazy"
+                      src="/assets/images/recent-posts-1-desktop-lazy.webp"
+                      alt="post-image"
+                      class="image_load group-hover:scale-105 transition-transform w-full h-full object-cover"
+                      width="358"
+                      height="201"
+                    />
+                  </picture>
+                </div>
+                <div class="p-5 flex flex-col gap-4">
+                  <p class="font-bold text-[18px] leading-6 text-menu-text">
+                    <a
+                      href="#"
+                      class="hover:text-primary transition-colors"
+                      aria-label="The blog about Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage"
+                    >
+                      Saf­fron Con­sum­ing Side Ef­fects and Safe Saf­fron Dosage 6
+                    </a>
+                  </p>
+                  <p class="line-clamp-3 leading-6 text-[15px] text-gray-700">
+                    Saf­fron adds a lovely col­or to your food. It could add a sig­ni­fic­ant boost
+                    to your health as well. Saf­fron has wide­spre…
+                  </p>
+                  <div class="flex items-center justify-between text-[12px] text-gray-700">
+                    <p>by <a href="#" class="text-primary">Hamed Biglari</a></p>
+                    <p>Dec 27, 2023</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination seperate"></div>
+        </div>
+      </section>
+
+      <!-- new gallery  -->
+      <section class="new-galley">
+        <div class="new-galley-inner-container">
+          <div class="new-galley-first">
+            <div class="new-galley-first-header">
+              <div class="flex justify-start items-center gap-3">
+                <div class="w-20 h-[2px] bg-primary"></div>
+                <p class="text-lg text-primary font-bold uppercase">OUR TOUR GALLERY</p>
+              </div>
+              <h2 class="text-4xl font-black uppercase">BEST TRAVELER'S SHARED PHOTOS</h2>
+              <p>
+                Aperiam sociosqu urna praesent, tristique, corrupti condimentum asperiores platea
+                ipsum ad arcu. Nostrud. Esse? Aut nostrum, ornare quas provident laoreet nesciunt
+                odio voluptates etiam, omnis.
+              </p>
+            </div>
+            <div class="overflow-hidden">
+              <picture class="w-full h-full">
+                <source
+                  loading="lazy"
+                  type="image/webp"
+                  srcset="src/assets/images/newGallery1.jpg"
+                  media="(max-width: 576px)"
+                  width="227.5"
+                  height="165"
+                />
+                <source
+                  loading="lazy"
+                  type="image/webp"
+                  srcset="src/assets/images/newGallery1.jpg"
+                  media="(min-width: 577px) and (max-width: 992px)"
+                  width="227.5"
+                  height="165"
+                />
+                <source
+                  loading="lazy"
+                  type="image/webp"
+                  srcset="src/assets/images/newGallery1.jpg"
+                  media="(min-width: 993px)"
+                  width="455"
+                  height="330"
+                />
+                <img
+                  loading="lazy"
+                  src="src/assets/images/newGallery1.jpg"
+                  alt=""
+                  class="hover:scale-110 transition-all w-full h-full object-cover"
+                  width="455"
+                  height="330"
+                />
+              </picture>
+            </div>
+          </div>
+          <div class="new-galley-second">
+            <div class="new-galley-second-inner">
+              <div class="w-full sm:w-1/2 overflow-hidden">
+                <picture class="w-full h-full">
+                  <source
+                    loading="lazy"
+                    type="image/webp"
+                    srcset="src/assets/images/newGallery2.jpg"
+                    media="(max-width: 576px)"
+                    width="87.5"
+                    height="53.75"
+                  />
+                  <source
+                    loading="lazy"
+                    type="image/webp"
+                    srcset="src/assets/images/newGallery2.jpg"
+                    media="(min-width: 577px) and (max-width: 992px)"
+                    width="175"
+                    height="107.5"
+                  />
+                  <source
+                    loading="lazy"
+                    type="image/webp"
+                    srcset="src/assets/images/newGallery2.jpg"
+                    media="(min-width: 993px)"
+                    width="350"
+                    height="215"
+                  />
+                  <img
+                    loading="lazy"
+                    src="src/assets/images/newGallery2.jpg"
+                    alt=""
+                    class="hover:scale-110 transition-all w-full h-full object-cover"
+                    width="350"
+                    height="215"
+                  />
+                </picture>
+              </div>
+              <div class="w-full sm:w-1/2 overflow-hidden">
+                <picture class="w-full h-full">
+                  <source
+                    loading="lazy"
+                    type="image/webp"
+                    srcset="src/assets/images/newGallery3.jpg"
+                    media="(max-width: 576px)"
+                    width="227.5"
+                    height="165"
+                  />
+                  <source
+                    loading="lazy"
+                    type="image/webp"
+                    srcset="src/assets/images/newGallery3.jpg"
+                    media="(min-width: 577px) and (max-width: 992px)"
+                    width="227.5"
+                    height="165"
+                  />
+                  <source
+                    loading="lazy"
+                    type="image/webp"
+                    srcset="src/assets/images/newGallery3.jpg"
+                    media="(min-width: 993px)"
+                    width="455"
+                    height="330"
+                  />
+                  <img
+                    loading="lazy"
+                    src="src/assets/images/newGallery3.jpg"
+                    alt=""
+                    class="hover:scale-110 transition-all w-full h-full object-cover"
+                    width="455"
+                    height="330"
+                  />
+                </picture>
+              </div>
+            </div>
+            <div class="overflow-hidden">
+              <picture class="w-full h-full">
+                <source
+                  loading="lazy"
+                  type="image/webp"
+                  srcset="src/assets/images/newGallery4.jpg"
+                  media="(max-width: 576px)"
+                  width="227.5"
+                  height="165"
+                />
+                <source
+                  loading="lazy"
+                  type="image/webp"
+                  srcset="src/assets/images/newGallery4.jpg"
+                  media="(min-width: 577px) and (max-width: 992px)"
+                  width="227.5"
+                  height="165"
+                />
+                <source
+                  loading="lazy"
+                  type="image/webp"
+                  srcset="src/assets/images/newGallery4.jpg"
+                  media="(min-width: 993px)"
+                  width="455"
+                  height="330"
+                />
+                <img
+                  loading="lazy"
+                  src="src/assets/images/newGallery4.jpg"
+                  alt=""
+                  class="hover:scale-110 transition-all w-full h-full object-cover"
+                  width="455"
+                  height="330"
+                />
+              </picture>
+            </div>
+          </div>
+        </div>
+        <div class="w-full sm:px-16 flex justify-center">
+          <div class="sm:w-[250px] mt-14 mb-20">
+            <a href="/gallery.html" class="btn_primary" aria-label="view more in gallery"
+              >view more in gallery</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- Subscribe section -->
+
+      <section class="z-[6] bg-flower lazyBG bg-cover bg-center relative bg-scroll lg:bg-fixed">
+        <div class="py-[100px] bg-blue-950/55">
+          <div class="container">
+            <div class="w-full lg:max-w-2xl 3xl:max-w-[55%] flex flex-col gap-8">
+              <div class="flex flex-col gap-5">
+                <div class="flex flex-col gap-3">
+                  <div class="flex items-center gap-3">
+                    <div class="w-20 h-[2px] bg-black"></div>
+                    <h2
+                      class="font-bold text-2xl md:text-3xl lg:text-[15px] md:leading-[18px] uppercase"
+                    >
+                      RECOMMENDED DISCOUNT PRODUCTS
+                    </h2>
+                  </div>
+                  <h2 class="text-[48px] font-black uppercase leading-[3.4rem] 3xl:my-14">
+                    <span class="inline">PRODUCTS WITH THE MOST DISCOUNTS</span>
+                  </h2>
+                </div>
+                <p
+                  class="font-semibold text-sm md:text-[18px] leading-4 md:leading-6 3xl:leading-8"
+                >
+                  <span class="inline"
+                    >Subscribe now for hot special offers and information on the best tour packages,
+                    products, updates and discounts!</span
+                  >
+
+                  <!-- Subscribe now for hot special offers and information on the best tour packages,
+                                products, updates and discounts! -->
+                </p>
+              </div>
+              <form action="" class="flex flex-col gap-1">
+                <div class="flex flex-col smd:flex-row gap-3 smd:border border-white/60 p-1">
+                  <!-- <div class="flex flex-col smd:flex-row gap-3 smd:border p-1"> -->
+                  <div class="smd:flex-grow">
+                    <input
+                      id="txtSearch"
+                      type="text"
+                      required
+                      class="w-full bg-transparent text-sm font-medium border smd:border-none h-[50px] px-4 py-3 outline-none focus:outline-none placeholder:text-black placeholder:font-thin border-white/60 rounded-none"
+                      placeholder="Email address"
+                    />
+                  </div>
+
+                  <div class="smd:w-[160px]">
+                    <button
+                      type="submit"
+                      id="submit-search"
+                      class="btn_primary_mostdiscount"
+                      aria-label="submit your email for newsletter"
+                    >
+                      sign up now
+                    </button>
+                  </div>
+                </div>
+                <p class="text-sm md:text-[15px] leading-6 3xl:leading-8">
+                  <span class="inline">
+                    We will protect your privacy. you can also cancel your subscription at any time.
+                  </span>
+                </p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- list of comments section -->
+
+      <section class="space-y-14 my-3.5 lazy-image-group">
+        <div class="py-28">
+          <div class="swiper CustomSlider-comments">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide flex items-center justify-center">
+                <div
+                  class="w-full max-w-[850px] px-6 flex flex-col items-center justify-center gap-8 mx-auto"
+                  alt="img1"
+                >
+                  <a href="#" class="group" aria-label="Image from Mrs. khamooshi">
+                    <figure
+                      class="w-[125px] h-[125px] flex items-centerr justify-center border-2 border-primary rounded-full overflow-hidden"
+                    >
+                      <picture class="w-full h-full">
+                        <source
+                          loading="lazy"
+                          type="image/webp"
+                          srcset="/assets/images/comment-profile-mobile.webp"
+                          media="(max-width: 576px)"
+                          width="121"
+                          height="121"
+                        />
+
+                        <source
+                          loading="lazy"
+                          type="image/webp"
+                          srcset="/assets/images/comment-profile-tablet.webp"
+                          media="(min-width: 577px) and (max-width: 992px)"
+                          width="121"
+                          height="121"
+                        />
+
+                        <source
+                          loading="lazy"
+                          type="image/webp"
+                          srcset="/assets/images/comment-profile-desktop.webp"
+                          media="(min-width: 993px)"
+                          width="121"
+                          height="121"
+                        />
+
+                        <img
+                          loading="lazy"
+                          src="/assets/images/comment-profile-desktop.webp"
+                          alt="Mrs. Khamooshi. M"
+                          class="group-hover:scale-105 transition-all w-full h-full object-cover"
+                          width="121"
+                          height="121"
+                        />
+                      </picture>
+                    </figure>
+                  </a>
+                  <p class="text-center leading-7">
+                    I'm Mrs. Khamooshi, one of the copywriters employed at Flonita Company. My
+                    writings include medicinal herbs and spices usage, delicious recipes, and
+                    customized cooking, among others. I am always on the hunt for natural, edible
+                    flavoring and oil-free, delectable, savory dishes.111
+                  </p>
+                  <cite>
+                    <a href="#" class="group text-center flex flex-col items-center">
+                      <span
+                        class="group-hover:text-gray-600 text-primary text-xl font-bold transition-colors"
+                        >Mrs. Khamooshi. M</span
+                      >
+                      <span class="text-gray-600">Flonita Company</span>
+                    </a>
+                  </cite>
+                </div>
+              </div>
+              <div class="swiper-slide flex items-center justify-center">
+                <div
+                  class="w-full max-w-[850px] px-6 flex flex-col items-center justify-center gap-8 mx-auto"
+                  alt="img2"
+                >
+                  <a href="#" class="group" aria-label="Image from Mrs. khamooshi">
+                    <figure
+                      class="w-[125px] h-[125px] flex items-centerr justify-center border-2 border-primary rounded-full overflow-hidden"
+                    >
+                      <picture class="w-full h-full">
+                        <source
+                          loading="lazy"
+                          type="image/webp"
+                          srcset="/assets/images/comment-profile-mobile.webp"
+                          media="(max-width: 576px)"
+                          width="121"
+                          height="121"
+                        />
+
+                        <source
+                          loading="lazy"
+                          type="image/webp"
+                          srcset="/assets/images/comment-profile-tablet.webp"
+                          media="(min-width: 577px) and (max-width: 992px)"
+                          width="121"
+                          height="121"
+                        />
+
+                        <source
+                          loading="lazy"
+                          type="image/webp"
+                          srcset="/assets/images/comment-profile-desktop.webp"
+                          media="(min-width: 993px)"
+                          width="121"
+                          height="121"
+                        />
+
+                        <img
+                          loading="lazy"
+                          src="/assets/images/comment-profile-desktop.webp"
+                          alt="Mrs. Khamooshi. M"
+                          class="group-hover:scale-105 transition-all w-full h-full object-cover"
+                          width="121"
+                          height="121"
+                        />
+                      </picture>
+                    </figure>
+                  </a>
+                  <p class="text-center leading-7">
+                    I'm Mrs. Khamooshi, one of the copywriters employed at Flonita Company. My
+                    writings include medicinal herbs and spices usage, delicious recipes, and
+                    customized cooking, among others. I am always on the hunt for natural, edible
+                    flavoring and oil-free, delectable, savory dishes.
+                  </p>
+                  <cite>
+                    <a href="#" class="group text-center flex flex-col items-center">
+                      <span
+                        class="group-hover:text-gray-600 text-primary text-xl font-bold transition-colors"
+                        >Mrs. Khamooshi. M</span
+                      >
+                      <span class="text-gray-600">Flonita Company</span>
+                    </a>
+                  </cite>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-pagination seperate"></div>
+          </div>
+        </div>
+      </section>
+      <!-- certified section -->
+      <section class="container space-y-16 pb-16">
+        <div class="w-full mx-auto flex flex-col items-center gap-3">
+          <div class="flex flex-col items-center gap-1">
+            <div class="flex items-center gap-3">
+              <div class="w-20 h-[2px] bg-primary"></div>
+              <h3 class="text-lg text-primary font-bold uppercase">OUR ASSOCAITES</h3>
+            </div>
+            <h2 class="text-center text-4xl font-black uppercase">PARTNER'S AND CLIENTS</h2>
+          </div>
+          <p class="text-center leading-7 text-gray-500 lg:w-1/2">
+            Mollit voluptatem perspiciatis convallis elementum corporis quo veritatis aliquid
+            blandit, blandit torquent, odit placeat. Adipiscing repudiandae eius cursus? Nostrum
+            magnis maxime curae placeat.
+          </p>
+        </div>
+
+        <div class="w-full max-w-[1000px] mx-auto">
+          <div class="swiper certified-slider3">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide flex items-center justify-center" alt="logo-1">
+                <img
+                  src="/assets/images/logo/logo10.png"
+                  class="mx-auto"
+                  alt="logo-1"
+                  loading="lazy"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+
+              <div class="swiper-slide flex items-center justify-center" alt="logo-2">
+                <img
+                  src="/assets/images/reduce/logo11.webp"
+                  class="mx-auto"
+                  alt="logo-2"
+                  loading="lazy"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+              <div class="swiper-slide flex items-center justify-center" alt="logo-3">
+                <img
+                  src="/assets/images/logo/logo7.png"
+                  class="mx-auto"
+                  alt="logo-3"
+                  loading="lazy"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+              <div class="swiper-slide flex items-center justify-center" alt="logo-4">
+                <img
+                  src="/assets/images/logo/logo8.png"
+                  class="mx-auto"
+                  alt="logo-4"
+                  loading="lazy"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+              <div class="swiper-slide flex items-center justify-center" alt="logo-5">
+                <img
+                  src="/assets/images/logo/logo9.png"
+                  class="mx-auto"
+                  alt="logo-5"
+                  loading="lazy"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+              <div class="swiper-slide flex items-center justify-center" alt="logo-6">
+                <img
+                  src="/assets/images/logo/logo7.png"
+                  class="mx-auto"
+                  alt="logo-6"
+                  loading="lazy"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+            </div>
+            <div class="swiper-pagination seperate"></div>
+          </div>
+        </div>
+        <!-- test swiper  -->
+      </section>
+
+      <!-- certified section -->
+      <section class="container space-y-16 pb-16">
+        <div class="w-full mx-auto flex flex-col items-center gap-3">
+          <div class="flex flex-col items-center gap-1">
+            <div class="flex items-center gap-3">
+              <div class="w-20 h-[2px] bg-primary"></div>
+              <h3 class="text-lg text-primary font-bold uppercase">OUR ASSOCAITES 2</h3>
+            </div>
+            <h2 class="text-center text-4xl font-black uppercase">PARTNER'S AND CLIENTS</h2>
+          </div>
+          <p class="text-center leading-7 text-gray-500 lg:w-1/2">
+            Mollit voluptatem perspiciatis convallis elementum corporis quo veritatis aliquid
+            blandit, blandit torquent, odit placeat. Adipiscing repudiandae eius cursus? Nostrum
+            magnis maxime curae placeat.
+          </p>
+        </div>
+
+        <!-- test swiper  -->
+        <div class="w-full max-w-[1000px] mx-auto">
+          <div class="CustomSlider certified-slider4">
+            <div class="CustomSlider-wrapper overflow-y-hidden overflow-x-scroll gap-5">
+              <div class="CustomSlider-slide flex items-center justify-center" alt="logo-1">
+                <img
+                  data-src="/assets/images/logo/logo10.png"
+                  class="lazy-image image_load active"
+                  alt="logo-1"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+
+              <div class="CustomSlider-slide flex items-center justify-center" alt="logo-2">
+                <img
+                  data-src="/assets/images/reduce/logo11.webp"
+                  class="lazy-image image_load active"
+                  alt="logo-2"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+              <div class="CustomSlider-slide flex items-center justify-center" alt="logo-3">
+                <img
+                  data-src="/assets/images/logo/logo7.png"
+                  class="lazy-image image_load active"
+                  alt="logo-3"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+              <div class="CustomSlider-slide flex items-center justify-center" alt="logo-4">
+                <img
+                  data-src="/assets/images/logo/logo8.png"
+                  class="lazy-image image_load active"
+                  alt="logo-4"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+              <div class="CustomSlider-slide flex items-center justify-center" alt="logo-5">
+                <img
+                  data-src="/assets/images/logo/logo9.png"
+                  class="lazy-image image_load active"
+                  alt="logo-5"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+              <div class="CustomSlider-slide flex items-center justify-center" alt="logo-1">
+                <img
+                  data-src="/assets/images/logo/logo10.png"
+                  class="lazy-image image_load active"
+                  alt="logo-1"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+
+              <div class="CustomSlider-slide flex items-center justify-center" alt="logo-2">
+                <img
+                  data-src="/assets/images/reduce/logo11.webp"
+                  class="lazy-image image_load active"
+                  alt="logo-2"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+              <div class="CustomSlider-slide flex items-center justify-center" alt="logo-3">
+                <img
+                  data-src="/assets/images/logo/logo7.png"
+                  class="lazy-image image_load active"
+                  alt="logo-3"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+              <div class="CustomSlider-slide flex items-center justify-center" alt="logo-4">
+                <img
+                  data-src="/assets/images/logo/logo8.png"
+                  class="lazy-image image_load active"
+                  alt="logo-4"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+              <div class="CustomSlider-slide flex items-center justify-center" alt="logo-5">
+                <img
+                  data-src="/assets/images/logo/logo9.png"
+                  class="lazy-image image_load active"
+                  alt="logo-5"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+            </div>
+            <div class="CustomSlider-pagination"></div>
+          </div>
+        </div>
+        <!-- test swiper  -->
+      </section>
+      <!-- </main> -->
+
+      <!-- new our community  -->
+      <section class="">
+        <!-- <div class="mx-auto pt-8 sm:px-6 lg:px-8"> -->
+        <div class="mx-auto pt-8">
+          <!-- <div class="relative isolate overflow-hidden px-6 py-24 text-center sm:rounded-3xl sm:px-16"> -->
+          <div class="relative isolate overflow-hidden px-6 py-24 text-center sm:px-16">
+            <!-- <h2
+                        class="mx-auto max-w-[98%] min-h-28 md:min-h-10 sm:max-w-[530px] font-bold uppercase tracking-wide text-4xl sm:leading-[3.5rem] text-secondary"
+                        id="communityEffectTypingEn"
+                    >
+                        <div
+                            class="h-full min-h-10 text-2xl sm:text-4xl leading-[3.5rem] font-semibold text-secondary text-start"
+                            id="communityTypeWrapperShowEn"
+                        ></div>
+                        <span
+                            class="h-full hidden min-h-10 text-4xl leading-[3.5rem] font-semibold text-secondary"
+                            id="communityTypeWrapperEn"
+                        ></span>
+                    </h2> -->
+            <h2
+              class="mx-auto max-w-[98%] min-h-10 sm:max-w-[530px] md:max-w-[630px] uppercase tracking-wide font-bold text-3xl sm:text-4xl sm:leading-[3.5rem] text-secondary"
+            >
+              Join our community now
+            </h2>
+            <!-- <h2
+                        class="mx-auto max-w-[98%] min-h-10 sm:max-w-[530px] md:max-w-[630px] uppercase tracking-wide font-bold text-3xl sm:text-4xl sm:leading-[3.5rem] text-secondary"
+                        id="communityEffectTypingEnEffect"
+                    >
+                        Join our community now
+                    </h2> -->
+            <!-- test  -->
+            <p class="mx-auto mt-6 max-w-xl text-lg leading-8 text-gray-600">
+              Experience the benefits of our community.
+            </p>
+            <p class="mx-auto mt-2 max-w-xl text-lg leading-8 text-gray-600">
+              No obligations, just join and explore.
+            </p>
+            <div class="isolate mt-8 flex items-center justify-center -space-x-2 overflow-hidden">
+              <img
+                loading="lazy"
+                class="relative z-30 inline-block h-10 w-10 rounded-full ring-2 ring-white"
+                src="https://randomuser.me/api/portraits/men/34.jpg"
+                alt=""
+              />
+              <img
+                loading="lazy"
+                class="relative z-20 inline-block h-10 w-10 rounded-full ring-2 ring-white"
+                src="https://randomuser.me/api/portraits/women/2.jpg"
+                alt=""
+              />
+              <img
+                loading="lazy"
+                class="relative z-10 inline-block h-10 w-10 rounded-full ring-2 ring-white"
+                src="https://randomuser.me/api/portraits/women/3.jpg"
+                alt=""
+              />
+              <img
+                loading="lazy"
+                class="relative z-0 inline-block h-10 w-10 rounded-full ring-2 ring-white"
+                src="https://randomuser.me/api/portraits/men/4.jpg"
+                alt=""
+              />
+              <span class="!ml-2 font-bold italic">Join these awesome members</span>
+            </div>
+            <div class="mt-12 flex items-center justify-center gap-x-6">
+              <button
+                type="button"
+                class="text-md cursor-pointer relative inline-flex items-center gap-x-2 bg-primary text-white px-6 py-4 font-semibold shadow-sm hover:bg-[#6595eb] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+              >
+                <span class="absolute -top-5 left-0 w-full text-left text-xs italic text-black"
+                  >No Obligations</span
+                >Join Now
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                  class="-mr-0.5 h-5 w-5"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M16.72 7.72a.75.75 0 011.06 0l3.75 3.75a.75.75 0 010 1.06l-3.75 3.75a.75.75 0 11-1.06-1.06l2.47-2.47H3a.75.75 0 010-1.5h16.19l-2.47-2.47a.75.75 0 010-1.06z"
+                    clip-rule="evenodd"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+            <svg
+              viewBox="0 0 1024 1024"
+              class="absolute left-1/2 top-1/2 -z-10 h-[72rem] w-[72rem] -translate-x-1/2 [mask-image:radial-gradient(closest-side,white,transparent)]"
+              aria-hidden="true"
+            >
+              <circle
+                cx="512"
+                cy="512"
+                r="512"
+                fill="url(#827591b1-ce8c-4110-b064-7cb85a0b1217)"
+                fill-opacity="0.9"
+              ></circle>
+              <defs>
+                <radialGradient id="827591b1-ce8c-4110-b064-7cb85a0b1217">
+                  <stop stop-color="#dc133b"></stop>
+                  <stop offset="1" stop-color="#dc133b"></stop>
+                </radialGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- footer -->
+
+    <footer class="relative z-10">
+      <!-- link menu section -->
+      <section class="bg-secondary2 py-20">
+        <div
+          class="container xl:max-w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-white 3xl:leading-8"
+        >
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center gap-3">
+              <div class="bg-primary w-1 h-6"></div>
+              <p class="w-[calc(100%-1rem)] text-[15px] font-bold uppercase">ABOUT FLONITA</p>
+            </div>
+            <p class="leading-6 text-justify text-[15px] text-gray-text">
+              Flon­ita is a private joint stock com­pany cre­ated by a few chem­istry and
+              en­vir­on­ment­al health en­gin­eer­ing col­lege pro­fess­ors to meet the heightened
+              world­wide qual­ity saf­fron de­mand. We en­sure the qual­ity of our Saf­fron products
+              through labor­at­ory ana­lys­is and proudly of­fer a valu­able spice based on
+              sci­entif­ic prin­ciples rather than ex­ag­ger­ated ad­vert­ising.
+            </p>
+          </div>
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center gap-3">
+              <div class="bg-primary w-1 h-6"></div>
+              <p class="w-[calc(100%-1rem)] text-[15px] font-bold uppercase">CERTIFIED</p>
+            </div>
+            <p class="leading-6 text-justify text-[15px] text-gray-text">
+              Our Saf­fron products are tested and cer­ti­fied in Ger­man labor­at­or­ies to; ISO
+              3632, ISO 9001, FSSC 22000, ISO 22000, HAC­CP...
+            </p>
+            <div>
+              <div class="3xl:mt-5 flex flex-row justify-between items-center">
+                <img
+                  class="lg:w-1/2"
+                  src="src/assets/images/logo/logo10.png"
+                  alt="logo-1"
+                  loading="lazy"
+                  width="150px"
+                  height="95px"
+                />
+                <img
+                  class="lg:w-1/2"
+                  src="src/assets/images/reduce/logo11.webp"
+                  alt="logo-2"
+                  loading="lazy"
+                  width="150px"
+                  height="95px"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center gap-3">
+              <div class="bg-primary w-1 h-6"></div>
+              <p class="w-[calc(100%-1rem)] text-[15px] font-bold uppercase">CONTACT INFORMATION</p>
+            </div>
+            <p class="leading-6 text-justify text-[15px] text-gray-text">
+              Science And Technology Park of Gonabad University of Medical Sciences, Professor
+              Mahdizadeh Blvd, Khorasan Razavi, Gonabad, Iran.
+            </p>
+            <ul class="space-y-3">
+              <li>
+                <span class="w-full">
+                  <a
+                    href="tel:+989156717014"
+                    class="flex w-fit items-center gap-2 text-white hover:text-[#6595eb] transition-colors tooltip"
+                    data-tooltip="emergency call"
+                    aria-label="this is our emergency call"
+                  >
+                    <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                      <use xlink:href="/__spritemap#sprite-tel"></use>
+                    </svg>
+                    <p class="">+98 915 671 7014</p>
+                  </a>
+                </span>
+              </li>
+
+              <li>
+                <a
+                  href="mailto:info@flonita.com"
+                  class="flex w-fit items-center gap-2 text-white hover:text-[#6595eb] transition-colors tooltip"
+                  data-tooltip="flonita email"
+                  aria-label="this is our email address"
+                >
+                  <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                    <use xlink:href="/__spritemap#sprite-email2"></use>
+                  </svg>
+                  <p class="">info[at]flonita.com</p>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.flonita.com/Contact/"
+                  class="flex w-max items-center gap-2 text-white hover:text-[#6595eb] transition-colors tooltip"
+                  data-tooltip="Office location"
+                  aria-label="this is our office location"
+                >
+                  <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                    <use xlink:href="/__spritemap#sprite-location2"></use>
+                  </svg>
+                  <p class="">Khorasan, Iran</p>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center gap-3">
+              <div class="bg-primary w-1 h-6"></div>
+              <p class="w-[calc(100%-1rem)] text-[15px] font-bold uppercase">SUBSCRIBE US</p>
+            </div>
+            <p class="leading-6 text-justify text-[15px] text-gray-text">
+              Find out what's happening at the Flonita Saffron market-the latest news or special
+              offers on our tours, and great Saffron discount deals!
+            </p>
+            <form action="" class="flex flex-col gap-4 3xl:gap-8">
+              <input
+                type="text"
+                class="input_text text-sm leading-4 rounded-none focus:outline-none outline-none"
+                id="txtEmail"
+                name="email"
+                placeholder="Email Address"
+                autocomplete="off"
+              />
+              <button
+                type="submit"
+                class="btn_primary h-[53.5px]"
+                aria-label="submit your email for Subscribe our newsletter"
+              >
+                Subscribe now
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+      <!-- copyright and social media link section -->
+      <section class="bg-secondary3 pb-20 md:pb-20 lg:pb-[30px] py-8" id="footer__copy_right">
+        <div
+          class="container xl:max-w-full flex flex-col lg:flex-row items-center justify-between gap-4 lg:gap-6 text-white"
+        >
+          <ul
+            class="flex flex-wrap justify-center lg:justify-start items-center gap-2 3xl:gap-6 text-[15px] lg:pl-12 order-2 lg:order-1"
+          >
+            <li>
+              <a
+                href="/OurPrivacyPolicy.html"
+                class="text-white hover:text-primary transition-colors"
+                aria-label="Our Privacy Policy"
+                >Our Privacy Policy</a
+              >
+            </li>
+            <li class="text-gray-300">|</li>
+            <li>
+              <a
+                href="/faq.html"
+                class="text-white hover:text-primary transition-colors"
+                aria-label="our faq"
+              >
+                FAQ
+              </a>
+            </li>
+            <li class="text-gray-300">|</li>
+            <li>
+              <a
+                href="/TermCondition.html"
+                class="text-white hover:text-primary transition-colors"
+                aria-label="Term & Condition"
+              >
+                Term & Condition
+              </a>
+            </li>
+          </ul>
+          <ul class="flex items-center gap-4 relative order-1 lg:order-2">
+            <li>
+              <a
+                href="#"
+                class="w-[40px] h-[40px] bg-secondary4 rounded-full flex items-center justify-center text-white hover:bg-white hover:text-primary transition-colors"
+                aria-label="our instagram page"
+              >
+                <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-instagram"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#"
+                class="w-[40px] h-[40px] bg-secondary4 rounded-full flex items-center justify-center text-white hover:bg-white hover:text-primary transition-colors"
+                aria-label="our telegram channel"
+              >
+                <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-telegram"></use>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#"
+                class="w-[40px] h-[40px] bg-secondary4 rounded-full flex items-center justify-center text-white hover:bg-white hover:text-primary transition-colors"
+                aria-label="our whatsapp"
+              >
+                <svg class="w-6 h-6 text-inherit" xmlns="http://www.w3.org/2000/svg">
+                  <use xlink:href="/__spritemap#sprite-whatsapp"></use>
+                </svg>
+              </a>
+            </li>
+          </ul>
+          <p class="text-[13px] smd:text-[15px] lg:pr-12 order-3 lg:order-3" id="toastHandler">
+            Copyright © 2024 Flonita. All rights reserved
+          </p>
+        </div>
+      </section>
+    </footer>
+
+    <!-- float navbar bottom -->
+    <div class="footer__bottom-nav">
+      <ul class="w-full grid grid-cols-4">
+        <li class="w-full flex justify-center p-5">
+          <button
+            class="flex justify-center w-full cursor-pointer"
+            aria-label="this is profile icon"
+            id="signinlogo-mobile"
+            type="button"
+          >
+            <svg class="w-7 h-7 text-inherit" xmlns="http://www.w3.org/2000/svg">
+              <use xlink:href="/__spritemap#sprite-profile"></use>
+            </svg>
+          </button>
+        </li>
+        <li class="w-full flex justify-center p-5">
+          <a
+            href="/"
+            class="flex justify-center w-full sprite-HomeIcon"
+            aria-label="this is search icon"
+          >
+            <svg class="w-7 h-7 text-inherit" xmlns="http://www.w3.org/2000/svg">
+              <use xlink:href="/__spritemap#sprite-HomeIcon"></use>
+            </svg>
+          </a>
+        </li>
+        <li class="w-full flex justify-center p-5">
+          <a href="#" class="flex justify-center w-full" aria-label="this is article icon">
+            <svg class="w-7 h-7 text-inherit" xmlns="http://www.w3.org/2000/svg">
+              <use xlink:href="/__spritemap#sprite-post"></use>
+            </svg>
+          </a>
+        </li>
+        <li class="w-full flex justify-center p-5">
+          <a
+            href="/cart.html"
+            class="flex justify-center w-full relative sprite-cart"
+            aria-label="this is shopping cart icon"
+          >
+            <svg class="w-7 h-7" xmlns="http://www.w3.org/2000/svg">
+              <use xlink:href="/__spritemap#sprite-cart"></use>
+            </svg>
+            <div
+              class="absolute -top-3 left-1/2 text-white font-bold text-base leading-4 rounded-full bg-black w-[19px] h-4 flex justify-center items-center"
+            >
+              1
+            </div>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <!-- toast  -->
+    <div class="toast_container" id="EmailToast" style="display: none">
+      <div class="toast-close-box">×</div>
+      <div class="toast_wrapper">
+        <div
+          class="flex items-center w-full h-full p-4 text-sm text-lightblue rounded-lg bg-blue-50 border-2 border-blue-400 shadow-2xl"
+          role="alert"
+        >
+          <div class="flex flex-col justify-center items-center w-full h-full">
+            <span class="font-bold text-2xl sm:text-3xl">You are signed out!</span>
+            <div class="my-2 text-secondary leading-6 pe-2">
+              <p class="lg:text-lg">sign in to unlock all features</p>
+            </div>
+            <div class="w-full sm:w-[250px] my-2">
+              <a href="#" class="btn_primary" aria-label="Scroll to our latest products section"
+                >Sign in / Register</a
+              >
+            </div>
+            <div
+              class="close-btn my-2 pt-3 text-secondary text-xl font-bold pe-2 uppercase cursor-pointer"
+            >
+              close
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="signin-overlay-container" id="signin-overlay-container">
+      <div class="singin-overlay-box overflow-y-hidden">
+        <div class="singin-overlay-child-close-btn">×</div>
+        <div class="singin-overlay-child flex flex-col scale-y-100 mb-3">
+          <div class="singin-overlay-child-element rounded-lg overflow-hidden">
+            <div
+              class="w-5 h-5 min-h-5 min-w-5 rounded-full border-2 border-primary flex justify-center items-center"
+            >
+              <div class="w-3 h-3 rounded-full border-0 bg-primary"></div>
+            </div>
+            <div class="grow py-2 ps-3 pe-4 flex justify-between" id="selectLanguageShow">
+              <div class="capitalize">english</div>
+              <div class="uppercase">en</div>
+            </div>
+            <div class="plus bg-gray-200">+</div>
+          </div>
+          <div class="singin-overlay-child-accordion max-h-0">
+            <div class="singin-overlay-child-fixed_first flex justify-center">
+              <a href="#" class="" aria-label="Scroll to our latest products section">Save</a>
+            </div>
+            <div class="border-t-2 my-2 border-gray-300 w-full"></div>
+
+            <div class="hidden">
+              <input
+                id="searchLanguageInput"
+                type="text"
+                class="grow my-1 ms-1 rounded-s-md p-2 focus:outline-none outline-none h-10"
+                placeholder="Search..."
+                autocomplete="off"
+              />
+
+              <div
+                class="text-secondary bg-white flex justify-center items-center w-10 h-10 my-1 me-1"
+              >
+                <svg
+                  class="w-4 h-4 rotate-90 text-inherit mr-[2px] font-bold"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use
+                    class="w-[16px] h-[16px] font-bold"
+                    width="16px"
+                    height="16px"
+                    xlink:href="/__spritemap#sprite-search"
+                  ></use>
+                </svg>
+              </div>
+            </div>
+
+            <div class="flex flex-col w-full overflow-y-auto mt-4" id="languagesList">
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">Persian</div>
+                <div class="mr-2 showCode">FA</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">Arabic</div>
+                <div class="mr-2 showCode">AR</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items hideitem">
+                <div class="circle"></div>
+                <div class="grow showName">English</div>
+                <div class="mr-2 showCode">EN</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">United States English</div>
+                <div class="mr-2 showCode">US</div>
+              </div>
+              <div
+                class="my-3 mx-6 p-2 cursor-pointer text-center bg-secondary4 text-white hover:bg-lightblue"
+                id="seemoreLan"
+              >
+                see more +
+              </div>
+              <div class="h-96"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="singin-overlay-child flex flex-col scale-y-100 mb-3">
+          <div class="singin-overlay-child-element rounded-lg overflow-hidden">
+            <div
+              class="w-5 h-5 min-h-5 min-w-5 rounded-full border-2 border-primary flex justify-center items-center"
+            >
+              <div class="w-3 h-3 rounded-full border-0 bg-primary"></div>
+            </div>
+            <div class="grow py-2 ps-3 pe-4 flex justify-between" id="selectCurrencyShow">
+              <div>United States Dollar</div>
+              <div class="uppercase">usd</div>
+            </div>
+            <div class="plus bg-gray-200">+</div>
+          </div>
+          <div class="singin-overlay-child-accordion max-h-0">
+            <div class="singin-overlay-child-fixed_first flex justify-center">
+              <a href="#" class="" aria-label="Scroll to our latest products section">Save</a>
+            </div>
+            <div class="border-t-2 my-2 border-gray-300 w-full"></div>
+            <div class="hidden">
+              <input
+                type="text"
+                class="grow my-1 ms-1 rounded-s-lg p-2 focus:outline-none outline-none h-10"
+                placeholder="Search..."
+                id="searchCurrencyInput"
+                autocomplete="off"
+              />
+
+              <div
+                class="bg-white text-secondary h-10 flex justify-center items-center w-10 min-w-10 my-1 me-1"
+              >
+                <svg
+                  class="w-4 h-4 rotate-90 text-inherit mr-[2px] font-bold"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <use
+                    class="w-[16px] h-[16px] font-bold"
+                    width="16px"
+                    height="16px"
+                    xlink:href="/__spritemap#sprite-search"
+                  ></use>
+                </svg>
+              </div>
+            </div>
+
+            <div class="flex flex-col w-full overflow-y-auto mt-4" id="CurrencyList">
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">British pound sterling</div>
+                <div class="mr-2 showCode">GBP</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">Iranian rial</div>
+                <div class="mr-2 showCode">IRR</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items">
+                <div class="circle"></div>
+                <div class="grow showName">United Arab Emirates Dirham</div>
+                <div class="mr-2 showCode">AED</div>
+              </div>
+              <div class="singin-overlay-child-accordion-items hideitem">
+                <div class="circle"></div>
+                <div class="grow showName">United States Dollar</div>
+                <div class="mr-2 showCode">USD</div>
+              </div>
+              <div
+                class="my-3 mx-6 p-2 cursor-pointer text-center bg-secondary4 text-white hover:bg-lightblue"
+                id="seemoreCur"
+              >
+                see more +
+              </div>
+              <div class="h-96"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="singin-overlay-child-fixed">
+          <!-- <div class="singin-overlay-child-fixed_first flex justify-center">
+                          <a href="#" class="" aria-label="Scroll to our latest products section">Save</a>
+                      </div> -->
+          <div class="border-t-2 mx-6 my-4"></div>
+          <div class="singin-overlay-child-fixed_first flex justify-center">
+            <a href="#" class="" aria-label="Scroll to our latest products section"
+              >Sign in / Register</a
+            >
+          </div>
+          <div class="singin-overlay-child-fixed_second">
+            <div class="iconItemLink login-box-footer">
+              <!-- <svg class="iconItemSvg" xmlns="http://www.w3.org/2000/svg">
+                                  <use
+                                      class="w-[16px] h-[16px]"
+                                      width="16px"
+                                      height="16px"
+                                      xlink:href="/__spritemap#sprite-profile"
+                                  ></use>
+                              </svg> -->
+              <div class="iconItemLink_circle"></div>
+              My Orders
+            </div>
+            <div class="iconItemLink login-box-footer">
+              <div class="iconItemLink_circle"></div>
+              My Coins
+            </div>
+            <div class="iconItemLink login-box-footer">
+              <div class="iconItemLink_circle"></div>
+              Message Center
+            </div>
+            <div class="iconItemLink login-box-footer">
+              <div class="iconItemLink_circle"></div>
+              Payments
+            </div>
+            <div class="iconItemLink login-box-footer">
+              <div class="iconItemLink_circle"></div>
+              Wish List
+            </div>
+            <div class="iconItemLink login-box-footer">
+              <div class="iconItemLink_circle"></div>
+              My Copuns
+            </div>
+            <div class="w-full border-b-[1px] my-1 mx-4"></div>
+            <div class="login-box-footer">
+              <div class="iconItemLink_circle"></div>
+              Setting
+            </div>
+            <div class="login-box-footer">
+              <div class="iconItemLink_circle"></div>
+              AliExpress Busines
+            </div>
+            <div class="login-box-footer">
+              <div class="iconItemLink_circle"></div>
+              DS center
+            </div>
+            <div class="login-box-footer">
+              <div class="iconItemLink_circle"></div>
+              Seller Login
+            </div>
+            <div class="login-box-footer">
+              <div class="iconItemLink_circle"></div>
+              Buyer Protection
+            </div>
+            <div class="login-box-footer">
+              <div class="iconItemLink_circle"></div>
+              Help Center
+            </div>
+            <div class="login-box-footer">
+              <div class="iconItemLink_circle"></div>
+              Disputes & Reports
+            </div>
+            <div class="login-box-footer">
+              <div class="iconItemLink_circle"></div>
+              Report IPR Infringment
+            </div>
+            <div class="login-box-footer">
+              <div class="iconItemLink_circle"></div>
+              Accessibility
+            </div>
+            <div class="login-box-footer">
+              <div class="iconItemLink_circle"></div>
+              Penalies Information
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/script/critical.js"></script>
+    <script type="module" src="/src/script/noncritical.js"></script>
+    <script type="module" src="/src/script/customSlider.js"></script>
+  </body>
+</html>
